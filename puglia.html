@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Our June 2026 Puglia road book: confirmed flights and stays, driving plan, daily ideas, and practical notes."/>
+  <title>Puglia 2026 · Road Book</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,500;6..72,600&amp;display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --paper: #f2ead8;
+      --paper-light: #fbf7ee;
+      --ink: #17211d;
+      --muted: #657069;
+      --sea: #006b83;
+      --sea-dark: #054756;
+      --tomato: #dd4a2e;
+      --sun: #e9b949;
+      --olive: #586a42;
+      --line: rgba(23, 33, 29, .18);
+      --display: "Newsreader", Georgia, serif;
+      --body: "DM Sans", sans-serif;
+      --mono: "DM Mono", monospace;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        linear-gradient(90deg, transparent 31px, rgba(221,74,46,.18) 32px, transparent 33px),
+        repeating-linear-gradient(0deg, transparent 0 31px, rgba(23,33,29,.045) 31px 32px),
+        var(--paper);
+      font-family: var(--body);
+      line-height: 1.5;
+    }
+    a { color: inherit; }
+    button { font: inherit; }
+    .wrap { width: min(1180px, calc(100% - 40px)); margin: 0 auto; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      min-height: 58px;
+      padding: 0 max(20px, calc((100vw - 1180px) / 2));
+      color: white;
+      background: rgba(5,71,86,.96);
+      border-bottom: 3px solid var(--sun);
+      backdrop-filter: blur(12px);
+      overflow-x: auto;
+    }
+    .topbar::-webkit-scrollbar { display: none; }
+    .brand { margin-right: auto; font: 600 1.25rem var(--display); text-decoration: none; white-space: nowrap; }
+    .brand span { color: var(--sun); }
+    .topbar nav { display: flex; gap: 4px; }
+    .topbar nav a { padding: 19px 10px 16px; color: rgba(255,255,255,.7); font: 500 .67rem var(--mono); letter-spacing: .08em; text-decoration: none; text-transform: uppercase; white-space: nowrap; }
+    .topbar nav a:hover, .topbar nav a.active { color: white; box-shadow: inset 0 -3px var(--sun); }
+
+    .hero { position: relative; min-height: 690px; color: white; background: var(--sea-dark); overflow: hidden; isolation: isolate; }
+    .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(3,35,42,.94) 0%, rgba(3,35,42,.72) 43%, rgba(3,35,42,.08) 78%), linear-gradient(0deg, rgba(3,35,42,.7), transparent 45%); }
+    .hero-img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; min-height: 690px; align-items: end; gap: 60px; padding: 90px 0 58px; }
+    .kicker { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; color: var(--sun); font: 500 .74rem var(--mono); letter-spacing: .15em; text-transform: uppercase; }
+    .kicker::before { content: ""; width: 48px; border-top: 2px solid; }
+    h1 { margin: 0; font: 600 clamp(5rem, 12vw, 9.5rem)/.76 var(--display); letter-spacing: -.065em; }
+    h1 span { display: block; margin-left: clamp(40px, 8vw, 115px); color: var(--sun); font-style: italic; }
+    .hero-copy { max-width: 470px; margin: 32px 0 0; color: rgba(255,255,255,.78); font-size: 1rem; }
+    .hero-stamp { justify-self: end; width: min(100%, 370px); transform: rotate(1.2deg); background: rgba(251,247,238,.93); color: var(--ink); box-shadow: 12px 16px 0 rgba(3,35,42,.38); }
+    .stamp-head { display: flex; justify-content: space-between; padding: 14px 18px; color: white; background: var(--tomato); font: 500 .68rem var(--mono); letter-spacing: .12em; text-transform: uppercase; }
+    .stamp-body { padding: 22px; }
+    .route-big { font: 600 2.5rem/1 var(--display); letter-spacing: -.04em; }
+    .route-big i { color: var(--tomato); font-style: normal; }
+    .stamp-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 22px; padding-top: 18px; border-top: 1px dashed var(--line); }
+    .stamp-meta small { display: block; margin-bottom: 3px; color: var(--muted); font: .62rem var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+    .stamp-meta strong { font-size: .88rem; }
+
+    section { scroll-margin-top: 70px; }
+    .section { padding: 82px 0; }
+    .section-head { display: grid; grid-template-columns: 120px 1fr auto; align-items: end; gap: 24px; margin-bottom: 34px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+    .section-no { color: var(--tomato); font: 500 .72rem var(--mono); letter-spacing: .13em; text-transform: uppercase; }
+    h2 { margin: 0; font: 600 clamp(2.8rem, 6vw, 5.4rem)/.88 var(--display); letter-spacing: -.05em; }
+    .section-note { max-width: 280px; margin: 0 0 5px; color: var(--muted); font-size: .82rem; text-align: right; }
+
+    .confirm-strip { color: white; background: var(--sea-dark); }
+    .confirm-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1px; background: rgba(255,255,255,.18); }
+    .ticket { position: relative; min-height: 310px; padding: 30px; background: var(--sea-dark); overflow: hidden; }
+    .ticket::after { content: attr(data-code); position: absolute; right: -10px; bottom: -34px; color: rgba(255,255,255,.035); font: 600 7rem var(--mono); }
+    .ticket-label { display: flex; justify-content: space-between; gap: 15px; color: var(--sun); font: 500 .67rem var(--mono); letter-spacing: .11em; text-transform: uppercase; }
+    .ticket-label b { padding: 4px 8px; color: white; background: var(--olive); font-weight: 500; }
+    .airports { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 18px; margin: 38px 0 28px; }
+    .airport:last-child { text-align: right; }
+    .airport strong { display: block; font: 600 3rem/1 var(--display); }
+    .airport span { color: rgba(255,255,255,.6); font-size: .72rem; }
+    .plane-line { width: 100px; color: var(--sun); border-bottom: 1px dashed; text-align: center; line-height: 0; }
+    .plane-line span { padding: 0 7px; color: var(--sun); background: var(--sea-dark); }
+    .times { display: flex; justify-content: space-between; font: 500 .84rem var(--mono); }
+    .times small { color: rgba(255,255,255,.48); font-weight: 400; }
+
+    .stay { padding: 30px; color: var(--ink); background: var(--paper-light); }
+    .stay + .stay { border-top: 1px solid var(--line); }
+    .stay-top { display: flex; justify-content: space-between; gap: 20px; }
+    .stay h3 { margin: 0 0 8px; font: 600 1.85rem/1 var(--display); }
+    .stay p { max-width: 500px; margin: 0; color: var(--muted); font-size: .85rem; }
+    .nights { flex: 0 0 auto; width: 60px; height: 60px; display: grid; place-items: center; color: white; background: var(--tomato); border-radius: 50%; font: 500 .65rem/1.1 var(--mono); text-align: center; text-transform: uppercase; }
+    .stay-dates { display: flex; gap: 30px; margin-top: 22px; font: .76rem var(--mono); }
+    .stay-dates strong { display: block; margin-top: 3px; font-size: .88rem; }
+
+    .road-grid { display: grid; grid-template-columns: 270px 1fr; gap: 50px; }
+    .road-aside { position: sticky; top: 95px; align-self: start; }
+    .route-line { padding-left: 22px; border-left: 2px solid var(--tomato); }
+    .route-line h3 { margin: 0 0 8px; font: 600 2rem var(--display); }
+    .route-line p { margin: 0; color: var(--muted); font-size: .82rem; }
+    .route-line a { display: inline-block; margin-top: 18px; color: var(--sea); font: 500 .72rem var(--mono); text-transform: uppercase; }
+    .road-days { display: grid; gap: 14px; }
+    .day { display: grid; grid-template-columns: 88px 1fr auto; gap: 22px; align-items: start; padding: 25px 26px; background: rgba(251,247,238,.86); border: 1px solid var(--line); transition: transform .2s, box-shadow .2s; }
+    .day:hover { transform: translateX(5px); box-shadow: -7px 7px 0 rgba(0,107,131,.12); }
+    .day-date { color: var(--tomato); font: 500 .7rem var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+    .day-date strong { display: block; color: var(--ink); font: 600 2rem/1 var(--display); }
+    .day h3 { margin: 0 0 6px; font: 600 1.55rem/1 var(--display); }
+    .day p { margin: 0; color: var(--muted); font-size: .84rem; }
+    .drive { padding: 5px 8px; color: var(--sea); background: rgba(0,107,131,.09); font: 500 .63rem var(--mono); white-space: nowrap; text-transform: uppercase; }
+
+    .weather-section { background: #dce8e5; }
+    .weather-section .section-head { border-color: rgba(5,71,86,.2); }
+    .weather-alert { display: grid; grid-template-columns: auto 1fr auto; gap: 18px; align-items: center; margin-bottom: 22px; padding: 18px 22px; color: white; background: var(--tomato); }
+    .weather-alert b { font: 600 1.4rem var(--display); }
+    .weather-alert p { margin: 0; font-size: .82rem; }
+    .weather-alert span { font: 500 .66rem var(--mono); text-transform: uppercase; }
+    .weather-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .weather-day { padding: 22px; background: var(--paper-light); border-top: 5px solid var(--sea); }
+    .weather-day.wind { border-color: var(--tomato); }
+    .weather-day.transfer { border-color: var(--sun); }
+    .weather-date { display: flex; justify-content: space-between; gap: 12px; color: var(--sea); font: 500 .67rem var(--mono); text-transform: uppercase; }
+    .weather-temp { margin: 12px 0 3px; font: 600 2.35rem/1 var(--display); }
+    .weather-desc { min-height: 38px; color: var(--muted); font-size: .8rem; }
+    .weather-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 12px; margin-top: 16px; padding-top: 13px; border-top: 1px solid var(--line); font: .65rem var(--mono); }
+    .weather-stats span:nth-child(even) { text-align: right; }
+    .weather-slots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 14px; }
+    .weather-slots span { padding: 6px 3px; color: var(--muted); background: rgba(0,107,131,.06); font: .58rem var(--mono); text-align: center; }
+    .weather-slots b { display: block; color: var(--ink); font-size: .65rem; }
+
+    .guide-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .guide-card { position: relative; min-height: 280px; padding: 26px; overflow: hidden; background: var(--paper-light); border: 1px solid var(--line); }
+    .guide-card.feature { grid-column: span 2; color: white; background: var(--sea-dark); }
+    .guide-card.sun { color: var(--ink); background: var(--sun); }
+    .guide-card.olive { color: white; background: var(--olive); }
+    .guide-card .num { display: block; margin-bottom: 45px; opacity: .65; font: 500 .66rem var(--mono); text-transform: uppercase; }
+    .guide-card h3 { max-width: 470px; margin: 0 0 10px; font: 600 2rem/.95 var(--display); }
+    .guide-card p { max-width: 520px; margin: 0; opacity: .78; font-size: .82rem; }
+    .guide-card a, .route-card a, .place a, .restaurant a { display: inline-flex; margin-top: 18px; color: inherit; font: 500 .66rem var(--mono); text-transform: uppercase; text-underline-offset: 4px; }
+    .guide-card .ghost { position: absolute; right: -12px; bottom: -28px; opacity: .07; font: 600 8rem var(--display); }
+    .micro-list { display: grid; gap: 10px; margin-top: 18px; }
+    .micro-list div { padding-top: 9px; border-top: 1px solid currentColor; border-color: rgba(255,255,255,.22); font-size: .74rem; }
+    .guide-card:not(.feature):not(.olive) .micro-list div { border-color: var(--line); }
+
+    .routes-section { color: white; background: var(--sea-dark); }
+    .routes-section .section-head { border-color: rgba(255,255,255,.2); }
+    .routes-section .section-no, .routes-section .section-note { color: rgba(255,255,255,.62); }
+    .route-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .route-card { display: grid; grid-template-columns: 76px 1fr; gap: 20px; min-height: 265px; padding: 26px; color: var(--ink); background: var(--paper-light); }
+    .route-letter { width: 62px; height: 62px; display: grid; place-items: center; color: white; background: var(--tomato); border-radius: 50%; font: 600 2rem var(--display); }
+    .route-card:nth-child(2) .route-letter { background: var(--sea); }
+    .route-card:nth-child(3) .route-letter { background: var(--olive); }
+    .route-card:nth-child(4) .route-letter { color: var(--ink); background: var(--sun); }
+    .route-card h3 { margin: 3px 0 5px; font: 600 1.65rem/1 var(--display); }
+    .route-meta { color: var(--tomato); font: 500 .62rem var(--mono); text-transform: uppercase; }
+    .route-card p { color: var(--muted); font-size: .8rem; }
+    .stops { margin-top: 14px; color: var(--sea-dark); font-size: .74rem; font-weight: 600; }
+
+    .places { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+    .place { min-height: 210px; padding: 25px; background: rgba(251,247,238,.86); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .place small { color: var(--tomato); font: 500 .62rem var(--mono); text-transform: uppercase; }
+    .place h3 { margin: 22px 0 7px; font: 600 1.55rem/1 var(--display); }
+    .place p { margin: 0; color: var(--muted); font-size: .8rem; }
+    .place .local-tip { margin-top: 13px; padding-left: 12px; color: var(--olive); border-left: 3px solid var(--olive); font-size: .75rem; }
+
+    .food-section { background: #efe0bd; }
+    .dish-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .dish { min-height: 180px; padding: 20px; background: var(--paper-light); border-bottom: 4px solid var(--tomato); }
+    .dish:nth-child(3n+2) { border-color: var(--sea); }
+    .dish:nth-child(3n) { border-color: var(--olive); }
+    .dish small { color: var(--muted); font: .6rem var(--mono); text-transform: uppercase; }
+    .dish h3 { margin: 22px 0 7px; font: 600 1.4rem/1 var(--display); }
+    .dish p { margin: 0; color: var(--muted); font-size: .75rem; }
+    .restaurant-head { margin: 55px 0 20px; font: 600 2.4rem var(--display); }
+    .restaurants { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .restaurant { padding: 22px; background: rgba(251,247,238,.85); border: 1px solid rgba(23,33,29,.13); }
+    .restaurant .area { color: var(--tomato); font: 500 .61rem var(--mono); text-transform: uppercase; }
+    .restaurant h3 { margin: 8px 0 5px; font: 600 1.35rem var(--display); }
+    .restaurant p { margin: 0; color: var(--muted); font-size: .77rem; }
+    .restaurant b { display: block; margin-top: 11px; color: var(--sea-dark); font-size: .72rem; }
+
+    .trap-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .trap { padding: 23px; background: #f7d9bd; border-top: 4px solid var(--tomato); }
+    .trap strong { display: block; margin-bottom: 8px; font: 600 1.25rem var(--display); }
+    .trap p { margin: 0; color: #704336; font-size: .77rem; }
+    .phrasebook { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; margin-top: 34px; background: var(--line); border: 1px solid var(--line); }
+    .phrase { padding: 18px 22px; background: var(--paper-light); }
+    .phrase b { display: block; color: var(--sea); font: 500 .78rem var(--mono); }
+    .phrase span { color: var(--muted); font-size: .72rem; }
+
+    .warning { margin-top: 32px; padding: 24px 28px; color: #5d281d; background: #f7d9bd; border-left: 6px solid var(--tomato); }
+    .warning strong { display: block; margin-bottom: 5px; font: 600 1.25rem var(--display); }
+    .warning p { margin: 0; font-size: .86rem; }
+
+    .check-section { color: white; background: var(--olive); }
+    .check-section .section-no, .check-section .section-note { color: rgba(255,255,255,.65); }
+    .check-section .section-head { border-color: rgba(255,255,255,.25); }
+    .check-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .check-card { padding: 24px; color: var(--ink); background: var(--paper-light); }
+    .check-card h3 { margin: 0 0 18px; font: 600 1.35rem var(--display); }
+    .check { display: flex; align-items: flex-start; gap: 10px; margin: 11px 0; cursor: pointer; font-size: .83rem; }
+    .check input { appearance: none; flex: 0 0 17px; width: 17px; height: 17px; margin: 2px 0 0; border: 1px solid var(--olive); background: white; cursor: pointer; }
+    .check input:checked { background: var(--tomato); box-shadow: inset 0 0 0 4px white; }
+    .check input:checked + span { color: #92958e; text-decoration: line-through; }
+
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); }
+    .fact { min-height: 170px; padding: 24px; background: rgba(251,247,238,.84); border-right: 1px solid var(--line); }
+    .fact:last-child { border: 0; }
+    .fact small { color: var(--tomato); font: 500 .64rem var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+    .fact strong { display: block; margin: 12px 0 7px; font: 600 1.55rem/1 var(--display); }
+    .fact p { margin: 0; color: var(--muted); font-size: .78rem; }
+    footer { display: flex; justify-content: space-between; gap: 20px; padding: 28px 0 38px; border-top: 1px solid var(--line); color: var(--muted); font: .68rem var(--mono); text-transform: uppercase; }
+
+    @media (max-width: 850px) {
+      .hero-grid { grid-template-columns: 1fr; align-items: end; gap: 40px; padding-top: 120px; }
+      .hero-stamp { justify-self: start; }
+      .section-head { grid-template-columns: 80px 1fr; }
+      .section-note { grid-column: 2; text-align: left; }
+      .confirm-grid, .road-grid { grid-template-columns: 1fr; }
+      .road-aside { position: static; }
+      .weather-grid, .guide-grid, .dish-grid { grid-template-columns: 1fr 1fr; }
+      .guide-card.feature { grid-column: span 2; }
+      .route-cards, .restaurants { grid-template-columns: 1fr; }
+      .check-grid { grid-template-columns: 1fr 1fr; }
+      .facts { grid-template-columns: 1fr 1fr; }
+      .fact:nth-child(2) { border-right: 0; }
+      .fact:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(100% - 26px, 520px); }
+      .topbar { padding: 0 13px; }
+      .topbar nav a { padding-inline: 7px; }
+      .hero, .hero-grid { min-height: 760px; }
+      h1 { font-size: clamp(4.4rem, 25vw, 7rem); }
+      h1 span { margin-left: 20px; }
+      .hero-grid { padding-bottom: 35px; }
+      .hero-stamp { width: calc(100% - 12px); }
+      .section { padding: 62px 0; }
+      .section-head { grid-template-columns: 1fr; gap: 8px; }
+      .section-note { grid-column: 1; }
+      .ticket, .stay { padding: 22px; }
+      .airports { gap: 8px; }
+      .airport strong { font-size: 2.4rem; }
+      .plane-line { width: 60px; }
+      .day { grid-template-columns: 66px 1fr; gap: 15px; padding: 20px 16px; }
+      .drive { grid-column: 2; justify-self: start; }
+      .weather-alert { grid-template-columns: 1fr; }
+      .weather-grid, .guide-grid, .places, .dish-grid, .restaurants, .trap-grid, .phrasebook, .check-grid, .facts { grid-template-columns: 1fr; }
+      .guide-card.feature { grid-column: auto; }
+      .route-card { grid-template-columns: 55px 1fr; padding: 20px 16px; }
+      .route-letter { width: 48px; height: 48px; }
+      .fact { border-right: 0; border-bottom: 1px solid var(--line); }
+      footer { flex-direction: column; }
+    }
+    @media print {
+      .topbar { display: none; }
+      .hero { min-height: 500px; }
+      .section { break-inside: avoid; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">Calatorii<span>.</span></a>
+    <nav aria-label="Page sections">
+      <a href="#confirmed">Bookings</a>
+      <a href="#weather">Weather</a>
+      <a href="#roadbook">Days</a>
+      <a href="#leuca">Leuca</a>
+      <a href="#routes">Routes</a>
+      <a href="#north">Bari</a>
+      <a href="#food">Food</a>
+      <a href="#survival">Survival</a>
+      <a href="#checklist">Checklist</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <img class="hero-img" src="https://images.unsplash.com/photo-1721824755052-ded8803d468a?w=2200&amp;fit=crop&amp;auto=format&amp;q=88" alt="Aerial view of sea caves at Santa Maria di Leuca"/>
+      <div class="wrap hero-grid">
+        <div>
+          <div class="kicker">Road book no. 02 · Italy</div>
+          <h1 id="page-title">Puglia<span>by car</span></h1>
+          <p class="hero-copy">Eight days between the two seas: a long base at Italy's heel, slow coastal drives through Salento, then north through the white towns toward Bari.</p>
+        </div>
+        <aside class="hero-stamp" aria-label="Trip summary">
+          <div class="stamp-head"><span>Confirmed journey</span><span>11–18 Jun 2026</span></div>
+          <div class="stamp-body">
+            <div class="route-big">Bari <i>→</i> Leuca <i>→</i> Bari</div>
+            <div class="stamp-meta">
+              <div><small>Travellers</small><strong>2 adults</strong></div>
+              <div><small>Transport</small><strong>Flight + car</strong></div>
+              <div><small>Nights</small><strong>7 total</strong></div>
+              <div><small>Booking code</small><strong>CTJ2PR</strong></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section confirm-strip" id="confirmed">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-no">01 / Locked in</span>
+          <h2>Confirmed logistics</h2>
+          <p class="section-note">All times shown as local. Keep the booking originals available offline.</p>
+        </div>
+        <div class="confirm-grid">
+          <article class="ticket" data-code="W43167">
+            <div class="ticket-label"><span>Outbound · Thu 11 June</span><b>Confirmed</b></div>
+            <div class="airports">
+              <div class="airport"><strong>OTP</strong><span>Bucharest Otopeni</span></div>
+              <div class="plane-line"><span>✈</span></div>
+              <div class="airport"><strong>BRI</strong><span>Bari</span></div>
+            </div>
+            <div class="times"><span>13:30 <small>depart</small></span><span>14:20 <small>arrive</small></span></div>
+            <div class="ticket-label" style="margin-top:24px"><span>Wizz Air W43167 · 1h 50m</span><span>CTJ2PR</span></div>
+          </article>
+          <article class="ticket" data-code="W43166">
+            <div class="ticket-label"><span>Inbound · Thu 18 June</span><b>Confirmed</b></div>
+            <div class="airports">
+              <div class="airport"><strong>BRI</strong><span>Bari</span></div>
+              <div class="plane-line"><span>✈</span></div>
+              <div class="airport"><strong>OTP</strong><span>Bucharest Otopeni</span></div>
+            </div>
+            <div class="times"><span>09:05 <small>depart</small></span><span>11:50 <small>arrive</small></span></div>
+            <div class="ticket-label" style="margin-top:24px"><span>Wizz Air W43166 · 1h 45m</span><span>CTJ2PR</span></div>
+          </article>
+          <article class="stay">
+            <div class="stay-top">
+              <div><h3>Hotiday Leuca Porto</h3><p>Lungomare C. Colombo 61, Santa Maria di Leuca, 73040 · first base on the waterfront.</p></div>
+              <div class="nights">5<br/>nights</div>
+            </div>
+            <div class="stay-dates"><span>Check-in<strong>Thu 11 · from 16:00</strong></span><span>Check-out<strong>Tue 16 · by 10:00</strong></span></div>
+          </article>
+          <article class="stay">
+            <div class="stay-top">
+              <div><h3>Double Room with Terrace</h3><p>Piazza Dante Alighieri 10, 1st floor, Palo del Colle, 70027 · final base near Bari airport.</p></div>
+              <div class="nights">2<br/>nights</div>
+            </div>
+            <div class="stay-dates"><span>Check-in<strong>Tue 16 · 14:00–00:00</strong></span><span>Check-out<strong>Thu 18 · 07:00–11:00</strong></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section weather-section" id="weather">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-no">02 / Forecast</span>
+          <h2>Weather decides the coast</h2>
+          <p class="section-note">Forecast fetched June 10. Recheck each evening, especially before boats and exposed coastal drives.</p>
+        </div>
+        <div class="weather-alert">
+          <span>Weather pivot</span>
+          <div><b>Friday is the inland day.</b><p>Leuca gusts currently reach about 57 km/h on June 12. Keep boats, Ciolo descents, and exposed swims for a calmer morning.</p></div>
+          <span>UV 7–8 daily</span>
+        </div>
+        <div class="weather-grid">
+          <article class="weather-day"><div class="weather-date"><span>Thu 11 · Leuca</span><span>Arrival</span></div><div class="weather-temp">22–26°C</div><div class="weather-desc">Partly cloudy, southerly breeze. Fine for the drive and waterfront walk.</div><div class="weather-stats"><span>Rain 3%</span><span>Gust 30 km/h</span><span>Sunrise 05:18</span><span>Sunset 20:14</span></div><div class="weather-slots"><span>08:00<b>23°</b></span><span>12:00<b>25°</b></span><span>16:00<b>25°</b></span><span>20:00<b>23°</b></span></div></article>
+          <article class="weather-day wind"><div class="weather-date"><span>Fri 12 · Leuca</span><span>Wind alert</span></div><div class="weather-temp">20–26°C</div><div class="weather-desc">Possible brief showers, then strong northerly wind. Choose Lecce or inland villages.</div><div class="weather-stats"><span>Rain 33%</span><span>Gust 57 km/h</span><span>Max wind 34</span><span>UV 7.0</span></div><div class="weather-slots"><span>08:00<b>22°</b></span><span>12:00<b>25°</b></span><span>16:00<b>25°</b></span><span>20:00<b>22°</b></span></div></article>
+          <article class="weather-day"><div class="weather-date"><span>Sat 13 · Leuca</span><span>Dry</span></div><div class="weather-temp">20–27°C</div><div class="weather-desc">Sunny but still breezy. Check sea state before committing to the Adriatic coast.</div><div class="weather-stats"><span>Rain 0%</span><span>Gust 49 km/h</span><span>Sunrise 05:17</span><span>Sunset 20:15</span></div><div class="weather-slots"><span>08:00<b>22°</b></span><span>12:00<b>26°</b></span><span>16:00<b>27°</b></span><span>20:00<b>23°</b></span></div></article>
+          <article class="weather-day"><div class="weather-date"><span>Sun 14 · Leuca</span><span>Best beach</span></div><div class="weather-temp">21–29°C</div><div class="weather-desc">Sunny and warmer. Current best candidate for swimming and the Ionian coast.</div><div class="weather-stats"><span>Rain 0%</span><span>Gust 38 km/h</span><span>Sunrise 05:17</span><span>Sunset 20:16</span></div><div class="weather-slots"><span>08:00<b>23°</b></span><span>12:00<b>27°</b></span><span>16:00<b>28°</b></span><span>20:00<b>25°</b></span></div></article>
+          <article class="weather-day"><div class="weather-date"><span>Mon 15 · Leuca</span><span>Flexible</span></div><div class="weather-temp">22–27°C</div><div class="weather-desc">Mostly sunny. Strong candidate for caves if the captain confirms calm conditions.</div><div class="weather-stats"><span>Rain 0%</span><span>Gust 37 km/h</span><span>Sunrise 05:17</span><span>Sunset 20:16</span></div><div class="weather-slots"><span>08:00<b>23°</b></span><span>12:00<b>26°</b></span><span>16:00<b>27°</b></span><span>20:00<b>24°</b></span></div></article>
+          <article class="weather-day transfer"><div class="weather-date"><span>Tue 16 · Northbound</span><span>Hot transfer</span></div><div class="weather-temp">21–29°C</div><div class="weather-desc">Mostly sunny. Keep luggage and food out of direct heat during white-town stops.</div><div class="weather-stats"><span>Rain 12%</span><span>Gust 47 km/h</span><span>Palo high 29°</span><span>UV 8.0</span></div><div class="weather-slots"><span>08:00<b>23°</b></span><span>12:00<b>28°</b></span><span>16:00<b>29°</b></span><span>20:00<b>25°</b></span></div></article>
+          <article class="weather-day"><div class="weather-date"><span>Wed 17 · Bari</span><span>City day</span></div><div class="weather-temp">19–28°C</div><div class="weather-desc">Mostly sunny with some wind. Start Bari early and use the shaded lanes at midday.</div><div class="weather-stats"><span>Rain 29%</span><span>Gust 55 km/h</span><span>Sunrise 05:20</span><span>Sunset 20:27</span></div><div class="weather-slots"><span>08:00<b>22°</b></span><span>12:00<b>27°</b></span><span>16:00<b>28°</b></span><span>20:00<b>24°</b></span></div></article>
+          <article class="weather-day"><div class="weather-date"><span>Thu 18 · Bari</span><span>Flight</span></div><div class="weather-temp">21–29°C</div><div class="weather-desc">Sunny. Dry conditions currently expected for the early airport return.</div><div class="weather-stats"><span>Rain 12%</span><span>Gust 41 km/h</span><span>Flight 09:05</span><span>Sunrise 05:20</span></div><div class="weather-slots"><span>05:00<b>21°</b></span><span>06:00<b>21°</b></span><span>07:00<b>22°</b></span><span>08:00<b>23°</b></span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="roadbook">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-no">03 / Day by day</span>
+          <h2>The road book</h2>
+          <p class="section-note">A flexible shape, not a rigid schedule. Let weather and sea conditions choose the coast.</p>
+        </div>
+        <div class="road-grid">
+          <aside class="road-aside">
+            <div class="route-line">
+              <h3>Two bases.<br/>Seven nights.</h3>
+              <p>Use Leuca for both coasts of Salento. Move north only once, turning transfer day into a Valle d'Itria drive.</p>
+              <a href="https://www.google.com/maps/dir/Bari+Airport/Santa+Maria+di+Leuca/" target="_blank" rel="noreferrer">Open main route ↗</a>
+            </div>
+          </aside>
+          <div class="road-days">
+            <article class="day"><div class="day-date">Thu<strong>11</strong>Jun</div><div><h3>Land, collect the car, drive south</h3><p>BRI arrival at 14:20. Allow time for baggage and rental formalities, then make Leuca the only mission. Check in after 16:00 and walk the lungomare at sunset.</p></div><span class="drive">≈ 2h 30 drive</span></article>
+            <article class="day"><div class="day-date">Fri<strong>12</strong>Jun</div><div><h3>Wind-safe inland Salento</h3><p>Strong gusts make this the day for Lecce, or a slower Presicce–Specchia–Tricase circuit. Save caves and exposed viewpoints. Finish with a village dinner.</p></div><span class="drive">Wind plan</span></article>
+            <article class="day"><div class="day-date">Sat<strong>13</strong>Jun</div><div><h3>Adriatic coast to Otranto</h3><p>Follow the more dramatic eastern coast via Tricase Porto and Santa Cesarea Terme. Finish in Otranto for the old town, cathedral mosaic, castle walls, and dinner.</p></div><span class="drive">Coastal loop</span></article>
+            <article class="day"><div class="day-date">Sun<strong>14</strong>Jun</div><div><h3>Ionian water and Gallipoli</h3><p>Choose a swim around Pescoluse or the quieter coves farther north, then continue to Gallipoli's island old town for the late afternoon and evening.</p></div><span class="drive">West-coast loop</span></article>
+            <article class="day"><div class="day-date">Mon<strong>15</strong>Jun</div><div><h3>Leuca caves and the end of the land</h3><p>Use the calmer morning for a small-group cave trip if confirmed locally. Then lighthouse, basilica, cascade, villa walk, Punta Ristola, and a final Leuca sunset.</p></div><span class="drive">Weather call</span></article>
+            <article class="day"><div class="day-date">Tue<strong>16</strong>Jun</div><div><h3>Northbound through the white towns</h3><p>Check out by 10:00. Make the hotel transfer the scenic day: Ostuni, then one Valle d'Itria stop such as Locorotondo or Alberobello, before Palo del Colle after 14:00.</p></div><span class="drive">Transfer day</span></article>
+            <article class="day"><div class="day-date">Wed<strong>17</strong>Jun</div><div><h3>Bari Vecchia and the last evening</h3><p>Park outside the old core. Walk the seafront, Basilica di San Nicola, Strada delle Orecchiette and the lanes of Bari Vecchia. Refuel tonight, not at dawn.</p></div><span class="drive">Bari day</span></article>
+            <article class="day"><div class="day-date">Thu<strong>18</strong>Jun</div><div><h3>Early airport run</h3><p>Flight W43166 leaves BRI at 09:05. Confirm the property's early key-return arrangement and the rental company's opening or drop-box procedure in advance.</p></div><span class="drive">Departure</span></article>
+          </div>
+        </div>
+        <div class="warning"><strong>The one timing conflict to solve now</strong><p>The Palo del Colle booking lists checkout from 07:00, but a 09:05 flight plus car return calls for leaving around 06:15–06:30. Arrange early checkout/key drop before arrival and confirm after-hours rental return.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="leuca">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-no">04 / Base one</span>
+          <h2>Leuca, properly</h2>
+          <p class="section-note">Not a monument checklist: limestone, sea caves, pilgrimage history, villas, and the last piece of land.</p>
+        </div>
+        <div class="guide-grid">
+          <article class="guide-card feature"><span class="num">The essential circuit</span><h3>Punta Meliso to Punta Ristola</h3><p>Start high at the lighthouse and Basilica De Finibus Terrae, descend beside the monumental aqueduct cascade, follow the villa-lined lungomare and harbour, then finish on the raw western headland at sunset.</p><div class="micro-list"><div>Go early or in the final light; the promontory is exposed at midday.</div><div>The waterfall is ceremonial and does not run continuously.</div><div>The famous visible line between two seas is weather-dependent, not guaranteed.</div></div><a href="https://www.google.com/maps/dir/Basilica+Santuario+Santa+Maria+de+Finibus+Terrae/Punta+Ristola/" target="_blank" rel="noreferrer">Open walking route ↗</a><span class="ghost">LEUCA</span></article>
+          <article class="guide-card sun"><span class="num">Weather-led priority</span><h3>The marine caves</h3><p>Grotta delle Tre Porte, Grotta del Soffio, Grotta del Diavolo and the two very different coasts are the defining excursion.</p><div class="micro-list"><div>Choose a small boat and ask which coast is covered.</div><div>Book only with a flexible weather policy.</div><div>Captain's same-day call beats the app.</div></div></article>
+          <article class="guide-card"><span class="num">Walk</span><h3>Ciolo and the final pilgrimage paths</h3><p>See the inlet from the bridge, then walk only a heat-appropriate section of the coastal or pilgrimage path. Proper shoes and water, never flip-flops on sharp limestone.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Ponte+Ciolo+Gagliano+del+Capo" target="_blank" rel="noreferrer">Map Ciolo ↗</a></article>
+          <article class="guide-card olive"><span class="num">Inland evenings</span><h3>Specchia, Presicce, Tricase</h3><p>Use the cooler end of the day for white-stone lanes, underground olive presses, palazzi, ordinary bars, and regional cooking away from the waterfront circuit.</p><div class="micro-list"><div>Specchia: strongest evening atmosphere.</div><div>Presicce: hypogea and olive-oil history.</div><div>Tricase: lived-in town energy and services.</div></div></article>
+          <article class="guide-card"><span class="num">Small history stop</span><h3>Patù and Centopietre</h3><p>A compact detour for the medieval Centopietre monument and the memory of ancient Vereto. Pair it with dinner; it is not a full-day destination.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Centopietre+Patu" target="_blank" rel="noreferrer">Map it ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section routes-section" id="routes">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-no">05 / Four drives</span>
+          <h2>Choose one road</h2>
+          <p class="section-note">Do not combine both coasts. Pick the calmer side and leave room to stop.</p>
+        </div>
+        <div class="route-cards">
+          <article class="route-card"><div class="route-letter">A</div><div><span class="route-meta">Adriatic · full day</span><h3>The cliff road to Otranto</h3><p>The theatrical coast: ravines, tiny harbours, spa villas, caves and a final fortified town.</p><div class="stops">Ciolo → Tricase Porto → Castro → Santa Cesarea → Otranto</div><a href="https://www.google.com/maps/dir/Santa+Maria+di+Leuca/Ponte+Ciolo/Tricase+Porto/Castro+Marina/Santa+Cesarea+Terme/Otranto/" target="_blank" rel="noreferrer">Open route ↗</a></div></article>
+          <article class="route-card"><div class="route-letter">B</div><div><span class="route-meta">Ionian · swim + evening</span><h3>Clear water to Gallipoli</h3><p>Sandier entries and sunset country. Start early for water, reach the island old town after the hottest hours.</p><div class="stops">Pescoluse / Torre Vado → optional Punta Pizzo → Gallipoli</div><a href="https://www.google.com/maps/dir/Santa+Maria+di+Leuca/Pescoluse/Gallipoli/Santa+Maria+di+Leuca/" target="_blank" rel="noreferrer">Open route ↗</a></div></article>
+          <article class="route-card"><div class="route-letter">C</div><div><span class="route-meta">City · wind-safe</span><h3>Lecce in warm stone</h3><p>Baroque density without rushing: Porta Napoli, Santa Croce, Sant'Oronzo, the Roman amphitheatre, Piazza del Duomo and bakery stops.</p><div class="stops">Park outside ZTL → walk → caffè leccese → pasticciotto</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Porta+Napoli+Lecce" target="_blank" rel="noreferrer">Start here ↗</a></div></article>
+          <article class="route-card"><div class="route-letter">D</div><div><span class="route-meta">Transfer · luggage aboard</span><h3>White towns northbound</h3><p>Turn the hotel move into the scenic day. Ostuni plus one Valle d'Itria stop is enough.</p><div class="stops">Leuca → Ostuni → Locorotondo or Alberobello → Palo del Colle</div><a href="https://www.google.com/maps/dir/Santa+Maria+di+Leuca/Ostuni/Locorotondo/Palo+del+Colle/" target="_blank" rel="noreferrer">Open route ↗</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="north">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-no">06 / Base two</span>
+          <h2>Palo, Bari & nearby</h2>
+          <p class="section-note">One compact local base, one essential city day, and two optional towns if energy remains.</p>
+        </div>
+        <div class="places">
+          <article class="place"><small>Palo del Colle · home base</small><h3>Piazza Santa Croce and the old lanes</h3><p>Walk the Chiesa Matrice, the bell tower known as lo Spione, Palazzo Filomarino exteriors, arches and ordinary piazza life.</p><div class="local-tip">Best use: an unhurried pre-dinner walk on arrival, then breakfast at a busy local bar.</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Piazza+Santa+Croce+Palo+del+Colle" target="_blank" rel="noreferrer">Map the square ↗</a></article>
+          <article class="place"><small>Bari · essential</small><h3>Bari Vecchia without the car</h3><p>Park outside the core. Walk Basilica di San Nicola, San Sabino, Castello Svevo, Arco Basso, Fortino Sant'Antonio and the lungomare.</p><div class="local-tip">Start before groups arrive. Ask before close-up photos of pasta makers and never block their doorways.</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Basilica+San+Nicola+Bari" target="_blank" rel="noreferrer">Start the walk ↗</a></article>
+          <article class="place"><small>Bitonto · culture option</small><h3>Romanesque depth, fewer visitors</h3><p>The cathedral is the priority, followed by old lanes, palazzi and the Devanna national gallery if opening hours fit.</p><div class="local-tip">A stronger architectural add-on than trying to squeeze another major tourist town into Wednesday.</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Cattedrale+di+Bitonto" target="_blank" rel="noreferrer">Map Bitonto ↗</a></article>
+          <article class="place"><small>Giovinazzo · sea option</small><h3>A final harbour evening</h3><p>Compact old town, cathedral, stone harbour and a waterfront passeggiata. Choose this over Bitonto when another coastal sunset sounds better than a museum.</p><div class="local-tip">Optional only. Refuelling, packing and early sleep matter more before the 09:05 flight.</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Porto+di+Giovinazzo" target="_blank" rel="noreferrer">Map Giovinazzo ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section food-section" id="food">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-no">07 / Eat Puglia</span>
+          <h2>The food field guide</h2>
+          <p class="section-note">Bakery mornings, vegetable-heavy cucina povera, honest fish, and one deliberate restaurant dinner.</p>
+        </div>
+        <div class="dish-grid">
+          <article class="dish"><small>Bakery</small><h3>Pasticciotto</h3><p>Custard-filled shortcrust, best fresh and slightly warm rather than from a tired tourist display.</p></article>
+          <article class="dish"><small>Bakery</small><h3>Rustico leccese</h3><p>Puff pastry, béchamel, tomato and mozzarella. The ideal road-day lunch.</p></article>
+          <article class="dish"><small>Salento</small><h3>Ciceri e tria</h3><p>Chickpeas with both boiled and fried pasta: earthy, filling, and genuinely regional.</p></article>
+          <article class="dish"><small>Salento</small><h3>Fave e cicorie</h3><p>Broad-bean puree and bitter greens. Simple cucina povera at its best.</p></article>
+          <article class="dish"><small>Sea</small><h3>Purpu alla pignata</h3><p>Octopus slowly cooked in terracotta. Ask whether it is made in-house.</p></article>
+          <article class="dish"><small>Gallipoli</small><h3>Scapece</h3><p>Small fried fish layered with breadcrumbs, vinegar and saffron.</p></article>
+          <article class="dish"><small>Bari</small><h3>Focaccia barese</h3><p>Tomatoes, olives, olive oil and a crisp base. Buy from a bakery with rapid turnover.</p></article>
+          <article class="dish"><small>Bari</small><h3>Riso, patate e cozze</h3><p>The local tiella: rice, potatoes and mussels baked into one deeply savoury dish.</p></article>
+          <article class="dish"><small>Bari</small><h3>Spaghetti all'assassina</h3><p>Spicy tomato pasta deliberately charred in the pan. Use an established specialist.</p></article>
+          <article class="dish"><small>Street</small><h3>Panzerotto</h3><p>Fried dough with molten tomato and mozzarella. Let it cool before the first bite.</p></article>
+          <article class="dish"><small>Drink</small><h3>Caffè leccese</h3><p>Espresso over ice with almond milk: the correct hot-afternoon reset.</p></article>
+          <article class="dish"><small>Wine</small><h3>Salento rosato</h3><p>Often a better warm-evening partner than heavy reds, especially with seafood.</p></article>
+        </div>
+
+        <h3 class="restaurant-head">Where the research points</h3>
+        <div class="restaurants">
+          <article class="restaurant"><span class="area">Leuca · seafood</span><h3>Trattoria Tatanka</h3><p>Long-running fish-focused address known for direct local seafood rather than theatrical presentation.</p><b>Ask what arrived today and confirm whole-fish €/kg.</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Trattoria+Tatanka+Santa+Maria+di+Leuca" target="_blank" rel="noreferrer">Map ↗</a></article>
+          <article class="restaurant"><span class="area">Leuca harbour · polished</span><h3>L'Approdo</h3><p>An established harbour choice for the one more deliberate fish dinner close to the hotel.</p><b>Reserve, especially for a sheltered table in wind.</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Ristorante+L%27Approdo+Santa+Maria+di+Leuca" target="_blank" rel="noreferrer">Map ↗</a></article>
+          <article class="restaurant"><span class="area">Patù · inland</span><h3>Rua de li Travai</h3><p>A village counterweight to waterfront dining, associated with Salento pasta, vegetables and meat dishes.</p><b>Pair with Centopietre and a slow evening.</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+de+li+Travai+Patu" target="_blank" rel="noreferrer">Map ↗</a></article>
+          <article class="restaurant"><span class="area">Giuliano di Lecce · traditional</span><h3>Trattoria Zia Lucia</h3><p>Countryside cooking near Leuca: antipasti, handmade pasta, braises and house-style hospitality.</p><b>Call first; opening rhythms matter more than web polish.</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Trattoria+Zia+Lucia+Giuliano+di+Lecce" target="_blank" rel="noreferrer">Map ↗</a></article>
+          <article class="restaurant"><span class="area">Alezio · Gallipoli day</span><h3>Le Macàre</h3><p>A well-regarded regional restaurant with a strong ingredient focus and deep Salento identity.</p><b>Reserve and combine with the west-coast loop.</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Le+Macare+Alezio" target="_blank" rel="noreferrer">Map ↗</a></article>
+          <article class="restaurant"><span class="area">Bari · bakery</span><h3>Panificio Fiore</h3><p>A historic benchmark for focaccia barese inside Bari Vecchia. Famous, busy, still useful.</p><b>Buy by weight and eat the fresh batch immediately.</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Panificio+Fiore+Bari" target="_blank" rel="noreferrer">Map ↗</a></article>
+          <article class="restaurant"><span class="area">Bari · assassina</span><h3>Al Sorso Preferito</h3><p>Longstanding restaurant strongly associated with spaghetti all'assassina before the dish became an internet fashion.</p><b>Reserve; demand is now much greater than secrecy.</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Al+Sorso+Preferito+Bari" target="_blank" rel="noreferrer">Map ↗</a></article>
+          <article class="restaurant"><span class="area">Bari · regional table</span><h3>Terranima</h3><p>A seated alternative to the snack crawl, centered on rustic Puglian recipes and regional ingredients.</p><b>Choose this when everyone wants a proper final dinner.</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Terranima+Bari" target="_blank" rel="noreferrer">Map ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="survival">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-no">08 / Keep the trip easy</span>
+          <h2>Traps & survival</h2>
+          <p class="section-note">The avoidable mistakes are mostly made behind the wheel or before ordering fish.</p>
+        </div>
+        <div class="trap-grid">
+          <article class="trap"><strong>ZTL cameras</strong><p>Navigation can route directly through restricted gates. Park outside Bari, Lecce, Otranto, Gallipoli, Ostuni and Alberobello historic cores.</p></article>
+          <article class="trap"><strong>Parking colors</strong><p>Blue is paid, white generally free, yellow reserved. A nearby sign always overrides the paint.</p></article>
+          <article class="trap"><strong>Transfer-day luggage</strong><p>Put everything in the boot before leaving Leuca. Never reorganize valuables in a sightseeing car park.</p></article>
+          <article class="trap"><strong>Whole-fish pricing</strong><p>Ask species, origin, weight and price per kilogram before the fish goes to the kitchen.</p></article>
+          <article class="trap"><strong>The two-seas myth</strong><p>The view is real; a permanent visible dividing line is not. Enjoy the geography without scheduling a miracle.</p></article>
+          <article class="trap"><strong>Boat-trip bravado</strong><p>Strong wind plus limestone coast is not a challenge to overcome. Take the captain's cancellation as useful information.</p></article>
+          <article class="trap"><strong>Very high UV</strong><p>Wind hides sunburn. Use clothing, shade, sunglasses and sunscreen even when the air feels comfortable.</p></article>
+          <article class="trap"><strong>Rental return</strong><p>Photograph fuel gauge, dashboard, parked car and key drop. Keep the final fuel receipt.</p></article>
+          <article class="trap"><strong>Thursday checkout</strong><p>The property lists 07:00, too late for a comfortable 09:05 flight with car return. Arrange a 06:00–06:15 departure.</p></article>
+        </div>
+        <div class="phrasebook">
+          <div class="phrase"><b>Dove possiamo parcheggiare senza entrare nella ZTL?</b><span>Where can we park without entering the ZTL?</span></div>
+          <div class="phrase"><b>Quale costa è più riparata oggi?</b><span>Which coast is more sheltered today?</span></div>
+          <div class="phrase"><b>Qual è il prezzo al chilo?</b><span>What is the price per kilogram?</span></div>
+          <div class="phrase"><b>Cosa avete di locale oggi?</b><span>What local food do you have today?</span></div>
+          <div class="phrase"><b>Possiamo lasciare le chiavi prima delle sei e mezza?</b><span>Can we leave the keys before 06:30?</span></div>
+          <div class="phrase"><b>Dov'è la riconsegna fuori orario?</b><span>Where is the after-hours car return?</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section check-section" id="checklist">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-no">09 / Before wheels up</span>
+          <h2>Trip checklist</h2>
+          <p class="section-note">Checks are saved on this device.</p>
+        </div>
+        <div class="check-grid">
+          <article class="check-card"><h3>Documents</h3><label class="check"><input type="checkbox"/><span>Download boarding passes</span></label><label class="check"><input type="checkbox"/><span>Offline copies of both hotel bookings</span></label><label class="check"><input type="checkbox"/><span>Driving licence and rental voucher</span></label><label class="check"><input type="checkbox"/><span>European health cards / insurance</span></label></article>
+          <article class="check-card"><h3>Car</h3><label class="check"><input type="checkbox"/><span>Confirm pickup desk and closing time</span></label><label class="check"><input type="checkbox"/><span>Check deposit, excess and fuel policy</span></label><label class="check"><input type="checkbox"/><span>Photograph every panel at pickup</span></label><label class="check"><input type="checkbox"/><span>Confirm early return / key drop</span></label></article>
+          <article class="check-card"><h3>Last night</h3><label class="check"><input type="checkbox"/><span>Arrange checkout before 07:00</span></label><label class="check"><input type="checkbox"/><span>Refuel on Wednesday evening</span></label><label class="check"><input type="checkbox"/><span>Set airport departure alarm</span></label><label class="check"><input type="checkbox"/><span>Keep bags ready in the car order</span></label></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="notes">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-no">10 / Field notes</span>
+          <h2>Useful rules</h2>
+          <p class="section-note">The small things that make an Italian road trip much easier.</p>
+        </div>
+        <div class="facts">
+          <article class="fact"><small>Historic centres</small><strong>Watch for ZTL</strong><p>Do not drive past restricted-traffic signs. Park outside old towns and walk in.</p></article>
+          <article class="fact"><small>Sea days</small><strong>Choose by wind</strong><p>With a car and two coasts, pick the calmer side each morning instead of forcing the plan.</p></article>
+          <article class="fact"><small>Parking</small><strong>Blue means paid</strong><p>Read the sign and machine carefully; white bays are generally free, yellow reserved.</p></article>
+          <article class="fact"><small>Navigation</small><strong>Save maps offline</strong><p>Download Puglia in Google Maps and pin both stays, airport rental return, and fuel.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap"><span>Puglia road book · 11–18 June 2026</span><span>Calatorii · chapter 02</span></footer>
+  <script>
+    const boxes = [...document.querySelectorAll('.check input')];
+    const saved = JSON.parse(localStorage.getItem('puglia-checklist') || '[]');
+    boxes.forEach((box, index) => {
+      box.checked = Boolean(saved[index]);
+      box.addEventListener('change', () => {
+        localStorage.setItem('puglia-checklist', JSON.stringify(boxes.map(item => item.checked)));
+      });
+    });
+
+    const navLinks = [...document.querySelectorAll('.topbar nav a')];
+    const sections = navLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+    const observer = new IntersectionObserver(entries => {
+      const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+      if (!visible) return;
+      navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${visible.target.id}`));
+    }, { rootMargin: '-20% 0px -65% 0px', threshold: [0, .1, .3] });
+    sections.forEach(section => observer.observe(section));
+  </script>
+</body>
+</html>

@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Marrakech 2026 · Ultimate Authentic Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --c-bg:#0c1520;
+  --c-card:#fffaf3;
+  --c-card2:#f5ede0;
+  --c-terra:#c0553a;
+  --c-saffron:#e8a030;
+  --c-teal:#2a7a6f;
+  --c-night:#0c1520;
+  --c-medina:#7b3f20;
+  --c-text:#1a0f05;
+  --c-muted:#6b5540;
+  --c-trap:#7a1a1a;
+  --c-gem:#0d3d2a;
+  --r:14px;
+  --font-h:'Playfair Display',Georgia,serif;
+  --font-b:'DM Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-b);background:var(--c-bg);color:var(--c-text);min-height:100vh;font-size:15px}
+
+/* ── TOPBAR ── */
+.topbar{
+  position:sticky;top:0;z-index:200;
+  background:rgba(12,21,32,0.97);backdrop-filter:blur(12px);
+  border-bottom:1px solid #1e2d3d;
+  display:flex;align-items:center;gap:0;overflow-x:auto;
+  padding:0 0.5rem;
+  font-family:var(--font-b);
+  -webkit-overflow-scrolling:touch;
+}
+.topbar::-webkit-scrollbar{display:none}
+.topbar a{
+  flex-shrink:0;color:#6b8099;font-size:0.72rem;font-weight:600;
+  letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;
+  padding:0.75rem 0.8rem;border-bottom:2px solid transparent;
+  white-space:nowrap;transition:all 0.2s;
+}
+.topbar a:hover,.topbar a.active{color:var(--c-saffron);border-bottom-color:var(--c-saffron)}
+
+/* ── HERO ── */
+.hero{
+  position:relative;height:55vw;max-height:380px;min-height:200px;
+  overflow:hidden;display:flex;align-items:flex-end;
+}
+.hero img{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;object-position:center 60%;
+  filter:brightness(0.55);
+}
+.hero-text{
+  position:relative;padding:1.5rem 1.2rem 1.2rem;
+  background:linear-gradient(to top,rgba(12,21,32,0.95) 0%,transparent 100%);
+  width:100%;
+}
+.hero-text h1{
+  font-family:var(--font-h);font-size:clamp(1.6rem,5vw,2.6rem);
+  color:var(--c-saffron);line-height:1.15;text-shadow:0 2px 20px rgba(0,0,0,0.6);
+}
+.hero-text p{
+  color:#c9aa7a;font-size:0.8rem;letter-spacing:0.12em;
+  text-transform:uppercase;margin-top:0.3rem;
+}
+.hero-badge{
+  display:inline-block;background:rgba(232,160,48,0.2);
+  border:1px solid var(--c-saffron);color:var(--c-saffron);
+  padding:0.25rem 0.75rem;border-radius:20px;font-size:0.75rem;
+  margin-top:0.5rem;letter-spacing:0.1em;
+}
+
+/* ── POSITION BAR ── */
+.pos-bar{
+  background:#070e17;border-bottom:1px solid #1a2a3a;
+  padding:0.6rem 1rem;font-family:var(--font-b);
+}
+.pos-bar-top{
+  display:flex;align-items:center;gap:0.6rem;margin-bottom:0.45rem;flex-wrap:wrap;
+}
+.pos-live{display:flex;align-items:center;gap:0.35rem;font-size:0.65rem;font-weight:700;letter-spacing:0.15em;color:var(--c-saffron);text-transform:uppercase;}
+.pos-dot-anim{width:7px;height:7px;border-radius:50%;background:var(--c-saffron);animation:liveblink 1.4s ease-in-out infinite;}
+@keyframes liveblink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.3;transform:scale(0.5)}}
+.pos-event{color:#f5e6c8;font-size:0.82rem;font-weight:600}
+.pos-next{margin-left:auto;color:#4a6070;font-size:0.72rem}
+.pos-next span{color:#8aa0b0}
+.pos-track{display:flex;align-items:center;gap:0;overflow-x:auto;padding-bottom:2px}
+.pos-track::-webkit-scrollbar{display:none}
+.pos-day-grp{display:flex;align-items:center;gap:0;flex-shrink:0}
+.pos-day-lbl{font-size:0.62rem;color:#3a5060;letter-spacing:0.1em;text-transform:uppercase;padding:0 0.4rem;white-space:nowrap}
+.pos-day-lbl.cur{color:var(--c-saffron)}
+.pos-dots{display:flex;align-items:center;gap:0}
+.ev-dot{width:8px;height:8px;border-radius:50%;border:1.5px solid #1e3040;background:#0c1520;flex-shrink:0;cursor:pointer;transition:all 0.25s}
+.ev-dot.p{background:#2a3d50;border-color:#2a3d50}
+.ev-dot.cur{background:var(--c-saffron);border-color:var(--c-saffron);width:12px;height:12px;box-shadow:0 0 0 3px rgba(232,160,48,0.2),0 0 10px rgba(232,160,48,0.5);animation:evcur 1.8s ease-in-out infinite}
+@keyframes evcur{0%,100%{box-shadow:0 0 0 3px rgba(232,160,48,0.2),0 0 10px rgba(232,160,48,0.5)}50%{box-shadow:0 0 0 6px rgba(232,160,48,0.08),0 0 20px rgba(232,160,48,0.3)}}
+.ev-conn{width:14px;height:2px;background:#131f2d;flex-shrink:0}
+.ev-conn.p{background:#2a3d50}
+.pos-sep{width:1px;height:18px;background:#1a2a3a;margin:0 0.4rem;flex-shrink:0}
+
+/* ── MAIN ── */
+main{max-width:680px;margin:0 auto;padding:1rem 0.75rem 5rem}
+
+/* ── SECTION TITLE ── */
+.sec-title{
+  font-family:var(--font-h);font-size:1.5rem;color:var(--c-saffron);
+  padding:2rem 0 0.5rem;border-bottom:1px solid #1e2d3d;margin-bottom:1.2rem;
+}
+.sec-title small{display:block;font-family:var(--font-b);font-size:0.72rem;color:#4a6070;letter-spacing:0.12em;text-transform:uppercase;margin-top:0.2rem;font-weight:400}
+
+/* ── DAY HEADER ── */
+.day-hdr{
+  background:linear-gradient(135deg,#3d1f08,#5a2e12);
+  border-radius:var(--r) var(--r) 0 0;
+  padding:1rem 1.2rem 0.8rem;
+  display:flex;align-items:flex-start;gap:0.8rem;
+  margin-top:2rem;
+}
+.day-hdr:first-child{margin-top:0}
+.day-num{
+  font-family:var(--font-h);font-size:2rem;font-weight:900;
+  color:var(--c-saffron);line-height:1;flex-shrink:0;
+}
+.day-hdr-info h2{font-size:1rem;color:#fff;font-weight:600;line-height:1.3}
+.day-hdr-info p{font-size:0.72rem;color:#c9aa7a;margin-top:0.2rem;letter-spacing:0.06em}
+.day-theme{
+  margin-left:auto;background:rgba(232,160,48,0.15);
+  border:1px solid rgba(232,160,48,0.4);color:var(--c-saffron);
+  padding:0.2rem 0.6rem;border-radius:10px;font-size:0.68rem;
+  white-space:nowrap;flex-shrink:0;align-self:center;
+}
+
+/* ── STOP CARD ── */
+.stop{
+  background:var(--c-card);border-radius:0;
+  border-left:3px solid #e0d0bb;
+  padding:0.9rem 1rem 0.9rem 1rem;
+  border-top:1px solid #ede0cc;
+  position:relative;
+}
+.stop:last-child{border-radius:0 0 var(--r) var(--r);border-bottom:none}
+.stop-img{
+  width:100%;height:140px;object-fit:cover;border-radius:10px;
+  margin-bottom:0.7rem;display:block;
+}
+.stop-time{
+  font-family:'Courier New',monospace;font-size:0.78rem;font-weight:700;
+  color:var(--c-terra);letter-spacing:0.06em;
+}
+.stop-title{
+  font-family:var(--font-h);font-size:1.05rem;color:var(--c-medina);
+  margin:0.15rem 0 0.3rem;line-height:1.2;
+}
+.stop-now{
+  display:inline-block;background:var(--c-saffron);color:#1a0f05;
+  font-size:0.6rem;font-weight:800;letter-spacing:0.14em;
+  padding:0.1rem 0.4rem;border-radius:6px;margin-left:0.4rem;
+  vertical-align:middle;text-transform:uppercase;
+}
+.stop-loc{
+  display:flex;align-items:center;gap:0.3rem;flex-wrap:wrap;
+  font-size:0.75rem;color:#999;margin-bottom:0.5rem;
+}
+.stop-desc{font-size:0.88rem;line-height:1.6;color:#3a2a1a}
+.stop-desc p{margin-bottom:0.4rem}
+.stop-desc p:last-child{margin-bottom:0}
+.tip-box{
+  background:#fff8e1;border-left:3px solid var(--c-saffron);
+  padding:0.4rem 0.6rem;border-radius:0 6px 6px 0;
+  font-size:0.78rem;color:#6b4c00;margin-top:0.5rem;line-height:1.5;
+}
+.avoid-box{
+  background:#fff0f0;border-left:3px solid var(--c-terra);
+  padding:0.4rem 0.6rem;border-radius:0 6px 6px 0;
+  font-size:0.78rem;color:#8b2020;margin-top:0.5rem;line-height:1.5;
+}
+.local-box{
+  background:#e8f5ee;border-left:3px solid var(--c-teal);
+  padding:0.4rem 0.6rem;border-radius:0 6px 6px 0;
+  font-size:0.78rem;color:#0d3d2a;margin-top:0.5rem;line-height:1.5;
+}
+.price-tag{
+  display:inline-block;background:#edf7f5;color:var(--c-teal);
+  border:1px solid #b8e0da;padding:0.15rem 0.5rem;border-radius:10px;
+  font-size:0.72rem;margin-top:0.4rem;font-family:var(--font-b);
+}
+.opt-tag{
+  display:inline-block;background:#f0eefa;color:#6a4fa0;
+  border:1px solid #c5b8e8;padding:0.1rem 0.4rem;border-radius:8px;
+  font-size:0.68rem;margin-left:0.3rem;vertical-align:middle;
+}
+
+/* ── MAP LINK ── */
+a.map-btn{
+  display:inline-flex;align-items:center;gap:0.2rem;
+  background:#edf7f5;border:1px solid #b8e0da;color:var(--c-teal);
+  padding:0.15rem 0.5rem;border-radius:8px;font-size:0.7rem;
+  font-weight:600;text-decoration:none;transition:all 0.15s;
+  font-family:var(--font-b);white-space:nowrap;
+}
+a.map-btn:hover{background:var(--c-teal);color:#fff;border-color:var(--c-teal)}
+
+/* ── OPTION CARDS ── */
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:0.6rem;margin-top:0.6rem}
+.opt-card{background:var(--c-card2);border:1px solid #ddd0bb;border-radius:10px;padding:0.7rem}
+.opt-lbl{font-size:0.62rem;font-weight:700;letter-spacing:0.12em;color:var(--c-terra);text-transform:uppercase;margin-bottom:0.25rem}
+.opt-card h4{font-size:0.88rem;color:var(--c-medina);margin-bottom:0.2rem}
+.opt-card p{font-size:0.78rem;color:#555;line-height:1.45}
+@media(max-width:400px){.opts{grid-template-columns:1fr}}
+
+/* ── FOOD BIBLE ── */
+.food-intro{
+  font-size:0.82rem;color:#c9aa7a;line-height:1.6;
+  margin-bottom:1.2rem;font-family:var(--font-b);
+}
+.tanjia-hero{
+  background:linear-gradient(135deg,#3d1f00,#5a2e00);
+  border:2px solid var(--c-saffron);border-radius:12px;
+  padding:1.2rem;margin-bottom:1.5rem;color:#f5e6c8;
+  position:relative;overflow:hidden;
+}
+.tanjia-hero::after{
+  content:'🏺';font-size:4rem;position:absolute;right:0.5rem;top:50%;
+  transform:translateY(-50%);opacity:0.12;pointer-events:none;
+}
+.excl-badge{
+  display:inline-block;background:var(--c-saffron);color:#1a0f05;
+  font-size:0.6rem;font-weight:900;letter-spacing:0.14em;text-transform:uppercase;
+  padding:0.15rem 0.5rem;border-radius:6px;margin-bottom:0.5rem;
+}
+.tanjia-hero h3{font-family:var(--font-h);font-size:1.1rem;color:var(--c-saffron);margin-bottom:0.4rem}
+.tanjia-hero p{font-size:0.82rem;line-height:1.55;opacity:0.9;margin-bottom:0.3rem}
+.tanjia-where{display:flex;gap:0.6rem;margin-top:0.8rem;flex-wrap:wrap}
+.tw-item{
+  background:rgba(232,160,48,0.12);border:1px solid rgba(232,160,48,0.35);
+  border-radius:8px;padding:0.4rem 0.7rem;font-size:0.74rem;color:#e8c070;flex:1;min-width:130px;
+}
+.tw-item strong{display:block;color:var(--c-saffron);font-size:0.67rem;margin-bottom:0.1rem;letter-spacing:0.06em;text-transform:uppercase}
+
+.food-cat{
+  font-size:0.68rem;letter-spacing:0.15em;text-transform:uppercase;
+  color:var(--c-terra);font-weight:700;
+  padding:0.3rem 0;border-bottom:1px solid #2a1a0a;margin:1.2rem 0 0.8rem;
+  font-family:var(--font-b);
+}
+.food-grid{display:grid;grid-template-columns:1fr 1fr;gap:0.7rem}
+@media(max-width:360px){.food-grid{grid-template-columns:1fr}}
+.fc{
+  background:var(--c-card2);border:1px solid #ddd0bb;border-radius:10px;
+  padding:0.75rem;display:flex;flex-direction:column;gap:0.25rem;
+}
+.fc img{width:100%;height:80px;object-fit:cover;border-radius:7px;margin-bottom:0.3rem}
+.fc .en{font-size:0.9rem;font-weight:700;color:var(--c-medina);font-family:var(--font-h)}
+.fc .ar{font-size:0.82rem;color:#aaa;direction:rtl;text-align:right;font-family:Arial,sans-serif}
+.fc .desc{font-size:0.76rem;color:#555;line-height:1.45;flex:1}
+.fc .where{font-size:0.68rem;color:var(--c-teal);margin-top:0.2rem}
+.fc .price{
+  display:inline-block;background:#edf7f5;color:var(--c-teal);
+  border:1px solid #b8e0da;padding:0.1rem 0.4rem;border-radius:7px;
+  font-size:0.68rem;margin-top:0.15rem;align-self:flex-start;
+}
+.fc .warn{font-size:0.68rem;color:#8b2020;background:#fff0f0;padding:0.2rem 0.4rem;border-radius:4px;margin-top:0.2rem}
+
+/* ── GEMS ── */
+.gems-grid{display:grid;grid-template-columns:1fr;gap:0.8rem}
+.gem{
+  background:#f0faf6;border:1px solid #b8e0cc;border-radius:12px;
+  padding:0.9rem;border-left:4px solid var(--c-teal);
+}
+.gem .src{font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--c-teal);font-weight:700;margin-bottom:0.3rem}
+.gem h4{font-family:var(--font-h);font-size:1rem;color:#0d3d2a;margin-bottom:0.15rem}
+.gem .ar{font-size:0.85rem;color:#2a7a6f;direction:rtl;text-align:right;font-family:Arial,sans-serif;margin-bottom:0.3rem}
+.gem p{font-size:0.82rem;color:#333;line-height:1.5}
+.gem .gp{font-size:0.75rem;color:var(--c-teal);margin-top:0.3rem;font-weight:600}
+
+/* ── TRAPS ── */
+.traps-grid{display:grid;grid-template-columns:1fr;gap:0.8rem}
+.trap{
+  background:#fff5f5;border:1px solid #f0c0c0;border-radius:12px;
+  padding:0.9rem;border-left:4px solid var(--c-terra);
+}
+.trap .tn{font-size:0.62rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--c-terra);margin-bottom:0.25rem}
+.trap h4{font-size:0.95rem;color:#5a1a1a;margin-bottom:0.3rem;font-family:var(--font-h)}
+.trap p{font-size:0.82rem;color:#444;line-height:1.5}
+.trap .counter{
+  background:#e8f5ee;border-radius:6px;padding:0.35rem 0.5rem;
+  font-size:0.78rem;color:#0d3d2a;margin-top:0.5rem;line-height:1.4;
+}
+.gold-rule{
+  background:#fff5f5;border:2px solid var(--c-terra);border-radius:10px;
+  padding:0.9rem;margin-top:1rem;
+}
+.gold-rule strong{color:var(--c-terra);font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;display:block;margin-bottom:0.4rem}
+.gold-rule p{font-size:0.82rem;color:#444;line-height:1.5}
+
+/* ── CHECKLIST ── */
+.cl-wrap{background:var(--c-card);border-radius:var(--r);overflow:hidden;margin-top:0.5rem}
+.cl-hdr{padding:0.8rem 1rem;background:linear-gradient(90deg,#0d3d36,#0a2a24);color:var(--c-saffron);font-size:0.9rem;letter-spacing:0.06em;font-weight:600}
+.cl-prog{background:#111820;padding:0.7rem 1rem;border-top:1px solid #1e2d3d}
+.cl-prog-lbl{font-size:0.7rem;color:#aab0bc;margin-bottom:0.3rem;letter-spacing:0.08em}
+.cl-bar{height:5px;background:#1e2d3d;border-radius:3px;overflow:hidden}
+.cl-fill{height:100%;background:linear-gradient(90deg,var(--c-teal),var(--c-saffron));width:0%;transition:width 0.4s;border-radius:3px}
+.cl-body{padding:1rem;display:grid;grid-template-columns:1fr;gap:0}
+.cl-grp{margin-bottom:1rem}
+.cl-grp h4{font-size:0.68rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--c-terra);margin-bottom:0.4rem;font-family:var(--font-b);font-weight:700}
+.ci{display:flex;align-items:flex-start;gap:0.5rem;margin-bottom:0.35rem;cursor:pointer;user-select:none}
+.ci input{appearance:none;-webkit-appearance:none;width:15px;height:15px;border:2px solid #bbb;border-radius:3px;flex-shrink:0;margin-top:2px;cursor:pointer;transition:all 0.15s;position:relative}
+.ci input:checked{background:var(--c-teal);border-color:var(--c-teal)}
+.ci input:checked::after{content:'✓';position:absolute;top:-2px;left:1px;color:#fff;font-size:10px;font-weight:700}
+.ci label{font-size:0.82rem;line-height:1.4;color:#333;cursor:pointer}
+.ci input:checked + label{text-decoration:line-through;color:#999}
+
+/* ── TIPS ── */
+.tips-card{background:#1a0f05;border:1px solid #3d2a10;border-radius:var(--r);padding:1.2rem;color:#c9aa7a;margin-top:1.5rem}
+.tips-card h3{color:var(--c-saffron);font-size:0.9rem;letter-spacing:0.1em;margin-bottom:0.8rem;font-family:var(--font-h)}
+.tip-r{display:flex;gap:0.5rem;font-size:0.8rem;line-height:1.4;padding:0.35rem 0;border-bottom:1px solid #2a1a05}
+.tip-r strong{color:var(--c-saffron);white-space:nowrap;flex-shrink:0}
+.tip-r:last-child{border-bottom:none}
+
+/* ── SHOP / SIGHTS ── */
+.shop-grid,.sights-grid{display:grid;grid-template-columns:1fr;gap:0.8rem}
+.shop-item{
+  background:#fdf8ef;border:1px solid #e8d5b0;border-radius:12px;
+  padding:0.9rem;border-left:4px solid var(--c-saffron);
+}
+.shop-item .si-cat{font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--c-saffron);font-weight:700;margin-bottom:0.3rem}
+.shop-item h4{font-family:var(--font-h);font-size:1rem;color:var(--c-medina);margin-bottom:0.15rem}
+.shop-item p{font-size:0.82rem;color:#333;line-height:1.5}
+.shop-item .si-tip{font-size:0.75rem;color:#6b4c00;background:#fff8e1;border-left:3px solid var(--c-saffron);padding:0.3rem 0.5rem;border-radius:0 5px 5px 0;margin-top:0.4rem}
+.shop-item .si-warn{font-size:0.75rem;color:#8b2020;background:#fff0f0;border-left:3px solid var(--c-terra);padding:0.3rem 0.5rem;border-radius:0 5px 5px 0;margin-top:0.4rem}
+.sight-card{
+  background:#f0faf6;border:1px solid #b8e0cc;border-radius:12px;
+  padding:0.9rem;border-left:4px solid var(--c-teal);
+}
+.sight-card .sc-src{font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--c-teal);font-weight:700;margin-bottom:0.3rem}
+.sight-card h4{font-family:var(--font-h);font-size:1rem;color:#0d3d2a;margin-bottom:0.15rem}
+.sight-card .ar{font-size:0.85rem;color:#2a7a6f;direction:rtl;text-align:right;font-family:Arial,sans-serif;margin-bottom:0.3rem}
+.sight-card p{font-size:0.82rem;color:#333;line-height:1.5}
+.sight-card .sc-tip{font-size:0.75rem;color:#0d3d2a;background:#e8f5ee;border-left:3px solid var(--c-teal);padding:0.3rem 0.5rem;border-radius:0 5px 5px 0;margin-top:0.4rem}
+@media(min-width:600px){
+  .shop-grid{grid-template-columns:1fr 1fr}
+  .sights-grid{grid-template-columns:1fr 1fr}
+}
+
+/* ── SOURCES FOOTER ── */
+footer{text-align:center;padding:1.5rem 1rem;font-size:0.72rem;color:#2a3d50;font-family:var(--font-b);line-height:1.8}
+footer a{color:#4a6070;text-decoration:none}
+footer a:hover{color:var(--c-saffron)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:500px){
+  .day-theme{display:none}
+  .stop-img{height:120px}
+  .fc img{height:65px}
+}
+@media(min-width:600px){
+  .gems-grid{grid-template-columns:1fr 1fr}
+  .traps-grid{grid-template-columns:1fr 1fr}
+  .cl-body{grid-template-columns:1fr 1fr;gap:0 2rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ── TOPBAR ── -->
+<div class="topbar" id="topbar">
+  <a href="index.html">← Trips</a>
+  <a href="#day1">📅 Mon</a>
+  <a href="#day2">Tue</a>
+  <a href="#day3">Wed</a>
+  <a href="#day4">Thu</a>
+  <a href="#sights">🏛 Sights</a>
+  <a href="#food">🍽 Food</a>
+  <a href="#gems">💎 Gems</a>
+  <a href="#shop">🛍 Shop</a>
+  <a href="#traps">⚠ Traps</a>
+  <a href="#checklist">☑ List</a>
+</div>
+
+<!-- ── HERO ── -->
+<div class="hero">
+  <img src="https://images.unsplash.com/photo-1587974928442-77dc3e0dba72?w=900&h=380&fit=crop&auto=format&q=85" alt="Jemaa el-Fna market, Marrakech" loading="lazy"/>
+  <div class="hero-text">
+    <h1>مراكش<br>Marrakech</h1>
+    <p>Ultimate Non-Tourist Guide · May 18–21, 2026</p>
+    <div class="hero-badge">📍 Radisson Blu Carré Eden · Gueliz</div>
+  </div>
+</div>
+
+<!-- ── POSITION BAR ── -->
+<div class="pos-bar">
+  <div class="pos-bar-top">
+    <div class="pos-live"><div class="pos-dot-anim"></div>Live</div>
+    <div class="pos-event" id="pb-current">Calculating...</div>
+    <div class="pos-next">Next: <span id="pb-next">—</span></div>
+  </div>
+  <div class="pos-track" id="pb-track"></div>
+</div>
+
+<main>
+
+<!-- ════════════════════════════ -->
+<!-- DAY 1 · MONDAY MAY 18       -->
+<!-- ════════════════════════════ -->
+<div id="day1">
+<div class="sec-title">Day 1 · Monday, May 18<small>Available from 18:00 · First Night · The Square Awakens</small></div>
+
+<div class="day-hdr">
+  <div class="day-num">01</div>
+  <div class="day-hdr-info">
+    <h2>Monday, May 18 — Today</h2>
+    <p>Medina · Jemaa el-Fna Square</p>
+  </div>
+  <div class="day-theme">Medina</div>
+</div>
+
+<div class="stop" data-date="2026-05-18" data-h="18" data-m="0" id="ev-0">
+  <div class="stop-time">18:00</div>
+  <div class="stop-title">Leave Radisson Blu<span id="now-0"></span></div>
+  <div class="stop-loc">
+    📍 Hotel lobby, Gueliz
+    <a href="https://www.google.com/maps/search/Radisson+Blu+Carre+Eden+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺 Map</a>
+  </div>
+  <div class="stop-desc">
+    <p>Take a petit taxi (red) — agree <strong>20–30 DH</strong> before getting in, never use the meter. Or walk 20 min south on Avenue Mohamed VI to Koutoubia. Journey time: ~15 min by taxi.</p>
+    <div class="tip-box">💡 Say "Jemaa el-Fna, shukran" — every driver knows it. If they say "closed today, I know better place" → get out immediately.</div>
+    <div class="avoid-box">⚠ Don't say yes to any taxi meter. Medina from Gueliz = max 30 DH, always.</div>
+  </div>
+</div>
+
+<div class="stop" data-date="2026-05-18" data-h="18" data-m="20" id="ev-1">
+  <img src="https://images.unsplash.com/flagged/photo-1553617569-8ef7a8da3146?w=700&h=140&fit=crop&auto=format&q=85" alt="Spices at Marrakech market" loading="lazy" class="stop-img"/>
+  <div class="stop-time">18:20</div>
+  <div class="stop-title">Souk des Épices + Souk des Teinturiers<span id="now-1"></span></div>
+  <div class="stop-loc">
+    📍 Rahba Kedima → Souk des Teinturiers
+    <a href="https://www.google.com/maps/search/Rahba+Kedima+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺 Map</a>
+  </div>
+  <div class="stop-desc">
+    <p>The spice market at golden hour: saffron strands, ras el hanout, dried rose petals, argan oil. Then the <strong>Dyers' Souk</strong> — skeins of colored wool hang overhead in narrow alleys. This is where locals shop, not a museum. Rahba Kedima ("Witch Square") alongside it: medicinal herbs, dried chameleons, kohl. Just observe.</p>
+    <div class="avoid-box">⚠ Ignore men who approach offering to "show you the real souk." Free guides expect 100–200 DH and turn hostile if refused.</div>
+    <div class="local-box">🟢 Arabic guide tip (ابن بطوطة): follow the smell of cumin and dried rose, not the sound of English — that's where the real market is.</div>
+  </div>
+</div>
+
+<div class="stop" data-date="2026-05-18" data-h="19" data-m="15" id="ev-2">
+  <div class="stop-time">19:15</div>
+  <div class="stop-title">Rooftop Sundowner over the Square<span id="now-2"></span></div>
+  <div class="stop-loc">
+    📍 Les Terrasses de l'Alhambra · north side
+    <a href="https://www.google.com/maps/search/Les+Terrasses+de+l+Alhambra+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺 Map</a>
+    <a href="https://www.google.com/maps/search/Cafe+des+Epices+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺 Café des Épices</a>
+  </div>
+  <div class="stop-desc">
+    <p>Watch the square transform from above as 50+ stalls set up below. Fresh orange juice from any vendor = <strong>4 DH</strong> (non-negotiable Marrakech institution). Mint tea with ginseng + cinnamon = 3–5 DH.</p>
+    <p>Alternative: <strong>Café des Épices</strong> in Rahba Kedima — ochre walls, fewer tourists, similar view, better coffee. Arrive 1 hr before sunset for best seat at either.</p>
+    <div class="tip-box">💡 Café de France on the north square is also classic — historic building, honest prices, Atlas Mountain views at sunset.</div>
+  </div>
+  <span class="price-tag">☕ 3–20 DH for drinks</span>
+</div>
+
+<div class="stop" data-date="2026-05-18" data-h="20" data-m="0" id="ev-3">
+  <img src="https://images.unsplash.com/photo-1518978478775-2915324171f5?w=700&h=140&fit=crop&auto=format&q=85" alt="Jemaa el-Fna at night" loading="lazy" class="stop-img"/>
+  <div class="stop-time">20:00</div>
+  <div class="stop-title">Jemaa el-Fna Peaks — Gnawa &amp; Storytellers<span id="now-3"></span></div>
+  <div class="stop-loc">
+    📍 Place Jemaa el-Fna · Medina
+    <a href="https://www.google.com/maps/search/Jemaa+el-Fna+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺 Map</a>
+  </div>
+  <div class="stop-desc">
+    <p>Navigate toward the <strong>Gnawa musicians</strong> — men in blue robes playing the guembri (3-string bass lute) and krakeb (metal castanets). Their circles form deeper in the square, away from the tourist perimeter. This is authentic Sufi trance music (lila), not a performance for tourists. UNESCO-listed. The drone and rhythm are hypnotic.</p>
+    <p>Also look for: <em>halqa</em> storytellers performing in Darija (Moroccan Arabic), fire eaters, acrobatic troupes. These circles only form after dark — the square at dusk is the real Marrakech.</p>
+    <div class="avoid-box">⚠ Monkey + snake handlers: agree price BEFORE approaching. A photo costs 20–50 DH min. Never just watch from close range — agree or walk.</div>
+  </div>
+</div>
+
+<div class="stop" data-date="2026-05-18" data-h="21" data-m="0" id="ev-4">
+  <div class="stop-time">21:00</div>
+  <div class="stop-title">Dinner<span id="now-4"></span></div>
+  <div class="stop-loc">📍 Jemaa el-Fna · Medina</div>
+  <div class="stop-desc">
+    <div class="opts">
+      <div class="opt-card">
+        <div class="opt-lbl">Option A · Local Classic</div>
+        <h4>Chez Chegrouni <a href="https://www.google.com/maps/search/Chez+Chegrouni+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></h4>
+        <p>3 terraces directly overlooking the square. Tajines, couscous, harira. Loved by locals for decades. Open until midnight.</p>
+      </div>
+      <div class="opt-card">
+        <div class="opt-lbl">Option B · Street Immersion</div>
+        <h4>Jemaa el-Fna Stalls</h4>
+        <p>50 stalls under white tents. Walk past front row (tourist prices) to the inner rows. Try: harira 5 DH, brochettes 8 DH, babbouche (snails) 10 DH, merguez.</p>
+      </div>
+    </div>
+    <div class="avoid-box">⚠ No printed menu = negotiated price. Agree BEFORE sitting. Hailer grabs your arm? Walk away, no explanation needed.</div>
+    <div class="local-box">🟢 Two streets back from the square = -25% price, same quality (Heerby.ma). Look for plastic chairs and Arabic-only menu board.</div>
+  </div>
+  <span class="price-tag">🍽 60–150 DH · Chegrouni · 30–80 DH · stalls</span>
+</div>
+
+<div class="stop" data-date="2026-05-18" data-h="22" data-m="30" id="ev-5">
+  <div class="stop-time">22:30</div>
+  <div class="stop-title">Koutoubia + Mint Tea Ceremony<span id="now-5"></span></div>
+  <div class="stop-loc">
+    📍 Koutoubia Mosque · 5 min west of square
+    <a href="https://www.google.com/maps/search/Koutoubia+Mosque+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺 Map</a>
+  </div>
+  <div class="stop-desc">
+    <p>The 12th-century minaret (built 1158–1199) was the tallest structure in Morocco for 800 years and became the model for the Giralda in Seville and the Hassan Tower in Rabat. Beautifully lit at night — the geometry of the carved stone screens is extraordinary. Free from outside (non-Muslims cannot enter mosques in Morocco).</p>
+    <p>Then: find a medina café for the full <strong>atay ceremony</strong>. Tea is poured from height (up to 1 meter) to create foam. The ritual has a saying: "First glass bitter as life, second sweet as love, third gentle as death." Take the time. Sit. Breathe.</p>
+  </div>
+  <span class="price-tag">🕌 Free exterior · ☕ 5–15 DH for tea</span>
+</div>
+</div><!-- /day1 -->
+
+<!-- ════════════════════════════ -->
+<!-- DAY 2 · TUESDAY MAY 19      -->
+<!-- ════════════════════════════ -->
+<div id="day2">
+<div class="day-hdr" style="margin-top:2.5rem">
+  <div class="day-num">02</div>
+  <div class="day-hdr-info">
+    <h2>Tuesday, May 19</h2>
+    <p>Hammam · Palace Feast · Live Music</p>
+  </div>
+  <div class="day-theme">Mellah · Bab Agnaou</div>
+</div>
+
+<div class="stop" data-date="2026-05-19" data-h="17" data-m="0" id="ev-6">
+  <img src="https://images.unsplash.com/photo-1618423205267-e95744f57edf?w=700&h=140&fit=crop&auto=format&q=85" alt="Marrakech medina street" loading="lazy" class="stop-img"/>
+  <div class="stop-time">17:00</div>
+  <div class="stop-title">Traditional Hammam — Les Bains de Marrakech<span id="now-6"></span></div>
+  <div class="stop-loc">
+    📍 2 Derb Sedra, Bab Agnaou · Medina
+    <a href="https://www.google.com/maps/search/Les+Bains+de+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺 Map</a>
+  </div>
+  <div class="stop-desc">
+    <p><strong>Book in advance.</strong> Classic circuit: steam room → kese scrub (savon beldi black soap + exfoliation glove) → ghassoul clay mask → massage. Stone floors, real heat, no Instagram-friendly frills.</p>
+    <p>The hammam tradition in Marrakech predates the medina itself — the neighborhood hammam (حمام الحي) was where the community met before running water existed. Closes 19:30.</p>
+    <div class="tip-box">💡 Bring flip-flops. Wear their wrap. Tip the attendant 20–30 DH after. For the most authentic version: ask the hotel about the nearest neighborhood hammam (حمام الحي) — 20–30 DH for visitors, pure function, zero pretense.</div>
+  </div>
+  <span class="price-tag">💆 250–400 DH at Les Bains</span>
+</div>
+
+<div class="stop" data-date="2026-05-19" data-h="19" data-m="0" id="ev-7">
+  <div class="stop-time">19:00</div>
+  <div class="stop-title">Mellah Evening Walk<span id="now-7"></span></div>
+  <div class="stop-loc">
+    📍 Mellah (Jewish Quarter) · near Palais el-Badi
+    <a href="https://www.google.com/maps/search/Mellah+Jewish+Quarter+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺 Map</a>
+  </div>
+  <div class="stop-desc">
+    <p>Marrakech's Mellah was established in 1558 by the Saadian sultan, making it one of the oldest Jewish quarters in Morocco. At its peak, 40,000 Jews lived here. The covered food market at dusk sells olives, preserved lemons, spices, and produce at real local prices — completely different atmosphere from the tourist souk.</p>
+    <p>Look up: the <strong>wrought-iron balconies</strong> with Star of David motifs are unique in the medina — Moorish arches below, European-Jewish ironwork above. A living architectural hybrid.</p>
+    <div class="tip-box">💡 Market closes around 19:30 — arrive early to see it active. The <strong>Miaara Jewish Cemetery</strong> is one of the oldest in Morocco, open to respectful visitors.</div>
+  </div>
+</div>
+
+<div class="stop" data-date="2026-05-19" data-h="20" data-m="0" id="ev-8">
+  <img src="https://images.unsplash.com/photo-1628962601069-ffe240250c35?w=700&h=140&fit=crop&auto=format&q=85" alt="Moroccan riad interior with fountain" loading="lazy" class="stop-img"/>
+  <div class="stop-time">20:00</div>
+  <div class="stop-title">Grand Dinner — Dar Yacout<span id="now-8"></span></div>
+  <div class="stop-loc">
+    📍 79 Derb Sidi Ahmed Soussi · Medina
+    <a href="https://www.google.com/maps/search/Dar+Yacout+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺 Map</a>
+  </div>
+  <div class="stop-desc">
+    <p>A 16th-century palace riad — the interior was designed by American architect Bill Willis, who transformed decaying riads into masterpieces from the 1960s onward. Zellij tilework, carved cedar ceilings, candlelight on the rooftop terrace.</p>
+    <p>The multi-course <strong>diffa</strong> (ceremonial feast): <em>bastilla</em> (pigeon pie, almonds, cinnamon, powdered sugar), multiple tagines, <em>mechoui</em> (slow-roasted lamb), couscous with seven vegetables, Moroccan pastries. <strong>Live oud music on the rooftop.</strong> Order: bastilla first, then chicken tagine with preserved lemon, then seffa to finish.</p>
+    <div class="tip-box">💡 Reserve 2–3 days ahead. Dress up — this is one of the most beautiful rooms in Marrakech. Arrive before 20:30 to see the candlelit courtyard before other guests fill it.</div>
+  </div>
+  <span class="price-tag">🏛 600–900 DH / person · book ahead</span>
+</div>
+
+<div class="stop" data-date="2026-05-19" data-h="22" data-m="30" id="ev-9">
+  <div class="stop-time">22:30</div>
+  <div class="stop-title">Late Evening — Live Music<span id="now-9"></span></div>
+  <div class="stop-loc">📍 Palais Jad Mahal or Comptoir Darna</div>
+  <div class="stop-desc">
+    <div class="opts">
+      <div class="opt-card">
+        <div class="opt-lbl">Intimate · Live Music</div>
+        <h4>Palais Jad Mahal <a href="https://www.google.com/maps/search/Palais+Jad+Mahal+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></h4>
+        <p>10 Rue Haroun Errachid. Indo-oriental decor, excellent live group, late bar. Popular with wealthy Marrakchis.</p>
+      </div>
+      <div class="opt-card">
+        <div class="opt-lbl">Lively · Belly Dancing</div>
+        <h4>Comptoir Darna <a href="https://www.google.com/maps/search/Comptoir+Darna+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></h4>
+        <p>Ave Echouhada. Belly dancers, food and drinks. Opens 20:00, until 3:00. Mixed local and tourist crowd.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div><!-- /day2 -->
+
+<!-- ════════════════════════════ -->
+<!-- DAY 3 · WEDNESDAY MAY 20    -->
+<!-- ════════════════════════════ -->
+<div id="day3">
+<div class="day-hdr" style="margin-top:2.5rem">
+  <div class="day-num">03</div>
+  <div class="day-hdr-info">
+    <h2>Wednesday, May 20</h2>
+    <p>Desert Sunset · Modern Marrakech</p>
+  </div>
+  <div class="day-theme">Agafay · Gueliz</div>
+</div>
+
+<div class="stop" data-date="2026-05-20" data-h="17" data-m="0" id="ev-10">
+  <img src="https://images.unsplash.com/photo-1542838309-e4b2b4b65507?w=700&h=140&fit=crop&auto=format&q=85" alt="Desert landscape, Morocco" loading="lazy" class="stop-img"/>
+  <div class="stop-time">17:00</div>
+  <div class="stop-title">Choose Your Evening Path<span id="now-10"></span></div>
+  <div class="stop-loc">📍 Hotel pickup or local departure</div>
+  <div class="stop-desc">
+    <div class="opts">
+      <div class="opt-card">
+        <div class="opt-lbl">Path A · Out of the City</div>
+        <h4>Agafay Desert Sunset <a href="https://www.google.com/maps/search/Agafay+Desert+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></h4>
+        <p>Book tour (~$30–37/person). Rocky plateau 30 min from city. Quad bikes → campfire → traditional dinner (tagine, musicians, fire performers) → return ~22:30.</p>
+      </div>
+      <div class="opt-card">
+        <div class="opt-lbl">Path B · City Evening</div>
+        <h4>La Mamounia Bar <a href="https://www.google.com/maps/search/La+Mamounia+Hotel+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></h4>
+        <p>Ave Bab Jdid. 1920s palace. One cocktail (~200 DH) in the gardens worth it for the architecture alone — then walk to dinner in Gueliz.</p>
+      </div>
+    </div>
+    <div class="tip-box">💡 La Mamounia was designed in 1923 by Henri Prost. Churchill painted the garden here. The bar doesn't require a hotel stay — dress smartly and walk in.</div>
+  </div>
+</div>
+
+<div class="stop" data-date="2026-05-20" data-h="20" data-m="0" id="ev-11">
+  <div class="stop-time">20:00</div>
+  <div class="stop-title">Dinner in Gueliz<span id="now-11"></span> <span class="opt-tag">Path B or after desert return</span></div>
+  <div class="stop-loc">📍 Gueliz · 5–10 min walk from Radisson Blu</div>
+  <div class="stop-desc">
+    <p>Gueliz is the French-built "new city" from 1912. Less atmospheric than the medina but the restaurants are honest, less hustled, and some of the best food in Marrakech is here.</p>
+    <div class="opts">
+      <div class="opt-card">
+        <div class="opt-lbl">Authentic · Female Chefs</div>
+        <h4>Sahbi Sahbi <a href="https://www.google.com/maps/search/Sahbi+Sahbi+Restaurant+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></h4>
+        <p>Collective of Moroccan female home cooks (the "dada" tradition). Regional dishes you won't find in medina restaurants. Open kitchen. Book ahead.</p>
+      </div>
+      <div class="opt-card">
+        <div class="opt-lbl">Social · Sharing Plates</div>
+        <h4>Chez Mmima <a href="https://www.google.com/maps/search/Chez+Mmima+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></h4>
+        <p>Family recipe harira, Moroccan classics. Warm, homey. Locals return here regularly. Friendly prices — not a tourist-facing restaurant.</p>
+      </div>
+    </div>
+    <div class="local-box">🟢 Also: Mizaan (tapas-Moroccan, kefta, labneh, social) · +61 (modern Moroccan, smoked tuna croquettes, organic produce)</div>
+  </div>
+  <span class="price-tag">🍽 150–300 DH / person</span>
+</div>
+</div><!-- /day3 -->
+
+<!-- ════════════════════════════ -->
+<!-- DAY 4 · THURSDAY MAY 21     -->
+<!-- ════════════════════════════ -->
+<div id="day4">
+<div class="day-hdr" style="margin-top:2.5rem">
+  <div class="day-num">04</div>
+  <div class="day-hdr-info">
+    <h2>Thursday, May 21 — Last Night</h2>
+    <p>Deep Medina · Tanjia · Farewell Gnawa</p>
+  </div>
+  <div class="day-theme">Souk Deep · Nomad</div>
+</div>
+
+<div class="stop" data-date="2026-05-21" data-h="17" data-m="0" id="ev-12">
+  <div class="stop-time">17:00</div>
+  <div class="stop-title">Deep Souk Circuit — The Working Medina<span id="now-12"></span></div>
+  <div class="stop-loc">
+    📍 Souk el-Kebir → Souk Cherratine → Rahba Kedima
+    <a href="https://www.google.com/maps/search/Souk+el+Kebir+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺 Map</a>
+  </div>
+  <div class="stop-desc">
+    <p>Go through <strong>Souk el-Kebir</strong> into the residential sections: cobblers, carpenters, metalworkers, tailors working in cells no bigger than a wardrobe. This is a functioning urban workshop district, unchanged for 500 years.</p>
+    <p><strong>Souk Cherratine</strong> — leather workers. <a href="https://www.google.com/maps/search/Souk+Cherratine+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a> The tanneries of Marrakech predate the famous Fez tanneries — less photographed, more accessible.</p>
+    <div class="tip-box">💡 First price in any souk = 3–5× the real price. Walk away once. They'll follow with the real number. This is not rudeness — it's the established bargaining protocol.</div>
+    <div class="local-box">🟢 Side alley off Souk el-Kebir toward Bab Taghzout: metal workshop district. No English signs, no tourists. Pure craft.</div>
+  </div>
+</div>
+
+<div class="stop" data-date="2026-05-21" data-h="17" data-m="45" id="ev-13">
+  <div class="stop-time">17:45</div>
+  <div class="stop-title">Order the Tanjia — Marrakech Exclusive Dish<span id="now-13"></span></div>
+  <div class="stop-loc">
+    📍 Souk Ableuh butchers · near Jemaa el-Fna south
+    <a href="https://www.google.com/maps/search/Souk+Ableuh+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺 Map</a>
+  </div>
+  <div class="stop-desc">
+    <p>The <strong>tanjia</strong> (طنجية) is a clay urn AND the dish. The butcher fills it with lamb, preserved lemon, cumin, saffron, and ras el hanout, seals it with paper, and sends it to the neighborhood hammam furnace where it slow-cooks for 6–8 hours in the embers. The result: meat that falls from the bone, flavored by century-old smoke.</p>
+    <p><strong>This dish exists only in Marrakech.</strong> It cannot be replicated elsewhere — the hammam furnace and the clay from local potters are part of the recipe. Order one for tonight, or eat at Le Tanjia restaurant instead.</p>
+    <div class="tip-box">💡 Say "tanjia pour ce soir, s'il vous plaît" to any butcher near the south entrance of the square. Cost: 60–100 DH for the urn. They handle the rest. Pickup at hammam closing time (~21:00).</div>
+  </div>
+  <span class="price-tag">🏺 60–100 DH self-order · 120–180 DH at Le Tanjia restaurant</span>
+</div>
+
+<div class="stop" data-date="2026-05-21" data-h="18" data-m="30" id="ev-14">
+  <img src="https://images.unsplash.com/photo-1561642769-1bca263542e0?w=700&h=140&fit=crop&auto=format&q=85" alt="Marrakech city at sunset" loading="lazy" class="stop-img"/>
+  <div class="stop-time">18:30</div>
+  <div class="stop-title">Sundowner at Nomad Rooftop<span id="now-14"></span></div>
+  <div class="stop-loc">
+    📍 Derb Berdaa 1, near Rahba Kedima
+    <a href="https://www.google.com/maps/search/Nomad+Restaurant+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺 Map</a>
+  </div>
+  <div class="stop-desc">
+    <p>Rooftop restaurant with panoramic views over the medina roofscape — terracotta rooftops, minarets, and distant Atlas Mountains at dusk. Good for fresh juice, cocktail, or light starters (cumin calamari, cauliflower with spiced labneh, harissa chicken) as the light fades.</p>
+    <div class="tip-box">💡 Less crowded alternative: Le Slimane — hummus gnocchi with truffle, mocktails. <a href="https://www.google.com/maps/search/Le+Slimane+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></div>
+  </div>
+  <span class="price-tag">🥂 100–250 DH drinks + starters</span>
+</div>
+
+<div class="stop" data-date="2026-05-21" data-h="19" data-m="30" id="ev-15">
+  <div class="stop-time">19:30</div>
+  <div class="stop-title">Farewell Dinner<span id="now-15"></span></div>
+  <div class="stop-loc">📍 Medina</div>
+  <div class="stop-desc">
+    <div class="opts">
+      <div class="opt-card">
+        <div class="opt-lbl">Most Local</div>
+        <h4>Amal Centre <a href="https://www.google.com/maps/search/Amal+Restaurant+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></h4>
+        <p>Social cooperative employing disadvantaged Moroccan women. Lentil salads, fish tagine, fresh bread. Very cheap, very real.</p>
+      </div>
+      <div class="opt-card">
+        <div class="opt-lbl">The Tanjia Dish</div>
+        <h4>Le Tanjia Restaurant <a href="https://www.google.com/maps/search/Le+Tanjia+Restaurant+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></h4>
+        <p>Near Bahia/Badi palaces. The signature Marrakech-only dish, belly dancing evenings, local crowd, sunset terrace.</p>
+      </div>
+    </div>
+    <div class="local-box">🟢 Final round at Jemaa el-Fna stalls: try babbouche (snails, cumin broth), seffa (sweet couscous), msemen with argan + honey.</div>
+  </div>
+  <span class="price-tag">🍽 50–200 DH / person</span>
+</div>
+
+<div class="stop" data-date="2026-05-21" data-h="21" data-m="30" id="ev-16">
+  <div class="stop-time">21:30</div>
+  <div class="stop-title">Final Gnawa Circle — The Real Closing<span id="now-16"></span></div>
+  <div class="stop-loc">
+    📍 Jemaa el-Fna · deeper into the square
+    <a href="https://www.google.com/maps/search/Jemaa+el-Fna+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺 Map</a>
+  </div>
+  <div class="stop-desc">
+    <p>By 21:30 the tourist perimeter has thinned. The Gnawa circles run deeper and more intense. The guembri bass drone and krakeb metal castanets create a rhythm that was used for centuries in healing ceremonies. Stand at a respectful distance. This is the real Marrakech memory.</p>
+    <div class="tip-box">💡 Drop 20–30 DH in their hat if you stay 15+ minutes. Ask before photographing. The musicians will often notice respectful observers and draw you closer.</div>
+  </div>
+</div>
+
+<div class="stop" data-date="2026-05-21" data-h="23" data-m="0" id="ev-17">
+  <div class="stop-time">23:00+ <span class="opt-tag">optional</span></div>
+  <div class="stop-title">Theatro Nightclub<span id="now-17"></span></div>
+  <div class="stop-loc">
+    📍 Rue Ibrahim El Mazini · Hivernage
+    <a href="https://www.google.com/maps/search/Theatro+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺 Map</a>
+  </div>
+  <div class="stop-desc">
+    <p>Opens midnight, runs until 5:00. DJs, live acrobats, dancers, and magicians. Young Marrakchi crowd. Early night — departure 6:01 Friday.</p>
+    <div class="avoid-box">⚠ Friday departure at 6:01 — leave Theatro by 3:00 at absolute latest. Taxi back: agree 50–80 DH at night.</div>
+  </div>
+  <span class="price-tag">🎭 300 DH entry · drinks extra</span>
+</div>
+</div><!-- /day4 -->
+
+<!-- ════════════════════════════ -->
+<!-- SIGHTSEEING                 -->
+<!-- ════════════════════════════ -->
+<div id="sights">
+<div class="sec-title">Must-See Sights<small>Local tips · best times · hidden gems vs. tourist traps</small></div>
+
+<p style="font-size:0.8rem;color:#c9aa7a;line-height:1.6;margin-bottom:1rem">From local Moroccan guides and expat (French) forums — not the standard tourist circuit.</p>
+
+<div class="sights-grid">
+
+  <div class="sight-card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Doorway_in_Ben_Youssef_Madrasa.JPG/700px-Doorway_in_Ben_Youssef_Madrasa.JPG" alt="Doorway inside Ben Youssef Madrasa, Marrakech" loading="lazy" style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:0.6rem"/>
+    <div class="sc-src">Islamic Architecture · Morning Visit</div>
+    <h4>Medersa Ben Youssef</h4>
+    <div class="ar">مدرسة بن يوسف</div>
+    <p>The largest Islamic school in North Africa. Masterpiece of stucco carving, cedar wood ceilings, and zellij tile. Built in the 14th century and expanded by the Saadians in the 16th. One of the most important examples of Moroccan architecture anywhere.</p>
+    <div class="sc-tip">💡 Go as soon as it opens (08:00–09:00) — peace, good photography light, and no tourist crowds. Gets very busy by 10:30.</div>
+  </div>
+
+  <div class="sight-card">
+    <div class="sc-src">Expat Favourite · Skip Majorelle</div>
+    <h4>Le Jardin Secret</h4>
+    <div class="ar">الحديقة السرية</div>
+    <p>While tourists queue 45 minutes at Jardin Majorelle, local expats recommend Le Jardin Secret instead. A beautifully restored traditional Islamic garden hidden in the chaotic Medina — two courtyard gardens, fountains, exotic plants. Absolute calm. Genuinely secret-feeling.</p>
+    <div class="sc-tip">💡 Jardin Majorelle is beautiful but extremely overcrowded. Le Jardin Secret is the local alternative — similar quality, fraction of the crowd.</div>
+  </div>
+
+  <div class="sight-card">
+    <div class="sc-src">Photography + Best Rooftop</div>
+    <h4>Maison de la Photographie</h4>
+    <div class="ar">دار التصوير</div>
+    <p>Vintage photographs of Morocco spanning 100 years, displayed in a beautiful riad. The images offer a powerful window into pre-tourist Marrakech and Moroccan life.</p>
+    <div class="sc-tip">💡 Don't just go for the photos. The museum has one of the best and most peaceful rooftop terraces in the Medina. The panoramic view of the Atlas Mountains over a sea of terracotta rooftops is exceptional.</div>
+  </div>
+
+  <div class="sight-card">
+    <div class="sc-src">Off the Beaten Path · Creative District</div>
+    <h4>Sidi Ghanem Design District</h4>
+    <div class="ar">سيدي غانم</div>
+    <p>The modern, creative side of Marrakech that almost no tourist visits. Showrooms, concept stores, and contemporary artisan workshops in an industrial district. High-quality Moroccan design (furniture, fashion, ceramics) without the medina chaos or inflated prices.</p>
+    <div class="sc-tip">💡 Best combined with shopping — fixed prices, no haggling, contemporary craftsmanship. Local designers and international buyers shop here.</div>
+  </div>
+
+  <div class="sight-card">
+    <img src="https://images.unsplash.com/photo-1580746738099-1cb74f972feb?w=700&h=140&fit=crop&auto=format&q=85" alt="Wicker baskets in Marrakech medina" loading="lazy" style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:0.6rem"/>
+    <div class="sc-src">Flea Market · Raw &amp; Local</div>
+    <h4>Bab El Khemis Market</h4>
+    <div class="ar">باب الخميس</div>
+    <p>Marrakech's authentic flea market at the northern edge of the Medina. Furniture, metalwork, ceramics, textiles — all at genuine local prices. The food market here sells harira, trotters with chickpeas (kerouin), and snails with no tourist premium. Very few Western tourists.</p>
+    <div class="sc-tip">💡 Morning visit on Thursdays is ideal. No English signage, no hailers. Navigate by smell and sound. Compare: the same decorated bowl you'd pay 150 DH for in Souk Semmarine costs 40 DH here.</div>
+  </div>
+
+  <div class="sight-card">
+    <img src="https://images.unsplash.com/photo-1653323792487-6ecc6217040b?w=700&h=140&fit=crop&auto=format&q=85" alt="Koutoubia Mosque and horse carriage, Marrakech" loading="lazy" style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:0.6rem"/>
+    <div class="sc-src">16th Century · UNESCO</div>
+    <h4>Saadian Tombs + El Badi Palace</h4>
+    <div class="ar">قبور السعديين · قصر البديع</div>
+    <p>The Saadian Tombs were sealed by a jealous sultan and only rediscovered in 1917. Incredible carved stucco burial chambers. El Badi Palace — once covered in Italian marble, gold, and onyx — was deliberately stripped and destroyed. Only the vast ruined shell remains, nesting storks on the walls.</p>
+    <div class="sc-tip">💡 Both are within 5 minutes of each other near the Mellah. Early morning visit for Saadian Tombs. El Badi at golden hour for dramatic light on the ruins.</div>
+  </div>
+
+</div>
+</div><!-- /sights -->
+
+<!-- ════════════════════════════ -->
+<!-- FOOD BIBLE                  -->
+<!-- ════════════════════════════ -->
+<div id="food">
+<div class="sec-title">Food Bible<small>What to eat · Where · What to pay · Local dish names</small></div>
+
+<div class="tanjia-hero">
+  <div class="excl-badge">Marrakech Exclusive — Not Available Anywhere Else in Morocco</div>
+  <h3>الطنجية · La Tanjia Marrakchia</h3>
+  <p>The clay urn (tanjia) is filled with lamb shoulder, preserved lemon, cumin, ras el hanout, saffron, and olive oil. Sealed. Sent to the neighborhood hammam furnace. Cooked in the embers for 6–8 hours. The result is meat so tender it falls apart, flavored by the ancient furnace smoke that no restaurant kitchen can replicate.</p>
+  <p>This dish is proudly unique to Marrakech. TasteAtlas lists it as one of the iconic dishes of Morocco — Marrakchis will tell you it cannot exist elsewhere, and they're right.</p>
+  <div class="tanjia-where">
+    <div class="tw-item"><strong>DIY (most authentic)</strong>Souk Ableuh butcher. "Tanjia pour ce soir." 60–100 DH. Pickup at hammam closing.</div>
+    <div class="tw-item"><strong>Chez Lamine Hadj Mustapha</strong>حاج مصطفى · Derb Semmarine near Jemaa el-Fna. Historic institution. <a href="https://www.google.com/maps/search/Chez+Lamine+Hadj+Mustapha+Marrakech" target="_blank" rel="noopener" class="map-btn" style="margin-top:0.3rem;display:inline-flex">🗺</a></div>
+    <div class="tw-item"><strong>Cafe Tiznit</strong>مقهى طنجيت · Behind the Olive Market. Very local, non-touristy. Traditional preparation. <a href="https://www.google.com/maps/search/Cafe+Tiznit+Marrakech" target="_blank" rel="noopener" class="map-btn" style="margin-top:0.3rem;display:inline-flex">🗺</a></div>
+    <div class="tw-item"><strong>Restaurant</strong>Le Tanjia, near Palais Badi. Local crowd. 120–180 DH. <a href="https://www.google.com/maps/search/Le+Tanjia+Marrakech" target="_blank" rel="noopener" class="map-btn" style="margin-top:0.3rem;display:inline-flex">🗺</a></div>
+  </div>
+</div>
+
+<div class="food-cat">🥘 Street Foods — Jemaa el-Fna &amp; Medina</div>
+<div class="food-grid">
+
+  <div class="fc">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Harira.JPG/400px-Harira.JPG" alt="Harira — Moroccan tomato-lentil soup" loading="lazy"/>
+    <div class="en">Harira</div><div class="ar">الحريرة</div>
+    <div class="desc">Tomato, lentil, chickpea, vermicelli, coriander. The national comfort food. Often served with chebakia cookies and dates. Every stall does it.</div>
+    <div class="where">📍 Every stall, Jemaa el-Fna</div>
+    <div class="price">5–15 DH / bowl</div>
+  </div>
+
+  <div class="fc">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Babbouche_from_Souk_Jmiaa_in_Casablanca_04.jpg/400px-Babbouche_from_Souk_Jmiaa_in_Casablanca_04.jpg" alt="Babbouche — Moroccan snails in broth" loading="lazy"/>
+    <div class="en">Babbouche</div><div class="ar">البابوش</div>
+    <div class="desc">Snails slow-cooked in a rich cumin and herb broth. The real street food of Marrakech. Locals eat standing up with a toothpick. Briny, earthy, addictive.</div>
+    <div class="where">📍 East side of Jemaa el-Fna, cauldron vendors</div>
+    <div class="price">5–10 DH / bowl</div>
+  </div>
+
+  <div class="fc">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Msemmen.jpg/400px-Msemmen.jpg" alt="Msemen — Moroccan layered flatbread" loading="lazy"/>
+    <div class="en">Msemen</div><div class="ar">المسمن</div>
+    <div class="desc">Layered, flaky square flatbread (semolina and oil). With argan oil + honey = the classic. Or filled with kefta. Real Marrakech street breakfast available all day.</div>
+    <div class="where">📍 Any medina café, Mellah market</div>
+    <div class="price">5–10 DH each</div>
+  </div>
+
+  <div class="fc">
+    <div class="en">Brochettes</div><div class="ar">المشاوي</div>
+    <div class="desc">Spiced kefta or cubed lamb, grilled over charcoal. The smoke is the flavoring. Served with harissa and cumin salt. Every grill on the square does this.</div>
+    <div class="where">📍 Inner stall rows, Jemaa el-Fna</div>
+    <div class="price">8–12 DH / skewer</div>
+    <div class="warn">⚠ Walk past front-row hailers to inner rows — 30% cheaper</div>
+  </div>
+
+  <div class="fc">
+    <div class="en">Orange Juice</div><div class="ar">عصير البرتقال</div>
+    <div class="desc">Freshly squeezed to order. The price is fixed: <strong>4 DH</strong>. Has been 4 DH for decades. Non-negotiable. If someone asks for more — go to the next stall (there are 20 of them).</div>
+    <div class="where">📍 20+ vendors, Jemaa el-Fna</div>
+    <div class="price">4 DH · always · forever</div>
+  </div>
+
+  <div class="fc">
+    <div class="en">Bastilla</div><div class="ar">البسطيلة</div>
+    <div class="desc">Flaky warqa pastry: shredded pigeon (or chicken), eggs, almonds, cinnamon, powdered sugar. Sweet-savory — the contrast is the point. TasteAtlas top 10 Moroccan dishes. Order at Dar Yacout.</div>
+    <div class="where">📍 Dar Yacout · Riad restaurants</div>
+    <div class="price">80–150 DH at restaurants</div>
+  </div>
+
+  <div class="fc">
+    <div class="en">Mechoui</div><div class="ar">المشوي</div>
+    <div class="desc">Whole lamb roasted in a sealed underground clay oven until skin crackles and meat falls from bone. Served with cumin salt and bread. Chez Lamine in the medina has perfected one dish for 30+ years.</div>
+    <div class="where">📍 Chez Lamine (hidden medina)</div>
+    <div class="price">80–150 DH / portion</div>
+  </div>
+
+  <div class="fc">
+    <div class="en">Jus d'Avocat</div><div class="ar">عصير الأفوكادو</div>
+    <div class="desc">Avocado blended with milk, almonds, orange blossom water. Thick, cold, very Moroccan. Order "sans sucre" to taste the actual avocado. Found at every juice stand in Gueliz and medina entrances.</div>
+    <div class="where">📍 Any juice stand, Gueliz and medina</div>
+    <div class="price">15–25 DH</div>
+  </div>
+
+  <div class="fc">
+    <div class="en">Mint Tea</div><div class="ar">أتاي بالنعناع</div>
+    <div class="desc">Green tea + fresh spearmint + sugar. Poured from height (up to 1 meter) to create foam. 3-glass ritual. "First bitter as life, second sweet as love, third gentle as death." Take the time.</div>
+    <div class="where">📍 Every medina café</div>
+    <div class="price">5–15 DH · never accept "free" in a shop</div>
+    <div class="warn">⚠ "Free" tea in a shop = obligation to listen to sales pitch</div>
+  </div>
+
+  <div class="fc">
+    <div class="en">Chebakia</div><div class="ar">الشباكية</div>
+    <div class="desc">Flower-shaped sesame cookies: fried, dipped in hot honey, sprinkled with sesame. Crispy and intensely sweet. Traditional Ramadan food but available year-round. Pairs with harira.</div>
+    <div class="where">📍 Pastry stalls near Bab Agnaou</div>
+    <div class="price">20–40 DH per 100g</div>
+  </div>
+
+</div><!-- /food-grid -->
+
+<div class="food-cat">🏠 Sit-Down Classics — Local Restaurants</div>
+<div class="food-grid">
+
+  <div class="fc">
+    <div class="en">Tagine</div><div class="ar">الطاجين</div>
+    <div class="desc">Slow-cooked stew in a conical clay pot. Lamb, chicken, or fish with preserved lemon, olives, vegetables, and aromatic spices. The national dish — every restaurant does it but quality varies enormously.</div>
+    <div class="where">📍 Le Chaabi (kefta &amp; egg), Dar L'hssira (hidden Medina), Chez Bejgueni (Gueliz charcoal)</div>
+    <div class="price">60–150 DH / person</div>
+  </div>
+
+  <div class="fc">
+    <div class="en">Couscous</div><div class="ar">الكسكسي</div>
+    <div class="desc">Hand-rolled semolina, steamed over a broth, served with braised lamb and seven vegetables. The communal Friday meal — eaten fresh after midday prayers. Reheated tourist couscous any other day is not the same dish.</div>
+    <div class="where">📍 Naima Couscous (Medina cantine), La Cantine des Gazelles</div>
+    <div class="price">60–120 DH · Friday only for authentic</div>
+    <div class="warn">⚠ Local rule: only order couscous on Friday afternoon</div>
+  </div>
+
+  <div class="fc">
+    <div class="en">Pastilla / B'stilla</div><div class="ar">الباستيلا</div>
+    <div class="desc">Sweet-and-savory layered pastry: spiced pigeon or chicken, almonds, eggs, warka dough, cinnamon, and powdered sugar. The contrast of savory filling and sweet top is the entire point. Served at ceremonial dinners.</div>
+    <div class="where">📍 Al Fassia (Gueliz, women-run, gold standard for pigeon), Café Guerrab (local prices), Patisserie Al Jaouda (takeaway, bakery prices)</div>
+    <div class="price">80–150 DH at restaurants</div>
+  </div>
+
+  <div class="fc">
+    <div class="en">Mechoui</div><div class="ar">المشوي</div>
+    <div class="desc">Whole lamb roasted in a sealed underground clay oven until the skin crackles and meat falls from the bone. Served with cumin salt and bread. One specialist has perfected this single dish for 30+ years.</div>
+    <div class="where">📍 Chez Lamine (hidden Medina, no signs, follow the smoke)</div>
+    <div class="price">80–150 DH / portion</div>
+  </div>
+
+</div><!-- /food-grid 2 -->
+</div><!-- /food -->
+
+<!-- ════════════════════════════ -->
+<!-- LOCAL GEMS                  -->
+<!-- ════════════════════════════ -->
+<div id="gems">
+<div class="sec-title">Local Gems<small>From Arabic guides &amp; Moroccan sources — ابن بطوطة · المسافرون العرب · ترحالك · Heerby.ma</small></div>
+
+<p style="font-size:0.8rem;color:#c9aa7a;line-height:1.6;margin-bottom:1rem">These picks come from Arabic-language Moroccan travel guides — sources written <em>for Moroccans</em>, not Western tourists.</p>
+
+<div class="gems-grid">
+
+  <div class="gem">
+    <div class="src">Arabic Source — ابن بطوطة للسفر</div>
+    <h4>Café Chez Zaza</h4>
+    <div class="ar">مقهى شيز زازا</div>
+    <p>⭐ 4.6/5 · Rooftop terrace, grilled lamb praised by Moroccan travelers specifically. Not in any Western travel blog. Known among locals as a reliable, honest kitchen with beautiful outdoor seating.</p>
+    <div class="gp">💰 50–150 DH · Honest prices · <a href="https://www.google.com/maps/search/Cafe+Chez+Zaza+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></div>
+  </div>
+
+  <div class="gem">
+    <div class="src">Arabic Source — المسافرون العرب</div>
+    <h4>Restaurant Al Ghazal</h4>
+    <div class="ar">مطعم الغزال</div>
+    <p>Famous across Morocco in Arab travel forums. A key reference for "where to eat like a Marrakchi" — authentic popular cuisine, dishes cooked as at home, no tourist-facing presentation.</p>
+    <div class="gp">💰 30–95 DH · Real local pricing · <a href="https://www.google.com/maps/search/Restaurant+Al+Ghazal+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></div>
+  </div>
+
+  <div class="gem">
+    <div class="src">Arabic Source — ترحالك</div>
+    <h4>Chez Ibrahim</h4>
+    <div class="ar">مطعم شيز إبراهيم</div>
+    <p>Recommended specifically because "you can get to know all the traditional Moroccan dishes here." Traditional decor, local atmosphere, all dishes cooked properly. No pretense, no tourist markup.</p>
+    <div class="gp">💰 40–100 DH · Popular with families · <a href="https://www.google.com/maps/search/Chez+Ibrahim+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></div>
+  </div>
+
+  <div class="gem">
+    <div class="src">Wikivoyage FR + Local Sources</div>
+    <h4>Dar Cherifa</h4>
+    <div class="ar">دار شريفة</div>
+    <p>A 16th-century riad literary café, 10 minutes deep in the medina alleys. Deep-heritage Moroccan dishes, art exhibitions, no alcohol but exceptional juices. The anti-tourist-trap in the most literal sense — you can only find it if you're looking for it.</p>
+    <div class="gp">💰 80–200 DH · Worth the detour · <a href="https://www.google.com/maps/search/Dar+Cherifa+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></div>
+  </div>
+
+  <div class="gem">
+    <div class="src">Local Moroccan Guide — Heerby.ma</div>
+    <h4>Chez Lamine</h4>
+    <div class="ar">شيز الأمين</div>
+    <p>Hidden in the medina. Family-run. Has perfected mechoui for decades. Simple decor. No hailers. Focused entirely on one specialty — slow-roasted lamb. The kind of place where the food is so good it doesn't need a sign.</p>
+    <div class="gp">💰 80–150 DH · <a href="https://www.google.com/maps/search/Chez+Lamine+Mechoui+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></div>
+  </div>
+
+  <div class="gem">
+    <div class="src">Arabic Source — ترحالك · ⭐ 4.6</div>
+    <h4>Al Khayma</h4>
+    <div class="ar">الخيمة</div>
+    <p>Near Jemaa el-Fna but priced for locals. Listed specifically as "near the square but not a tourist trap" on Moroccan travel sites. Traditional tagines at honest prices, easy to find, hard to overpay.</p>
+    <div class="gp">💰 50–120 DH · Good value set menu · <a href="https://www.google.com/maps/search/Al+Khayma+Marrakech" target="_blank" rel="noopener" class="map-btn">🗺</a></div>
+  </div>
+
+</div>
+
+<div style="background:#0d1a0d;border:1px solid #1a3a1a;border-radius:10px;padding:0.9rem;margin-top:1rem">
+  <div style="font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:#2a7a6f;font-weight:700;margin-bottom:0.4rem">📐 Local Pricing Rule — Heerby.ma</div>
+  <p style="font-size:0.82rem;color:#a0c0a0;line-height:1.5">Walk <strong>2 streets away</strong> from Jemaa el-Fna = -25 to -30% price for same quality. Tagine at the perimeter: 100–150 DH. Same tagine two alleys back: 60–80 DH. Look for: <em>plastic chairs + Arabic-only menu + no English hailer</em> = local restaurant.</p>
+</div>
+</div><!-- /gems -->
+
+<!-- ════════════════════════════ -->
+<!-- SHOPPING GUIDE              -->
+<!-- ════════════════════════════ -->
+<div id="shop">
+<div class="sec-title">Shopping Guide<small>What to buy · authenticity tests · where to actually shop</small></div>
+
+<p style="font-size:0.8rem;color:#c9aa7a;line-height:1.6;margin-bottom:1rem">Marrakech is a centuries-old craft city — but also a place where counterfeit goods and tourist-inflated prices are the default. Here's what's worth buying and how not to get burned.</p>
+
+<div class="shop-grid">
+
+  <div class="shop-item">
+    <div class="si-cat">Buy This</div>
+    <h4>Berber Rugs — Beni Ouarain, Kilim, Boucherouite</h4>
+    <p>True works of art, hand-woven. Geometric patterns tell stories from the weaver's life. Each takes weeks to months to make.</p>
+    <div class="si-tip">💡 Authenticity test: look for slight imperfections in the pattern. <strong>Perfect symmetry = factory-produced.</strong> Handwoven rugs are never perfectly regular. A "flaw" is proof of authenticity.</div>
+  </div>
+
+  <div class="shop-item">
+    <div class="si-cat">Buy This</div>
+    <h4>Leather Goods — Babouches, Poufs, Bags</h4>
+    <p>Marrakech's tanneries have been producing leather since the 11th century. Traditional slippers (Babouches) and leather poufs are iconic souvenirs you can't easily fake.</p>
+    <div class="si-tip">💡 Smell the leather. High-quality traditionally-tanned leather has an earthy, complex scent. Strong chemical or ammonia smell = rushed cheap tanning. Best bought in Souk Cherratine.</div>
+  </div>
+
+  <div class="shop-item">
+    <div class="si-cat">Hidden Gem · Buy This</div>
+    <h4>Amlou (أملو) — "Moroccan Nutella"</h4>
+    <p>The true hidden gem buy: toasted almonds + argan oil + honey, ground into a rich nutty spread. What locals actually eat for breakfast. Cheap, light to pack, entirely authentic. Most tourists walk past it.</p>
+    <div class="si-tip">💡 While everyone sells Ras el Hanout, amlou is what Moroccan families actually eat. Buy it at spice shops in the Mellah — 20–40 DH for a jar, not 200 DH at a tourist co-op.</div>
+  </div>
+
+  <div class="shop-item">
+    <div class="si-cat">Buy This</div>
+    <h4>Metal Lanterns &amp; Ceramics</h4>
+    <p>Intricately pierced brass and copper lanterns cast extraordinary patterned light. Safi green ceramics and Fes blue hand-painted pottery are genuinely beautiful home objects. Hard to fake because the craft itself is the value.</p>
+    <div class="si-tip">💡 Visit Souk Haddadine (metalwork souk) to see the lanterns being made and buy direct from the craftsman — lower prices, more interesting pieces than the tourist-facing shops.</div>
+  </div>
+
+</div>
+
+<div class="food-cat" style="color:var(--c-terra)">⚠ Shopping Scams to Know Before You Go</div>
+
+<div class="shop-grid">
+
+  <div class="shop-item">
+    <div class="si-cat">Scam</div>
+    <h4>The Fake Argan Oil</h4>
+    <p>Most "pure" argan oil sold by street vendors and many tourist shops is heavily diluted with cheap vegetable oil. The diluted version won't absorb into skin properly.</p>
+    <div class="si-warn">⚠ Test: pure cosmetic argan oil absorbs almost instantly with no greasy film. Diluted oil sits on top of the skin. Only buy from certified women's cooperatives or established pharmacies. If the price seems like a bargain — it's fake.</div>
+  </div>
+
+  <div class="shop-item">
+    <div class="si-cat">Scam</div>
+    <h4>The Fake Saffron</h4>
+    <p>Vendors sell dyed corn silk, safflower, or synthetic threads. Powdered saffron is almost always fake — too easy to adulterate.</p>
+    <div class="si-warn">⚠ Test: buy only whole threads. Real saffron has a complex earthy/metallic aroma and colors warm water slow golden-yellow. Instant bright red = dye. Look for the official label: <strong>IGP "Safran de Taliouine"</strong>.</div>
+  </div>
+
+  <div class="shop-item">
+    <div class="si-cat">Strategy</div>
+    <h4>Price Anchoring at Ensemble Artisanal</h4>
+    <p>Government-regulated complex where local artisans sell at <strong>fixed, non-negotiable fair prices</strong>. Not the most exciting shopping — but the only place you can learn what something is actually worth before entering the souks.</p>
+    <div class="si-tip">💡 Visit Ensemble Artisanal first to calibrate your price expectations. Then go into the souks knowing the real value. Start your counter-offer at 30–40% of the first quoted price.</div>
+  </div>
+
+  <div class="shop-item">
+    <div class="si-cat">Strategy</div>
+    <h4>Souk Navigation — Smata, Haddadine, Cherratine</h4>
+    <p>Skip the main Souk Semmarine artery (commercialised, expensive). Navigate to the specialist souks: <strong>Souk Smata</strong> (shoes/babouches), <strong>Souk Haddadine</strong> (metalwork, lanterns), <strong>Souk Cherratine</strong> (leather).</p>
+    <div class="si-tip">💡 Never ask the price of something you don't intend to buy — it opens a negotiation you'll struggle to exit gracefully. Look first, then ask.</div>
+  </div>
+
+</div>
+</div><!-- /shop -->
+
+<!-- ════════════════════════════ -->
+<!-- TRAP GUIDE                  -->
+<!-- ════════════════════════════ -->
+<div id="traps">
+<div class="sec-title">Trap Guide<small>8 specific scams · what they look like · how to counter</small></div>
+
+<div class="traps-grid">
+
+  <div class="trap">
+    <div class="tn">Scam #1</div>
+    <h4>The "Free Guide" Offer</h4>
+    <p>Friendly local offers to show you the "real souk." Completely unprompted. "No money, just friendly." After 20 minutes: 100–300 DH in "guiding fees."</p>
+    <div class="counter">✅ "La, shukran" — once, firmly. Don't explain. Don't smile apologetically. Keep walking. Smiling and explaining invites negotiation.</div>
+  </div>
+
+  <div class="trap">
+    <div class="tn">Scam #2</div>
+    <h4>Restaurant Hailers on the Square</h4>
+    <p>Men block your path outside restaurants, show menus, insist you sit. They work on commission. The restaurants with the loudest hailers are almost always the most overpriced.</p>
+    <div class="counter">✅ The restaurants with no hailer and a full local crowd are the good ones. If someone grabs your arm: walk away, no eye contact, no explanation.</div>
+  </div>
+
+  <div class="trap">
+    <div class="tn">Scam #3</div>
+    <h4>Argan Oil "Cooperative" Presentation</h4>
+    <p>Brought to an "official women's cooperative" for a "free" argan oil demonstration. The women are real, the tour is interesting — then you're in a hard-sell room with 10× markup prices and social pressure.</p>
+    <div class="counter">✅ Real cooperatives exist and are legitimate if you sought them out. If a guide takes you there uninvited = commission operation. Buy argan in the Mellah market: 50–80 DH for 100ml, not 300–500 DH.</div>
+  </div>
+
+  <div class="trap">
+    <div class="tn">Scam #4</div>
+    <h4>Unsolicited Mint Tea in a Shop</h4>
+    <p>You enter a rug/leather shop. Owner makes you sit and brings free mint tea before you've said anything. By the time you finish, you've been in a sales pitch for 30 minutes and leaving feels rude.</p>
+    <div class="counter">✅ "La shukran, just looking" and don't sit. Or don't enter at all if you don't intend to buy. The tea is good but the price is your attention and time.</div>
+  </div>
+
+  <div class="trap">
+    <div class="tn">Scam #5</div>
+    <h4>Henna Artist Ambush</h4>
+    <p>A woman grabs your hand and starts applying henna before you've agreed. On completion: 200–500 DH for a design worth 30–50 DH.</p>
+    <div class="counter">✅ "Prix d'abord" (price first) before anyone touches you. If they won't name a price, walk away. The henna will wash off — embarrassment fades faster than the ink.</div>
+  </div>
+
+  <div class="trap">
+    <div class="tn">Scam #6</div>
+    <h4>Monkey / Snake Photo Setup</h4>
+    <p>A man puts a snake on you or places a monkey on your shoulder for "a photo" without asking. Once in contact, you can't easily walk away.</p>
+    <div class="counter">✅ Cross the square if you see the handlers. If it happens: pay the agreed 20–50 DH (not what they demand), hand back the animal, walk immediately. Don't argue, don't negotiate standing there.</div>
+  </div>
+
+  <div class="trap">
+    <div class="tn">Scam #7</div>
+    <h4>Taxi Meter Fraud</h4>
+    <p>"The meter is broken" or they turn it on without your agreement, then charge 10× the correct rate. Medina to Gueliz = 20–30 DH. They'll try for 150 DH+.</p>
+    <div class="counter">✅ Always agree price BEFORE getting in. If they refuse: get out at the first stop. There are always more taxis. Night rate from square to Radisson = max 40–50 DH.</div>
+  </div>
+
+  <div class="trap">
+    <div class="tn">Scam #8</div>
+    <h4>"The Medina is Closed Today"</h4>
+    <p>Taxi or guide says the medina/square is closed for a "festival / market / street cleaning — but I know a special place today only!" This is always a direction to a specific shop where they earn commission.</p>
+    <div class="counter">✅ Jemaa el-Fna is open 365 days a year, always. If anyone says otherwise, they're lying for commission. Say "I'll go check myself" and go.</div>
+  </div>
+
+</div>
+  <div class="trap">
+    <div class="tn">Scam #9</div>
+    <h4>The Hammam Upsell &amp; Commission Guide</h4>
+    <p>A "friendly local" recommends a "great hammam nearby" and walks you there. They collect a massive commission secretly added to your bill. Separately: low-quality tourist hammams wait until you're undressed to aggressively upsell expensive argan oils and massages.</p>
+    <div class="counter">✅ Book direct via the hammam's official site or through your riad. Confirm the <strong>total price before undressing</strong>. A local neighborhood hammam (حمام الحي) is 15–30 DH — if they quote 300 DH+ before you've asked for anything extra, walk out.</div>
+  </div>
+
+  <div class="trap">
+    <div class="tn">Scam #10</div>
+    <h4>The "Sahara in a Day" Desert Tour Lie</h4>
+    <p>Street agency offers a desert tour at an unbelievably low price, or promises "Sahara dunes" in one or two days. The real Sahara (Erg Chebbi, Merzouga) is a <strong>9–10 hour drive</strong> from Marrakech. A one-day "Sahara" trip is physically impossible.</p>
+    <div class="counter">✅ What they're actually taking you to is the Agafay Desert — a beautiful rocky plateau, but not sand dunes. Book a minimum 3-day/2-night tour with a reviewed operator <em>before arriving</em>, not from a tout in the medina. Broken minibus + forced carpet shop stops = cheapest tour.</div>
+  </div>
+
+<div class="gold-rule">
+  <strong>🔴 The Golden Rule</strong>
+  <p>If someone approaches <em>you</em> first with an unsolicited offer in the medina, on the square, or at a market — the default assumption is commission-based. This doesn't mean everyone is dishonest. It means <strong>you set the terms, not them.</strong> Price first, always. "La, shukran" said firmly once is sufficient. You don't need to justify, explain, or apologize.</p>
+</div>
+</div><!-- /traps -->
+
+<!-- ════════════════════════════ -->
+<!-- CHECKLIST                   -->
+<!-- ════════════════════════════ -->
+<div id="checklist">
+<div class="sec-title">Checklist<small>Tick as you go · saved in your browser</small></div>
+
+<div class="cl-wrap">
+  <div class="cl-hdr">☑ Marrakech Master Checklist</div>
+  <div class="cl-prog">
+    <div class="cl-prog-lbl" id="cl-label">0 of 0 items checked</div>
+    <div class="cl-bar"><div class="cl-fill" id="cl-fill"></div></div>
+  </div>
+  <div class="cl-body">
+
+    <div class="cl-grp">
+      <h4>🍽 Food to Try</h4>
+      <label class="ci"><input type="checkbox"><label>Tanjia Marrakchia — the clay urn lamb, Marrakech only</label></label>
+      <label class="ci"><input type="checkbox"><label>Bastilla — pigeon pie, almonds, cinnamon, powdered sugar</label></label>
+      <label class="ci"><input type="checkbox"><label>Mechoui — slow-roasted lamb at Chez Lamine</label></label>
+      <label class="ci"><input type="checkbox"><label>Harira — tomato-lentil-chickpea soup from a stall</label></label>
+      <label class="ci"><input type="checkbox"><label>Babbouche — snails in cumin broth, east side of square</label></label>
+      <label class="ci"><input type="checkbox"><label>Orange juice at the square (4 DH, always)</label></label>
+      <label class="ci"><input type="checkbox"><label>Mint tea ceremony — poured from height, 3-glass ritual</label></label>
+      <label class="ci"><input type="checkbox"><label>Msemen flatbread with argan oil + honey</label></label>
+      <label class="ci"><input type="checkbox"><label>Seffa — sweet couscous with raisins and almonds</label></label>
+      <label class="ci"><input type="checkbox"><label>Jus d'avocat — avocado-almond smoothie</label></label>
+      <label class="ci"><input type="checkbox"><label>Chebakia — honey sesame cookies near Bab Agnaou</label></label>
+    </div>
+
+    <div class="cl-grp">
+      <h4>🌙 Experiences</h4>
+      <label class="ci"><input type="checkbox"><label>Gnawa musicians in a real circle (deeper in the square)</label></label>
+      <label class="ci"><input type="checkbox"><label>Traditional hammam — steam, scrub, clay mask</label></label>
+      <label class="ci"><input type="checkbox"><label>Diffa dinner in a palace riad (Dar Yacout)</label></label>
+      <label class="ci"><input type="checkbox"><label>Sunset over Jemaa el-Fna from a rooftop</label></label>
+      <label class="ci"><input type="checkbox"><label>Koutoubia Mosque lit at night (exterior)</label></label>
+      <label class="ci"><input type="checkbox"><label>Souk des Teinturiers — colored wool skeins overhead</label></label>
+      <label class="ci"><input type="checkbox"><label>Mellah Jewish Quarter evening food market</label></label>
+      <label class="ci"><input type="checkbox"><label>Rahba Kedima — the Witch Square</label></label>
+      <label class="ci"><input type="checkbox"><label>Agafay Desert sunset</label></label>
+      <label class="ci"><input type="checkbox"><label>Negotiate a souk purchase (at least once)</label></label>
+    </div>
+
+    <div class="cl-grp">
+      <h4>🛍 Shopping</h4>
+      <label class="ci"><input type="checkbox"><label>Visited Ensemble Artisanal to calibrate prices</label></label>
+      <label class="ci"><input type="checkbox"><label>Tested argan oil absorption before buying</label></label>
+      <label class="ci"><input type="checkbox"><label>Bought Amlou (Moroccan almond-argan spread)</label></label>
+      <label class="ci"><input type="checkbox"><label>Browsed Souk Haddadine (metalwork) or Souk Smata (shoes)</label></label>
+      <label class="ci"><input type="checkbox"><label>Got to 30–40% of first quoted price in a negotiation</label></label>
+    </div>
+
+    <div class="cl-grp">
+      <h4>⚠ Trap Checklist</h4>
+      <label class="ci"><input type="checkbox"><label>Agreed taxi price BEFORE getting in</label></label>
+      <label class="ci"><input type="checkbox"><label>Ignored unsolicited "free guide" offers</label></label>
+      <label class="ci"><input type="checkbox"><label>Checked price before sitting at a stall</label></label>
+      <label class="ci"><input type="checkbox"><label>Didn't drink unsolicited "free" mint tea in a shop</label></label>
+      <label class="ci"><input type="checkbox"><label>Agreed henna price before artist touched my hand</label></label>
+      <label class="ci"><input type="checkbox"><label>Said "La shukran" once, firmly, without explaining</label></label>
+    </div>
+
+  </div>
+</div>
+</div><!-- /checklist -->
+
+<!-- ── TIPS ── -->
+<div class="tips-card" style="margin-top:1.5rem">
+  <h3>⚡ Essentials</h3>
+  <div class="tip-r"><strong>Taxi</strong> Petit taxi (red). 20–30 DH to medina, agreed before. Never use the meter. Or use <strong>inDrive / Roby</strong> (ride-hailing apps) — pre-agreed price, no negotiation.</div>
+  <div class="tip-r"><strong>Cash</strong> Keep 20–50 DH notes in a front pocket. Never pull out a large wad — vendors claim no change and keep the difference. Main cash hidden. ATMs in Gueliz. 1 EUR ≈ 10.8 MAD.</div>
+  <div class="tip-r"><strong>Dress</strong> Shoulders + knees covered in medina. Bring a layer — evenings cool after 22:00.</div>
+  <div class="tip-r"><strong>French</strong> Opens more doors than English. "Béchal?" (كبش؟ = how much?), "Ghalí" (غالي = too expensive), "La shukran" (no thanks).</div>
+  <div class="tip-r"><strong>Navigation</strong> Koutoubia minaret visible from most of medina. Always navigate toward it to find your way back to Gueliz.</div>
+  <div class="tip-r"><strong>Phones</strong> Front pockets only at Jemaa el-Fna. Pickpockets work in dense Gnawa circles.</div>
+  <div class="tip-r"><strong>Friday</strong> Departure 6:01 — leave hotel by 5:00. Confirm wake-up call with hotel.</div>
+</div>
+
+</main>
+
+<footer>
+  Sources: <a href="https://www.tasteatlas.com/marrakesh" target="_blank">TasteAtlas</a> ·
+  <a href="https://fr.wikivoyage.org/wiki/Marrakech" target="_blank">Wikivoyage FR</a> ·
+  <a href="https://ibnbattutatravel.com" target="_blank">ابن بطوطة للسفر</a> ·
+  <a href="https://www.arabtravelers.com" target="_blank">المسافرون العرب</a> ·
+  <a href="https://www.terhalak.com" target="_blank">ترحالك</a> ·
+  <a href="https://heerby.ma" target="_blank">Heerby.ma</a> ·
+  <a href="https://bewilderedinmorocco.com" target="_blank">Bewildered in Morocco</a><br>
+  © 2026 · Marrakech Guide · May 18–21
+</footer>
+
+<script>
+// ══ POSITION BAR ══
+const EVS=[
+  {date:'2026-05-18',h:18,m:0, lbl:'Leave Radisson',       day:1,id:'ev-0'},
+  {date:'2026-05-18',h:18,m:20,lbl:'Souk des Épices',       day:1,id:'ev-1'},
+  {date:'2026-05-18',h:19,m:15,lbl:'Rooftop Sundowner',     day:1,id:'ev-2'},
+  {date:'2026-05-18',h:20,m:0, lbl:'Jemaa el-Fna Peaks',   day:1,id:'ev-3'},
+  {date:'2026-05-18',h:21,m:0, lbl:'Dinner',                day:1,id:'ev-4'},
+  {date:'2026-05-18',h:22,m:30,lbl:'Koutoubia + Tea',       day:1,id:'ev-5'},
+  {date:'2026-05-19',h:17,m:0, lbl:'Hammam',                day:2,id:'ev-6'},
+  {date:'2026-05-19',h:19,m:0, lbl:'Mellah Walk',           day:2,id:'ev-7'},
+  {date:'2026-05-19',h:20,m:0, lbl:'Dar Yacout Dinner',     day:2,id:'ev-8'},
+  {date:'2026-05-19',h:22,m:30,lbl:'Live Music',            day:2,id:'ev-9'},
+  {date:'2026-05-20',h:17,m:0, lbl:'Agafay or Mamounia',    day:3,id:'ev-10'},
+  {date:'2026-05-20',h:20,m:0, lbl:'Gueliz Dinner',         day:3,id:'ev-11'},
+  {date:'2026-05-21',h:17,m:0, lbl:'Deep Souk Circuit',     day:4,id:'ev-12'},
+  {date:'2026-05-21',h:17,m:45,lbl:'Order Tanjia',          day:4,id:'ev-13'},
+  {date:'2026-05-21',h:18,m:30,lbl:'Nomad Rooftop',         day:4,id:'ev-14'},
+  {date:'2026-05-21',h:19,m:30,lbl:'Farewell Dinner',       day:4,id:'ev-15'},
+  {date:'2026-05-21',h:21,m:30,lbl:'Final Gnawa Circle',    day:4,id:'ev-16'},
+  {date:'2026-05-21',h:23,m:0, lbl:'Theatro (opt.)',        day:4,id:'ev-17'},
+];
+const dayLbls={1:'May 18',2:'May 19',3:'May 20',4:'May 21'};
+function eDate(e){return new Date(e.date+'T'+String(e.h).padStart(2,'0')+':'+String(e.m).padStart(2,'0')+':00');}
+
+function buildBar(){
+  const track=document.getElementById('pb-track');
+  const now=new Date();
+  [1,2,3,4].forEach((d,di)=>{
+    if(di>0){const s=document.createElement('div');s.className='pos-sep';track.appendChild(s);}
+    const g=document.createElement('div');g.className='pos-day-grp';
+    const dayEnd=new Date(EVS.filter(e=>e.day===d).at(-1).date+'T23:59:00');
+    const dayStart=new Date(EVS.find(e=>e.day===d).date+'T17:00:00');
+    const lbl=document.createElement('div');
+    lbl.className='pos-day-lbl'+(now>=dayStart&&now<=dayEnd?' cur':'');
+    lbl.textContent=dayLbls[d];g.appendChild(lbl);
+    const dots=document.createElement('div');dots.className='pos-dots';
+    EVS.filter(e=>e.day===d).forEach((evt,ei,arr)=>{
+      if(ei>0){const c=document.createElement('div');const t=eDate(evt);c.className='ev-conn'+(now>=t?' p':'');dots.appendChild(c);}
+      const dot=document.createElement('div');const t=eDate(evt);
+      const nxt=arr[ei+1]?eDate(arr[ei+1]):null;
+      const isCur=now>=t&&(!nxt||now<nxt);
+      const isPast=now>t&&!isCur;
+      dot.className='ev-dot'+(isCur?' cur':isPast?' p':'');
+      dot.title=evt.lbl;
+      dot.addEventListener('click',()=>{const el=document.getElementById(evt.id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});});
+      dots.appendChild(dot);
+    });
+    g.appendChild(dots);track.appendChild(g);
+  });
+}
+
+function updateStatus(){
+  const now=new Date();
+  const tripStart=new Date('2026-05-18T18:00:00');
+  const tripEnd=new Date('2026-05-21T23:59:00');
+  const cur=document.getElementById('pb-current');
+  const nxt=document.getElementById('pb-next');
+  // clear old now badges
+  document.querySelectorAll('.stop-now').forEach(el=>el.textContent='');
+  if(now<tripStart){
+    const d=tripStart-now,h=Math.floor(d/3600000),m=Math.floor((d%3600000)/60000);
+    cur.textContent=h>24?'Trip starts in '+Math.floor(h/24)+'d '+(h%24)+'h':'Trip starts in '+h+'h '+m+'m';
+    nxt.textContent='Leave Radisson · May 18, 18:00';return;
+  }
+  if(now>tripEnd){cur.textContent='Trip completed — شكراً مراكش';nxt.textContent='—';return;}
+  let ce=null,ne=null;
+  for(let i=0;i<EVS.length;i++){
+    const t=eDate(EVS[i]);const tn=i<EVS.length-1?eDate(EVS[i+1]):null;
+    if(now>=t&&(!tn||now<tn)){ce=EVS[i];ne=EVS[i+1]||null;break;}
+  }
+  if(ce){
+    cur.textContent='Day '+ce.day+' · '+ce.lbl;
+    nxt.textContent=ne?ne.lbl+' · '+String(ne.h).padStart(2,'0')+':'+String(ne.m).padStart(2,'0'):'—';
+    const nowEl=document.getElementById('now-'+ce.id.replace('ev-',''));
+    if(nowEl)nowEl.innerHTML='<span class="stop-now">● NOW</span>';
+  }
+}
+
+buildBar();updateStatus();setInterval(updateStatus,60000);
+
+// ══ CHECKLIST ══
+function upd(){
+  const all=document.querySelectorAll('.ci input');
+  const chk=document.querySelectorAll('.ci input:checked');
+  const p=all.length?(chk.length/all.length*100):0;
+  document.getElementById('cl-fill').style.width=p+'%';
+  document.getElementById('cl-label').textContent=chk.length+' of '+all.length+' items ('+Math.round(p)+'%)';
+}
+const KEY='marrakech-cl-2026';
+function save(){const s={};document.querySelectorAll('.ci input').forEach((c,i)=>{s[i]=c.checked;});localStorage.setItem(KEY,JSON.stringify(s));}
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');document.querySelectorAll('.ci input').forEach((c,i)=>{if(s[i])c.checked=true;});}catch(e){}}
+document.querySelectorAll('.ci input').forEach(c=>c.addEventListener('change',()=>{upd();save();}));
+load();upd();
+
+// ══ TOPBAR ACTIVE ══
+const secs=['day1','day2','day3','day4','sights','food','gems','shop','traps','checklist'];
+const links=document.querySelectorAll('.topbar a');
+window.addEventListener('scroll',()=>{
+  let cur='';
+  secs.forEach(id=>{const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<=80)cur=id;});
+  links.forEach(a=>{a.classList.toggle('active',a.getAttribute('href')==='#'+cur);});
+},{passive:true});
+</script>
+</body>
+</html>
