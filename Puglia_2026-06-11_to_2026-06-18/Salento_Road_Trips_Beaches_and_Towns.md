@@ -68,25 +68,25 @@ Use a signed car park outside the restricted historic core. Check the ZTL signag
 
 [Map: Lecce historic centre](https://www.google.com/maps/search/?api=1&query=Porta+Napoli+Lecce)
 
-## Route D: transfer day via Matera and Alberobello
+## Route D: Alberobello transfer, Matera next day
 
 **Checkout Leuca:** by 10:00  
 **Check-in Palo del Colle:** from 14:00  
-**Recommended shape:** Leuca -> Matera -> Alberobello -> Palo del Colle.
+**Recommended shape:** Tuesday Leuca -> Alberobello -> Palo del Colle; Wednesday Palo del Colle -> Matera -> Palo del Colle.
 
-This is an ambitious but coherent road day with approximately five hours of driving. Leave Leuca by 08:00. Matera receives the larger visit window; Alberobello is a focused late-afternoon stop.
+Do not combine the two UNESCO destinations. Leave Leuca around 09:00 on Tuesday and give Alberobello four to five hours including lunch. On Wednesday, leave Palo around 08:15 and give Matera the full useful day.
 
 ### Matera
 
-Park outside the ZTL. Use roughly three hours for Piazza Vittorio Veneto, Sasso Barisano, the Civita and cathedral, Sasso Caveoso, and one casa-grotta. Do not add the exposed canyon hike in the midday heat.
+Park outside the ZTL. Use the morning and afternoon for Piazza Vittorio Veneto, Sasso Barisano, the Civita and cathedral, Sasso Caveoso, one casa-grotta, a long lunch and viewpoints. Do not add the exposed canyon hike in the midday heat.
 
 ### Alberobello
 
-Begin in the quieter residential **Rione Aia Piccola**, continue to Belvedere Santa Lucia, then sample Rione Monti. Add Trullo Sovrano only if opening hours and energy allow.
+Begin in the quieter residential **Rione Aia Piccola**, continue to Belvedere Santa Lucia, sit down for lunch, then wander Rione Monti. Add Trullo Sovrano only if opening hours and energy allow.
 
-Matera and Alberobello replace Ostuni and Locorotondo. Luggage should stay hidden in the locked boot before arrival, not rearranged in public parking.
+Alberobello and Matera replace Ostuni, Locorotondo and the scheduled Bari day. Luggage should stay hidden in the locked boot during Tuesday's stop, not rearranged in public parking.
 
-[Map: transfer via Matera and Alberobello](https://www.google.com/maps/dir/Santa+Maria+di+Leuca/Matera/Alberobello/Palo+del+Colle/)
+[Map: transfer via Alberobello](https://www.google.com/maps/dir/Santa+Maria+di+Leuca/Alberobello/Palo+del+Colle/)
 
 ## Best villages if the coast is too windy
 

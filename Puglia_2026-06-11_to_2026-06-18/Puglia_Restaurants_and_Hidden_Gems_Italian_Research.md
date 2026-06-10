@@ -32,20 +32,23 @@ Restaurant opening days and seasonal service can change. Verify directly before 
 - **L'Approdo, Leuca:** established polished harbour dinner, repeatedly included in Italian Leuca food coverage.
 - **Mangiamare:** relaxed fallback when a formal final meal feels excessive.
 
-### Tuesday, June 16: Matera and Alberobello transfer
+### Tuesday, June 16: Alberobello transfer
+
+- **Miseria e Nobiltà, Alberobello:** Puglian trattoria with seven reported consecutive Gambero Rosso mentions. The relaxed one-town transfer leaves room for a proper lunch.
+
+### Wednesday, June 17: Matera
 
 - **Antica Trattoria Lucana, Matera:** family-run regional cooking on Via Lucana, outside the most tourist-heavy Sassi lanes. Practical for crapiata, handmade pasta, peperoni cruschi, and Matera bread.
-- **Baccanti, Matera:** more polished Sassi restaurant highlighted by Gambero Rosso for local ingredients and regional wine; too slow for this itinerary unless the walking circuit is shortened.
-- **Miseria e Nobiltà, Alberobello:** Puglian trattoria with seven reported consecutive Gambero Rosso mentions. Use only for an early meal by shortening Alberobello's walk.
+- **Baccanti, Matera:** a more polished Sassi restaurant highlighted by Gambero Rosso for local ingredients and regional wine. The full-day itinerary can accommodate its slower pace.
 
 ## Matera and Alberobello visit logic
 
-- Leave Leuca by 08:00; total driving is roughly five hours.
-- Give Matera about three hours plus lunch. A classic Sassi circuit normally needs 2-3 hours.
+- Leave Leuca around 09:00 Tuesday and give Alberobello four to five hours including lunch.
+- Leave Palo around 08:15 Wednesday and give Matera the full useful day.
 - Matera's Sassi and historic centre contain active ZTL and pedestrian areas. Park above/outside them.
 - In Alberobello, begin with residential **Rione Aia Piccola**, then Belvedere Santa Lucia and a short Rione Monti circuit.
-- Trullo Sovrano is the unique two-storey trullo, but opening hours may not fit the late arrival.
-- Do not add Ostuni or Locorotondo to the same day.
+- Trullo Sovrano is the unique two-storey trullo; add it only when opening hours and energy fit.
+- Do not add Ostuni, Locorotondo or Bari to either day.
 
 ### Tuesday-Wednesday: Palo del Colle
 
@@ -53,7 +56,7 @@ Restaurant opening days and seasonal service can change. Verify directly before 
 - **Pizzeria L'Artista:** simpler highly rated pizza fallback.
 - **La Fornarina:** artisan local bakery for almond sweets, limoncini, and Palo's sassanelli.
 
-### Wednesday, June 17: Bari
+### Bari alternative
 
 - **Panificio Fiore:** the focaccia reference most consistently named by Bari residents and Gambero Rosso.
 - **La Cantina dello Zio:** Gambero Rosso Bari Vecchia pick for tiella, orecchiette, grilled octopus, and mussels.
