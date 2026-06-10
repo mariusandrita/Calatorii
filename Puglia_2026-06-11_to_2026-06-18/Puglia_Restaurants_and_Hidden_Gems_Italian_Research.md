@@ -32,10 +32,20 @@ Restaurant opening days and seasonal service can change. Verify directly before 
 - **L'Approdo, Leuca:** established polished harbour dinner, repeatedly included in Italian Leuca food coverage.
 - **Mangiamare:** relaxed fallback when a formal final meal feels excessive.
 
-### Tuesday, June 16: transfer north
+### Tuesday, June 16: Matera and Alberobello transfer
 
-- **Bina, Locorotondo:** Puglian restaurant in an eighteenth-century historic building, centered on old recipes, regional produce, and Valle d'Itria wines. Strongest lunch match for the chosen route.
-- **Masseria Salinola / Masseria Il Frantoio, Ostuni area:** destination countryside meals tied to produce and traditional cooking, but slower than the itinerary allows. Use only by replacing Locorotondo rather than adding another stop.
+- **Antica Trattoria Lucana, Matera:** family-run regional cooking on Via Lucana, outside the most tourist-heavy Sassi lanes. Practical for crapiata, handmade pasta, peperoni cruschi, and Matera bread.
+- **Baccanti, Matera:** more polished Sassi restaurant highlighted by Gambero Rosso for local ingredients and regional wine; too slow for this itinerary unless the walking circuit is shortened.
+- **Miseria e Nobiltà, Alberobello:** Puglian trattoria with seven reported consecutive Gambero Rosso mentions. Use only for an early meal by shortening Alberobello's walk.
+
+## Matera and Alberobello visit logic
+
+- Leave Leuca by 08:00; total driving is roughly five hours.
+- Give Matera about three hours plus lunch. A classic Sassi circuit normally needs 2-3 hours.
+- Matera's Sassi and historic centre contain active ZTL and pedestrian areas. Park above/outside them.
+- In Alberobello, begin with residential **Rione Aia Piccola**, then Belvedere Santa Lucia and a short Rione Monti circuit.
+- Trullo Sovrano is the unique two-storey trullo, but opening hours may not fit the late arrival.
+- Do not add Ostuni or Locorotondo to the same day.
 
 ### Tuesday-Wednesday: Palo del Colle
 
@@ -87,4 +97,4 @@ Underground olive presses showing the region's old oil economy. Access can depen
 - Repubblica Il Gusto, Santa Maria di Leuca food itinerary
 - [Parco Naturale Regionale Costa Otranto-Santa Maria di Leuca](https://parcootrantoleuca.it/)
 - [Leuca.info](https://www.leuca.info/)
-- Official restaurant sites for Lido Azzurro, Bottega dei Sapori, Bina, Masseria Il Frantoio, Masseria Salinola, La Fornarina, and Cibus.
+- Official restaurant sites for Lido Azzurro, Bottega dei Sapori, Antica Trattoria Lucana, Miseria e Nobiltà, La Fornarina, and Cibus.

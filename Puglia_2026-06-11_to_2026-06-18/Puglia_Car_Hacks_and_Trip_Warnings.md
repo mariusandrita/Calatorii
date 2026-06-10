@@ -21,7 +21,7 @@ Italian historic centres commonly use **Zona a Traffico Limitato** camera gates.
 - Watch for the round restriction sign and electronic panels.
 - `Varco attivo` generally means the restriction is active: do not enter without authorization.
 - Hotel access is not automatically authorized; ask the property explicitly.
-- Bari, Lecce, Otranto, Gallipoli, Ostuni, and Alberobello all require cautious parking outside historic cores.
+- Bari, Lecce, Otranto, Gallipoli, Matera, and Alberobello all require cautious parking outside historic cores.
 - A rental company can pass the fine to you later plus an administration fee.
 
 ## Parking-color survival
@@ -36,7 +36,7 @@ Italian historic centres commonly use **Zona a Traffico Limitato** camera gates.
 - Put all luggage in the boot before leaving Leuca.
 - Do not open and reorganize the boot in the sightseeing car park.
 - Carry passports, money, electronics, and medication with you.
-- Prefer staffed or visibly busy parking for Ostuni/Valle d'Itria stops.
+- Prefer staffed or visibly busy parking for the Matera and Alberobello stops.
 - Nothing should be visible in the cabin, including cables and empty bags.
 
 ## Rental pickup checklist

@@ -36,7 +36,7 @@ The weather forecast currently makes **Friday, June 12** the windiest Leuca day,
 3. **Sat 13:** Adriatic coast to Otranto, subject to wind.
 4. **Sun 14:** Ionian beaches plus Gallipoli.
 5. **Mon 15:** Leuca caves or the coast not yet explored.
-6. **Tue 16:** Transfer north through Ostuni plus one Valle d'Itria town.
+6. **Tue 16:** Early transfer via Matera and Alberobello, then Palo del Colle.
 7. **Wed 17:** Bari Vecchia; Bitonto or Giovinazzo if energy remains.
 8. **Thu 18:** Early car return and 09:05 flight.
 

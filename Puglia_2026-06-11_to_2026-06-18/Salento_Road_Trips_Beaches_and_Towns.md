@@ -68,24 +68,25 @@ Use a signed car park outside the restricted historic core. Check the ZTL signag
 
 [Map: Lecce historic centre](https://www.google.com/maps/search/?api=1&query=Porta+Napoli+Lecce)
 
-## Route D: transfer day to Palo del Colle
+## Route D: transfer day via Matera and Alberobello
 
 **Checkout Leuca:** by 10:00  
 **Check-in Palo del Colle:** from 14:00  
-**Recommended shape:** Leuca -> Ostuni -> Locorotondo **or** Alberobello -> Palo del Colle.
+**Recommended shape:** Leuca -> Matera -> Alberobello -> Palo del Colle.
 
-### Ostuni
+This is an ambitious but coherent road day with approximately five hours of driving. Leave Leuca by 08:00. Matera receives the larger visit window; Alberobello is a focused late-afternoon stop.
 
-The white city is visually strongest from the approach and viewpoints. Park outside the old centre, climb through the lanes, see the cathedral zone, and leave before the stop becomes a shopping crawl.
+### Matera
 
-### Locorotondo versus Alberobello
+Park outside the ZTL. Use roughly three hours for Piazza Vittorio Veneto, Sasso Barisano, the Civita and cathedral, Sasso Caveoso, and one casa-grotta. Do not add the exposed canyon hike in the midday heat.
 
-- **Locorotondo:** quieter, circular white historic centre, wine-country atmosphere. Better for a relaxed lunch.
-- **Alberobello:** unique trulli concentration and UNESCO significance, but heavily touristed. Go with clear expectations and leave the souvenir arteries for quieter lanes.
+### Alberobello
 
-Do only one unless energy is high. Luggage should stay hidden in the locked boot before arrival, not rearranged in public parking.
+Begin in the quieter residential **Rione Aia Piccola**, continue to Belvedere Santa Lucia, then sample Rione Monti. Add Trullo Sovrano only if opening hours and energy allow.
 
-[Map: transfer via Ostuni and Locorotondo](https://www.google.com/maps/dir/Santa+Maria+di+Leuca/Ostuni/Locorotondo/Palo+del+Colle/)
+Matera and Alberobello replace Ostuni and Locorotondo. Luggage should stay hidden in the locked boot before arrival, not rearranged in public parking.
+
+[Map: transfer via Matera and Alberobello](https://www.google.com/maps/dir/Santa+Maria+di+Leuca/Matera/Alberobello/Palo+del+Colle/)
 
 ## Best villages if the coast is too windy
 
