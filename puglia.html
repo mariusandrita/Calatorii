@@ -112,7 +112,7 @@
     .stay-dates { display: flex; gap: 30px; margin-top: 22px; font: .76rem var(--mono); }
     .stay-dates strong { display: block; margin-top: 3px; font-size: .88rem; }
 
-    .road-grid { display: grid; grid-template-columns: 270px 1fr; gap: 50px; }
+    .road-grid { display: grid; grid-template-columns: 250px 1fr; gap: 42px; }
     .road-aside { position: sticky; top: 95px; align-self: start; }
     .route-line { padding-left: 22px; border-left: 2px solid var(--tomato); }
     .route-line h3 { margin: 0 0 8px; font: 600 2rem var(--display); }
@@ -126,6 +126,25 @@
     .day h3 { margin: 0 0 6px; font: 600 1.55rem/1 var(--display); }
     .day p { margin: 0; color: var(--muted); font-size: .84rem; }
     .drive { padding: 5px 8px; color: var(--sea); background: rgba(0,107,131,.09); font: 500 .63rem var(--mono); white-space: nowrap; text-transform: uppercase; }
+    .full-days { display: grid; gap: 22px; }
+    .full-day { background: var(--paper-light); border: 1px solid var(--line); box-shadow: 8px 8px 0 rgba(0,107,131,.08); }
+    .full-day-head { display: grid; grid-template-columns: 86px 1fr auto; gap: 20px; align-items: center; padding: 22px 24px; color: white; background: var(--sea-dark); }
+    .full-day.beach .full-day-head { background: var(--sea); }
+    .full-day.road .full-day-head { background: var(--olive); }
+    .full-day.flight .full-day-head { background: var(--tomato); }
+    .big-date { color: var(--sun); font: 500 .66rem var(--mono); text-transform: uppercase; }
+    .big-date strong { display: block; color: white; font: 600 2.5rem/.85 var(--display); }
+    .full-day-head h3 { margin: 0 0 4px; font: 600 1.7rem/1 var(--display); }
+    .full-day-head p { margin: 0; color: rgba(255,255,255,.72); font-size: .75rem; }
+    .day-badge { padding: 6px 9px; border: 1px solid rgba(255,255,255,.4); font: 500 .61rem var(--mono); text-transform: uppercase; white-space: nowrap; }
+    .timeline { padding: 5px 24px 16px; }
+    .slot { display: grid; grid-template-columns: 72px 1fr auto; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+    .slot:last-child { border: 0; }
+    .slot time { color: var(--tomato); font: 500 .72rem var(--mono); }
+    .slot h4 { margin: 0 0 4px; font: 600 1.04rem var(--display); }
+    .slot p { margin: 0; color: var(--muted); font-size: .77rem; }
+    .slot a { align-self: center; color: var(--sea); font: 500 .61rem var(--mono); text-transform: uppercase; white-space: nowrap; }
+    .day-call { margin: 0 24px 22px; padding: 13px 16px; color: var(--sea-dark); background: rgba(233,185,73,.24); border-left: 4px solid var(--sun); font-size: .74rem; }
 
     .weather-section { background: #dce8e5; }
     .weather-section .section-head { border-color: rgba(5,71,86,.2); }
@@ -183,7 +202,12 @@
 
     .food-section { background: #efe0bd; }
     .dish-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
-    .dish { min-height: 180px; padding: 20px; background: var(--paper-light); border-bottom: 4px solid var(--tomato); }
+    .dish { min-height: 180px; padding: 20px; background: var(--paper-light); border-bottom: 4px solid var(--tomato); overflow: hidden; }
+    .dish.has-photo { padding: 0 0 20px; }
+    .dish.has-photo > *:not(img) { margin-left: 20px; margin-right: 20px; }
+    .dish img { width: 100%; height: 145px; display: block; margin-bottom: 18px; object-fit: cover; }
+    .dish .photo-credit { display: block; margin-top: 12px; color: var(--muted); font: .52rem var(--mono); }
+    .dish .photo-credit a { color: inherit; }
     .dish:nth-child(3n+2) { border-color: var(--sea); }
     .dish:nth-child(3n) { border-color: var(--olive); }
     .dish small { color: var(--muted); font: .6rem var(--mono); text-transform: uppercase; }
@@ -262,6 +286,12 @@
       .plane-line { width: 60px; }
       .day { grid-template-columns: 66px 1fr; gap: 15px; padding: 20px 16px; }
       .drive { grid-column: 2; justify-self: start; }
+      .full-day-head { grid-template-columns: 62px 1fr; padding: 18px 16px; }
+      .day-badge { grid-column: 2; justify-self: start; }
+      .timeline { padding-inline: 16px; }
+      .slot { grid-template-columns: 58px 1fr; gap: 10px; }
+      .slot a { grid-column: 2; justify-self: start; }
+      .day-call { margin-inline: 16px; }
       .weather-alert { grid-template-columns: 1fr; }
       .weather-grid, .guide-grid, .places, .dish-grid, .restaurants, .trap-grid, .phrasebook, .check-grid, .facts { grid-template-columns: 1fr; }
       .guide-card.feature { grid-column: auto; }
@@ -393,26 +423,112 @@
       <div class="wrap">
         <div class="section-head">
           <span class="section-no">03 / Day by day</span>
-          <h2>The road book</h2>
-          <p class="section-note">A flexible shape, not a rigid schedule. Let weather and sea conditions choose the coast.</p>
+          <h2>Full-day itineraries</h2>
+          <p class="section-note">Beach first. Towns stay in the evening or on the northbound transfer.</p>
         </div>
         <div class="road-grid">
           <aside class="road-aside">
             <div class="route-line">
-              <h3>Two bases.<br/>Seven nights.</h3>
-              <p>Use Leuca for both coasts of Salento. Move north only once, turning transfer day into a Valle d'Itria drive.</p>
+              <h3>Four sea days.<br/>One road day.</h3>
+              <p>The coast is the holiday. Each Leuca day protects a long swim block, with culture moved to cooler evening hours.</p>
               <a href="https://www.google.com/maps/dir/Bari+Airport/Santa+Maria+di+Leuca/" target="_blank" rel="noreferrer">Open main route ↗</a>
             </div>
           </aside>
-          <div class="road-days">
-            <article class="day"><div class="day-date">Thu<strong>11</strong>Jun</div><div><h3>Land, collect the car, drive south</h3><p>BRI arrival at 14:20. Allow time for baggage and rental formalities, then make Leuca the only mission. Check in after 16:00 and walk the lungomare at sunset.</p></div><span class="drive">≈ 2h 30 drive</span></article>
-            <article class="day"><div class="day-date">Fri<strong>12</strong>Jun</div><div><h3>Wind-safe inland Salento</h3><p>Strong gusts make this the day for Lecce, or a slower Presicce–Specchia–Tricase circuit. Save caves and exposed viewpoints. Finish with a village dinner.</p></div><span class="drive">Wind plan</span></article>
-            <article class="day"><div class="day-date">Sat<strong>13</strong>Jun</div><div><h3>Adriatic coast to Otranto</h3><p>Follow the more dramatic eastern coast via Tricase Porto and Santa Cesarea Terme. Finish in Otranto for the old town, cathedral mosaic, castle walls, and dinner.</p></div><span class="drive">Coastal loop</span></article>
-            <article class="day"><div class="day-date">Sun<strong>14</strong>Jun</div><div><h3>Ionian water and Gallipoli</h3><p>Choose a swim around Pescoluse or the quieter coves farther north, then continue to Gallipoli's island old town for the late afternoon and evening.</p></div><span class="drive">West-coast loop</span></article>
-            <article class="day"><div class="day-date">Mon<strong>15</strong>Jun</div><div><h3>Leuca caves and the end of the land</h3><p>Use the calmer morning for a small-group cave trip if confirmed locally. Then lighthouse, basilica, cascade, villa walk, Punta Ristola, and a final Leuca sunset.</p></div><span class="drive">Weather call</span></article>
-            <article class="day"><div class="day-date">Tue<strong>16</strong>Jun</div><div><h3>Northbound through the white towns</h3><p>Check out by 10:00. Make the hotel transfer the scenic day: Ostuni, then one Valle d'Itria stop such as Locorotondo or Alberobello, before Palo del Colle after 14:00.</p></div><span class="drive">Transfer day</span></article>
-            <article class="day"><div class="day-date">Wed<strong>17</strong>Jun</div><div><h3>Bari Vecchia and the last evening</h3><p>Park outside the old core. Walk the seafront, Basilica di San Nicola, Strada delle Orecchiette and the lanes of Bari Vecchia. Refuel tonight, not at dawn.</p></div><span class="drive">Bari day</span></article>
-            <article class="day"><div class="day-date">Thu<strong>18</strong>Jun</div><div><h3>Early airport run</h3><p>Flight W43166 leaves BRI at 09:05. Confirm the property's early key-return arrangement and the rental company's opening or drop-box procedure in advance.</p></div><span class="drive">Departure</span></article>
+          <div class="full-days">
+            <article class="full-day">
+              <div class="full-day-head"><div class="big-date">Thu<strong>11</strong>June</div><div><h3>Arrival and first sunset</h3><p>Bari airport → Leuca · keep the day simple</p></div><span class="day-badge">Drive 2h 30</span></div>
+              <div class="timeline">
+                <div class="slot"><time>14:20</time><div><h4>Land at Bari</h4><p>Baggage, rental desk, full photo inspection, fuel-policy check and offline route loaded before leaving the lot.</p></div></div>
+                <div class="slot"><time>15:45</time><div><h4>Drive directly south</h4><p>Take the fast inland route. One motorway-service stop only; today is not the sightseeing day.</p></div><a href="https://www.google.com/maps/dir/Bari+Airport/Hotiday+Leuca+Porto/" target="_blank" rel="noreferrer">Route ↗</a></div>
+                <div class="slot"><time>18:30</time><div><h4>Check in and decompress</h4><p>Leave the car, change, and walk the harbour and villa-lined lungomare.</p></div></div>
+                <div class="slot"><time>20:00</time><div><h4>Punta Ristola sunset</h4><p>First view from the end of the heel, then a nearby seafood dinner. No long evening drive.</p></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Punta+Ristola" target="_blank" rel="noreferrer">Map ↗</a></div>
+              </div>
+            </article>
+
+            <article class="full-day beach">
+              <div class="full-day-head"><div class="big-date">Fri<strong>12</strong>June</div><div><h3>Pescoluse: sheltered sand day</h3><p>Strong north wind · use the Ionian side and stay low</p></div><span class="day-badge">Beach 6h+</span></div>
+              <div class="timeline">
+                <div class="slot"><time>08:00</time><div><h4>Bakery breakfast and beach supplies</h4><p>Pasticciotto, espresso, water, fruit and a rustico or puccia for later. Pack shade; UV reaches 7.</p></div></div>
+                <div class="slot"><time>09:00</time><div><h4>Pescoluse before the wind peaks</h4><p>Choose a lido for reliable shade or the free beach if you have an umbrella. Swim only where the water is clearly calm.</p></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Spiaggia+di+Pescoluse" target="_blank" rel="noreferrer">Beach ↗</a></div>
+                <div class="slot"><time>12:30</time><div><h4>Long shaded lunch break</h4><p>Cold frisella, puccia or a light beach lunch. Avoid the highest UV and strongest gust window.</p></div></div>
+                <div class="slot"><time>15:30</time><div><h4>Second swim at Torre Vado</h4><p>Move only if it is visibly calmer; otherwise keep your established sheltered base. No cave boat today.</p></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Torre+Vado+Marina" target="_blank" rel="noreferrer">Map ↗</a></div>
+                <div class="slot"><time>19:00</time><div><h4>Leuca shower, aperitivo, dinner</h4><p>Stay close to the hotel. Try ciceri e tria, fave e cicorie or grilled local fish with a Salento rosato.</p></div></div>
+              </div>
+              <div class="day-call"><strong>Wind rule:</strong> N/NNW gusts reach roughly 57 km/h. The Ionian plan is the starting choice, but the actual sea in front of you decides. If sand is blowing hard, use the hotel pool or a sheltered lido and treat it as a reading-and-lunch day.</div>
+            </article>
+
+            <article class="full-day beach">
+              <div class="full-day-head"><div class="big-date">Sat<strong>13</strong>June</div><div><h3>Torre San Giovanni and Gallipoli sunset</h3><p>Another Ionian day while the northerly wind eases</p></div><span class="day-badge">Beach + sunset</span></div>
+              <div class="timeline">
+                <div class="slot"><time>08:15</time><div><h4>Leave Leuca after breakfast</h4><p>Drive north along the Ionian side with beach gear and a light bakery lunch.</p></div><a href="https://www.google.com/maps/dir/Santa+Maria+di+Leuca/Torre+San+Giovanni/Gallipoli/" target="_blank" rel="noreferrer">Route ↗</a></div>
+                <div class="slot"><time>09:00</time><div><h4>Torre San Giovanni beach block</h4><p>Settle in for the full morning. The goal is swimming and sun, not collecting coves.</p></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Spiaggia+Torre+San+Giovanni+Ugento" target="_blank" rel="noreferrer">Beach ↗</a></div>
+                <div class="slot"><time>13:00</time><div><h4>Lunch and proper shade</h4><p>Two-hour reset at a lido or simple trattoria. Reapply sunscreen before returning to the water.</p></div></div>
+                <div class="slot"><time>15:30</time><div><h4>Final swim near Punta Pizzo</h4><p>Use a legal car park and choose the easiest access. Skip it if parking or wind makes the move annoying.</p></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Punta+della+Suina" target="_blank" rel="noreferrer">Map ↗</a></div>
+                <div class="slot"><time>18:30</time><div><h4>Gallipoli old town</h4><p>Park before the island, walk the walls and Spiaggia della Purità, then eat after sunset. Try scapece or simple seafood.</p></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Castello+Angioino+Gallipoli" target="_blank" rel="noreferrer">Park/walk ↗</a></div>
+                <div class="slot"><time>22:00</time><div><h4>Return to Leuca</h4><p>About one hour. Keep the driver alcohol-free and do not turn this into a late club night.</p></div></div>
+              </div>
+            </article>
+
+            <article class="full-day beach">
+              <div class="full-day-head"><div class="big-date">Sun<strong>14</strong>June</div><div><h3>Adriatic coves and Castro</h3><p>The calmer, warm day for clear-water swimming</p></div><span class="day-badge">Best sea day</span></div>
+              <div class="timeline">
+                <div class="slot"><time>08:00</time><div><h4>Scenic road to Marina Serra</h4><p>Leave before traffic and reach the natural pool while access is quiet. Only enter if the water is calm.</p></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Piscina+Naturale+Marina+Serra" target="_blank" rel="noreferrer">Map ↗</a></div>
+                <div class="slot"><time>09:00</time><div><h4>Morning swim at Marina Serra</h4><p>Rock shoes help. Keep this to 90 minutes so the day does not disappear in parking and crowds.</p></div></div>
+                <div class="slot"><time>11:00</time><div><h4>Porto Miggiano or Castro Marina</h4><p>Choose one after seeing conditions. Porto Miggiano brings dramatic water; Castro offers easier lunch logistics.</p></div><a href="https://www.google.com/maps/dir/Marina+Serra/Porto+Miggiano/Castro+Marina/" target="_blank" rel="noreferrer">Coast ↗</a></div>
+                <div class="slot"><time>13:30</time><div><h4>Seafood lunch and shade in Castro</h4><p>Ask what is local and confirm fish pricing. Rest through peak UV rather than driving farther north.</p></div></div>
+                <div class="slot"><time>16:00</time><div><h4>Long second swim</h4><p>Return to the best-looking water from the morning. This is deliberately not an Otranto sightseeing day.</p></div></div>
+                <div class="slot"><time>19:00</time><div><h4>Ciolo viewpoint, then Leuca</h4><p>A short golden-hour stop from above, not a strenuous descent after a full beach day.</p></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Ponte+Ciolo" target="_blank" rel="noreferrer">Viewpoint ↗</a></div>
+              </div>
+            </article>
+
+            <article class="full-day beach">
+              <div class="full-day-head"><div class="big-date">Mon<strong>15</strong>June</div><div><h3>Caves, swim and Leuca farewell</h3><p>Keep the final southern day close to the hotel</p></div><span class="day-badge">Boat + beach</span></div>
+              <div class="timeline">
+                <div class="slot"><time>08:00</time><div><h4>Captain and coast check</h4><p>Confirm the small-group cave departure only if the operator says conditions are comfortable. Pick the calmer coast, not the longest tour.</p></div></div>
+                <div class="slot"><time>09:00</time><div><h4>Leuca cave boat</h4><p>Two to three hours with a swim stop: Tre Porte, Grotta del Soffio, Grotta del Diavolo or the caves available that morning.</p></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Porto+Turistico+Santa+Maria+di+Leuca" target="_blank" rel="noreferrer">Harbour ↗</a></div>
+                <div class="slot"><time>12:30</time><div><h4>Lunch and siesta</h4><p>Return to the hotel, eat lightly and stay out of peak UV. This pause keeps the afternoon enjoyable.</p></div></div>
+                <div class="slot"><time>15:30</time><div><h4>Your favorite nearby swim</h4><p>Repeat the best water found so far: Felloniche on the Ionian side, or a calm Leuca lido. No ambitious drive.</p></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Felloniche+Beach" target="_blank" rel="noreferrer">Beach ↗</a></div>
+                <div class="slot"><time>18:30</time><div><h4>Lighthouse, basilica and cascade</h4><p>Visit the exposed promontory only when the heat softens, then walk down toward the harbour.</p></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Basilica+De+Finibus+Terrae" target="_blank" rel="noreferrer">Map ↗</a></div>
+                <div class="slot"><time>20:30</time><div><h4>Final Salento dinner</h4><p>Reserve Tatanka, L'Approdo or an inland trattoria. Pack most luggage before bed.</p></div></div>
+              </div>
+              <div class="day-call"><strong>If the boat is cancelled:</strong> start with the lighthouse circuit, then spend the full day at the calmest nearby lido. Do not replace a cancelled sea trip with a long city drive.</div>
+            </article>
+
+            <article class="full-day road">
+              <div class="full-day-head"><div class="big-date">Tue<strong>16</strong>June</div><div><h3>The sightseeing road north</h3><p>Leuca → Ostuni → Locorotondo → Palo del Colle</p></div><span class="day-badge">Road day</span></div>
+              <div class="timeline">
+                <div class="slot"><time>08:00</time><div><h4>Breakfast, pack and hide luggage</h4><p>Everything goes into the boot before leaving the hotel. Check out by 09:00 rather than using the full deadline.</p></div></div>
+                <div class="slot"><time>09:00</time><div><h4>Drive north to Ostuni</h4><p>Fast route, one coffee stop. Do not open the boot in a sightseeing car park.</p></div><a href="https://www.google.com/maps/dir/Santa+Maria+di+Leuca/Ostuni/" target="_blank" rel="noreferrer">Route ↗</a></div>
+                <div class="slot"><time>11:15</time><div><h4>Ostuni white-city walk</h4><p>Park below the old town, climb to the cathedral lanes and viewpoints, then stop before the visit becomes a shopping marathon.</p></div></div>
+                <div class="slot"><time>13:15</time><div><h4>Lunch in the Valle d'Itria</h4><p>Continue to Locorotondo for a slower lunch, white circular lanes and countryside views.</p></div><a href="https://www.google.com/maps/dir/Ostuni/Locorotondo/" target="_blank" rel="noreferrer">Route ↗</a></div>
+                <div class="slot"><time>16:00</time><div><h4>Drive to Palo del Colle</h4><p>Skip Alberobello unless energy is genuinely high. One white town enjoyed properly beats two rushed stops.</p></div><a href="https://www.google.com/maps/dir/Locorotondo/Palo+del+Colle/" target="_blank" rel="noreferrer">Route ↗</a></div>
+                <div class="slot"><time>17:30</time><div><h4>Check in and walk Palo</h4><p>Piazza Santa Croce, Chiesa Matrice and lo Spione before a local dinner.</p></div></div>
+              </div>
+            </article>
+
+            <article class="full-day road">
+              <div class="full-day-head"><div class="big-date">Wed<strong>17</strong>June</div><div><h3>Bari, food and final evening</h3><p>A full city day without moving the hotel again</p></div><span class="day-badge">Bari day</span></div>
+              <div class="timeline">
+                <div class="slot"><time>08:30</time><div><h4>Breakfast in Palo</h4><p>Espresso and pastry at a busy bar, then drive to a legal garage or Park & Ride outside Bari Vecchia.</p></div></div>
+                <div class="slot"><time>10:00</time><div><h4>San Nicola and Bari Vecchia</h4><p>Basilica, cathedral, castle exterior and old lanes before the largest tour groups and midday heat.</p></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Basilica+San+Nicola+Bari" target="_blank" rel="noreferrer">Start ↗</a></div>
+                <div class="slot"><time>12:00</time><div><h4>Focaccia stop</h4><p>Share a fresh piece at Panificio Fiore, then see Arco Basso respectfully. Ask before photographing pasta makers.</p></div></div>
+                <div class="slot"><time>13:30</time><div><h4>Long lunch and shade</h4><p>Choose tiella barese, orecchiette or seafood. Avoid trying to eat every specialty in one sitting.</p></div></div>
+                <div class="slot"><time>16:30</time><div><h4>Lungomare and Murat</h4><p>Walk Fortino Sant'Antonio, the seafront and the more open nineteenth-century city.</p></div></div>
+                <div class="slot"><time>18:30</time><div><h4>Return, refuel and prepare</h4><p>Fill the tank, photograph the receipt, pack completely and confirm the 06:00 key/car-return plan.</p></div></div>
+                <div class="slot"><time>20:30</time><div><h4>Early final dinner</h4><p>Stay in Palo or eat near the accommodation. No optional Giovinazzo detour tonight.</p></div></div>
+              </div>
+            </article>
+
+            <article class="full-day flight">
+              <div class="full-day-head"><div class="big-date">Thu<strong>18</strong>June</div><div><h3>Airport before breakfast</h3><p>Palo del Colle → rental return → BRI</p></div><span class="day-badge">Flight 09:05</span></div>
+              <div class="timeline">
+                <div class="slot"><time>05:30</time><div><h4>Wake, final room check</h4><p>Documents, chargers, bathroom, fridge and terrace checked. Use the pre-arranged key-drop procedure.</p></div></div>
+                <div class="slot"><time>06:10</time><div><h4>Leave Palo del Colle</h4><p>Do not rely on the accommodation's listed 07:00 checkout start.</p></div><a href="https://www.google.com/maps/dir/Palo+del+Colle/Bari+Airport/" target="_blank" rel="noreferrer">Route ↗</a></div>
+                <div class="slot"><time>06:40</time><div><h4>Return the car</h4><p>Photograph dashboard, fuel gauge, body, parking location and key drop. Allow for any shuttle.</p></div></div>
+                <div class="slot"><time>07:15</time><div><h4>Terminal and security</h4><p>Breakfast only after bags and security are handled.</p></div></div>
+                <div class="slot"><time>09:05</time><div><h4>W43166 to Bucharest</h4><p>Scheduled arrival at OTP 11:50 local time.</p></div></div>
+              </div>
+            </article>
           </div>
         </div>
         <div class="warning"><strong>The one timing conflict to solve now</strong><p>The Palo del Colle booking lists checkout from 07:00, but a 09:05 flight plus car return calls for leaving around 06:15–06:30. Arrange early checkout/key drop before arrival and confirm after-hours rental return.</p></div>
@@ -476,18 +592,19 @@
           <p class="section-note">Bakery mornings, vegetable-heavy cucina povera, honest fish, and one deliberate restaurant dinner.</p>
         </div>
         <div class="dish-grid">
-          <article class="dish"><small>Bakery</small><h3>Pasticciotto</h3><p>Custard-filled shortcrust, best fresh and slightly warm rather than from a tired tourist display.</p></article>
+          <article class="dish has-photo"><img src="assets/puglia-food/pasticciotto.jpg" alt="Traditional custard-filled pasticciotti from Galatina"/><small>Bakery</small><h3>Pasticciotto</h3><p>Custard-filled shortcrust, best fresh and slightly warm rather than from a tired tourist display.</p><span class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Pasticciotto_galatina.jpg" target="_blank" rel="noreferrer">Photo: Florixc / Wikimedia Commons</a></span></article>
           <article class="dish"><small>Bakery</small><h3>Rustico leccese</h3><p>Puff pastry, béchamel, tomato and mozzarella. The ideal road-day lunch.</p></article>
           <article class="dish"><small>Salento</small><h3>Ciceri e tria</h3><p>Chickpeas with both boiled and fried pasta: earthy, filling, and genuinely regional.</p></article>
           <article class="dish"><small>Salento</small><h3>Fave e cicorie</h3><p>Broad-bean puree and bitter greens. Simple cucina povera at its best.</p></article>
           <article class="dish"><small>Sea</small><h3>Purpu alla pignata</h3><p>Octopus slowly cooked in terracotta. Ask whether it is made in-house.</p></article>
           <article class="dish"><small>Gallipoli</small><h3>Scapece</h3><p>Small fried fish layered with breadcrumbs, vinegar and saffron.</p></article>
-          <article class="dish"><small>Bari</small><h3>Focaccia barese</h3><p>Tomatoes, olives, olive oil and a crisp base. Buy from a bakery with rapid turnover.</p></article>
+          <article class="dish has-photo"><img src="assets/puglia-food/focaccia-barese.jpg" alt="Focaccia barese topped with tomatoes and olives"/><small>Bari</small><h3>Focaccia barese</h3><p>Tomatoes, olives, olive oil and a crisp base. Buy from a bakery with rapid turnover.</p><span class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Focaccia_Barese_Fatta_In_Casa_-.jpg" target="_blank" rel="noreferrer">Photo: Wikimedia Commons</a></span></article>
           <article class="dish"><small>Bari</small><h3>Riso, patate e cozze</h3><p>The local tiella: rice, potatoes and mussels baked into one deeply savoury dish.</p></article>
           <article class="dish"><small>Bari</small><h3>Spaghetti all'assassina</h3><p>Spicy tomato pasta deliberately charred in the pan. Use an established specialist.</p></article>
-          <article class="dish"><small>Street</small><h3>Panzerotto</h3><p>Fried dough with molten tomato and mozzarella. Let it cool before the first bite.</p></article>
+          <article class="dish has-photo"><img src="assets/puglia-food/panzerotti.jpg" alt="Homemade Puglian panzerotti"/><small>Street</small><h3>Panzerotto</h3><p>Fried dough with molten tomato and mozzarella. Let it cool before the first bite.</p><span class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Panzerotti_fatti_in_casa.jpg" target="_blank" rel="noreferrer">Photo: Morena Zotti / Wikimedia Commons</a></span></article>
           <article class="dish"><small>Drink</small><h3>Caffè leccese</h3><p>Espresso over ice with almond milk: the correct hot-afternoon reset.</p></article>
           <article class="dish"><small>Wine</small><h3>Salento rosato</h3><p>Often a better warm-evening partner than heavy reds, especially with seafood.</p></article>
+          <article class="dish has-photo"><img src="assets/puglia-food/orecchiette-cime-rapa.jpg" alt="Orecchiette pasta with cime di rapa"/><small>Puglia</small><h3>Orecchiette con cime di rapa</h3><p>Ear-shaped pasta with bitter greens, garlic, oil and often anchovy. In June, ask which greens are truly seasonal.</p><span class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Orecchiette_con_cima_di_rapa.jpg" target="_blank" rel="noreferrer">Photo: Wikimedia Commons</a></span></article>
         </div>
 
         <h3 class="restaurant-head">Where the research points</h3>
