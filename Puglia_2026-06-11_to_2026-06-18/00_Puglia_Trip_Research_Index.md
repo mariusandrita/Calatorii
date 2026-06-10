@@ -29,13 +29,13 @@ This folder is organized around the two bases rather than every possible town. T
 
 ## Suggested weather-led shape
 
-The weather forecast currently makes **Friday, June 12** the windiest Leuca day, with gusts near 57 km/h. Treat it as a town, village, or Lecce day rather than a boat day. The calmer-looking days should remain flexible for caves, swimming, and exposed coastal viewpoints.
+The weather forecast currently makes **Friday, June 12** the windiest Leuca day, with gusts near 57 km/h. Lecce is therefore the fixed plan, with only an optional late Ionian swim if conditions feel comfortable. The calmer-looking days remain flexible for caves, swimming, and exposed coastal viewpoints.
 
 1. **Thu 11:** Bari airport to Leuca; easy waterfront evening.
-2. **Fri 12:** Wind-safe inland day: Lecce, Presicce-Acquarica, Specchia, or Tricase.
-3. **Sat 13:** Adriatic coast to Otranto, subject to wind.
-4. **Sun 14:** Ionian beaches plus Gallipoli.
-5. **Mon 15:** Leuca caves or the coast not yet explored.
+2. **Fri 12:** Lecce's Baroque core, then an optional late swim at Pescoluse or Torre Vado.
+3. **Sat 13:** Torre San Giovanni and Punta Pizzo, followed by Gallipoli old town and dinner.
+4. **Sun 14:** Marina Serra, Porto Miggiano or Castro, then Otranto cathedral and old town.
+5. **Mon 15:** Leuca cave boat if confirmed calm, a nearby swim, and the lighthouse and basilica.
 6. **Tue 16:** Early transfer via Matera and Alberobello, then Palo del Colle.
 7. **Wed 17:** Bari Vecchia; Bitonto or Giovinazzo if energy remains.
 8. **Thu 18:** Early car return and 09:05 flight.
