@@ -1,0 +1,13 @@
+clip,event,t_start,t_peak,t_end,who,confidence,note
+DJI_0075,GLASSES_DOWN,1.25,1.75,2.0,"third person in green jacket (not Marius/Stefi, unconfirmed)",medium,brings tray with glasses to table; partly occluded by him walking in front of camera; VLM 1.5s confirmed
+DJI_0075,DRINK,3.0,3.25,3.5,"Stefi (woman, brown jacket)",medium,glass lifted to mouth; VLM DRINK at 3.25s and 3.5s (right hand)
+DJI_0075,CHEERS,,,,,none,no clink or raised-glass toast found
+DJI_0075,CALM,0.0,0.75,1.25,,medium,"table motion 3-7, low; people moving in background"
+DJI_0075,CALM,3.75,3.75,3.94,,medium,"final frames, low table motion"
+DJI_0077,CALM,4.0,25.0,46.0,,high,table motion mostly 2-6 (background flicker); small spikes at 4.25 and 33.75 (~9-10)
+DJI_0077,GLASSES_DOWN,58.25,58.75,59.25,man (Marius probable),low,largest table-region motion of clip; VLM 3-frame says glass placed by man hand; glass not clearly visible in thumbnail
+DJI_0077,GLASSES_DOWN,60.0,60.25,60.5,"Marius (right hand, VLM)",low,VLM says Marius places glass with right hand; glass not clearly visible in thumbnail; may be same action as 58.75
+DJI_0077,DRINK,82.25,82.5,83.0,"Stefi (woman, brown jacket, right hand)",medium,glass/cup near mouth in thumbnail; VLM DRINK
+DJI_0077,CALM,84.0,88.0,93.5,,medium,table motion 3.5-5 between events
+DJI_0077,REJECTED_DRINK,93.75,94.0,94.19,,none,"VLM said man drinks with left hand; thumbnail shows a passer-by in black jacket occluding the table, no drink visible"
+DJI_0077,REJECTED_NONE,47.25,47.5,47.75,,none,table motion peak 10.9; VLM NONE (no hand/glass visible)

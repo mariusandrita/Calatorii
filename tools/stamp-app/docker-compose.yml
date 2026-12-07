@@ -1,0 +1,11 @@
+services:
+  stamps:
+    build: .
+    ports:
+      - "3001:3000"
+    volumes:
+      - ../../stamps:/app/public/stamps   # existing + new stamps (writable)
+      - ./data:/app/data               # SQLite database
+    environment:
+      DATABASE_URL: /app/data/stamps.db
+    restart: unless-stopped

@@ -1,0 +1,133 @@
+{
+ "day": 11,
+ "kind": "flight",
+ "date": {
+  "en": "Thu 11 June",
+  "ro": "Joi, 11 iunie"
+ },
+ "title": {
+  "en": "Arriving at the minute of sunset",
+  "ro": "Sosire chiar în minutul apusului"
+ },
+ "badge": {
+  "en": "1 flight · 218 km south",
+  "ro": "1 zbor · 218 km spre sud"
+ },
+ "story": {
+  "en": [
+   "The day was built from short hops: 27 km to Otopeni, 903 km in the air, 15 km of Bari ring road, and then the long way south. By the Timeline we were in the air from 14:00, not 13:30 as booked, and on the apron in Bari at 14:53 local time. The rental desk took the next hour. It wanted a physical credit card of exactly the right kind, ours was not quite it, and we circled the airport hoping to find a better offer before paying €200 more for the car. Call it the inattention tax.",
+   "Then the ring road (15 km in 41 minutes), a 34-minute grocery stop east of the city, and 218 km down the heel of Italy: three hours and five minutes, the light getting longer in every town. The last stretch ran dead straight at the water. We reached Santa Maria di Leuca at 20:14. Sunset was at 20:14. We didn't plan that, but we'll take the credit.",
+   "Hotel Villa La Meridiana is a 19th-century seafront villa with a red-and-yellow striped dome (the listings disagree between 1867 and 1874), run by the Caroli hotel family. From the balcony the garden was already lit: a pool, a pink villa beyond it, and a cat sitting in the entrance like a night porter. An hour after we arrived there were two spritzes on the table and the opening match of the World Cup on the bar's screen, though the video only reached the big screen after one of us, on holiday, finally got to use his IT skills on the barman's problem. The road book had this evening down as ‘easy waterfront’. It was, with a bonus fixture."
+  ],
+  "ro": [
+   "Ziua a fost făcută din salturi scurte: 27 km până la Otopeni, 903 km prin aer, 15 km de centură în Bari și apoi drumul lung spre sud. După Timeline, am fost în aer de la 14:00, nu de la 13:30 cum scria pe bilet, și pe platforma din Bari la 14:53, ora locală. Ghișeul de închirieri ne-a luat ora următoare. Voia un card de credit fizic, exact de tipul potrivit, al nostru nu era chiar cel potrivit, iar noi am dat roată aeroportului sperând să găsim o ofertă mai bună, înainte să plătim 200 € în plus pentru mașină. Să-i spunem taxa de neatenție.",
+   "Apoi centura (15 km în 41 de minute), o oprire de 34 de minute la cumpărături la est de oraș și 218 km prin călcâiul Italiei: trei ore și cinci minute, cu lumina tot mai lungă în fiecare orășel. Ultima porțiune a mers drept spre apă. Am ajuns în Santa Maria di Leuca la 20:14. Apusul a fost la 20:14. Nu am plănuit asta, dar ne asumăm meritul.",
+   "Hotelul Villa La Meridiana e o vilă de pe faleză din secolul al XIX-lea, cu o cupolă în dungi roșii și galbene (listările se contrazic între 1867 și 1874), administrată de familia hotelieră Caroli. De pe balcon grădina era deja luminată: o piscină, o vilă roz în spate și o pisică așezată în intrare ca un portar de noapte. La o oră după sosire erau două spritzuri pe masă și meciul de deschidere al Cupei Mondiale pe ecranul barului, deși imaginea a ajuns pe ecranul mare abia după ce unul dintre noi, în vacanță, și-a folosit în sfârșit abilitățile IT pe necazul barmanului. Road book-ul trecuse seara asta drept „liniștită, pe faleză”. Așa a fost, cu un meci bonus."
+  ]
+ },
+ "stops": [
+  [
+   "10:49",
+   {
+    "en": "Drive to Otopeni airport",
+    "ro": "Cu mașina până la aeroportul Otopeni"
+   },
+   "27 km · 46 min"
+  ],
+  [
+   "11:35",
+   {
+    "en": "Waiting at Otopeni",
+    "ro": "Așteptare la Otopeni"
+   },
+   "2 h 25"
+  ],
+  [
+   "14:00",
+   {
+    "en": "Flight Bucharest → Bari",
+    "ro": "Zbor București → Bari"
+   },
+   "903 km · 1 h 53"
+  ],
+  [
+   "14:53",
+   {
+    "en": "Bari airport: the rental desk",
+    "ro": "Aeroportul Bari: ghișeul de închirieri"
+   },
+   "1 h 01"
+  ],
+  [
+   "15:54",
+   {
+    "en": "Bari ring road",
+    "ro": "Centura Bari"
+   },
+   "15 km · 41 min"
+  ],
+  [
+   "16:35",
+   {
+    "en": "Grocery stop east of Bari",
+    "ro": "Oprire la cumpărături, la est de Bari"
+   },
+   "34 min"
+  ],
+  [
+   "17:09",
+   "Bari → Santa Maria di Leuca",
+   "218 km · 3 h 05"
+  ],
+  [
+   "20:14",
+   "Hotel Villa La Meridiana",
+   {
+    "en": "arrival at sunset",
+    "ro": "sosire la apus"
+   }
+  ]
+ ],
+ "photos": [
+  [
+   "d1-road",
+   {
+    "en": "20:11, three minutes from the hotel: brake lights ahead, a warning sign, and the sea at the end of the street.",
+    "ro": "20:11, la trei minute de hotel: stopuri roșii în față, un indicator de avertizare și marea la capătul străzii."
+   }
+  ],
+  [
+   "d1-garden",
+   {
+    "en": "The balcony view an hour later: bougainvillea, a lit pool, and a pink villa with pointed turrets (the guides call one of Leuca's villas neo-Gothic with red towers).",
+    "ro": "Priveliștea de pe balcon, o oră mai târziu: bougainvillea, o piscină luminată și o vilă roz cu turnuri ascuțite (ghidurile descriu una dintre vilele din Leuca drept neogotică, cu turnuri roșii)."
+   }
+  ],
+  [
+   "d1-spritz",
+   {
+    "en": "Two spritzes with black straws, and the World Cup opener on the screen behind them.",
+    "ro": "Două spritzuri cu paie negre și meciul de deschidere al Cupei Mondiale pe ecranul din spatele lor."
+   },
+   true
+  ]
+ ],
+ "sources": [
+  [
+   "Bari Karol Wojtyła Airport",
+   "https://en.wikipedia.org/wiki/Bari_Karol_Wojty%C5%82a_Airport"
+  ],
+  [
+   "Villa La Meridiana, Caroli Hotels",
+   "https://www.logitravel.it/hotel-mare/italia/puglia/santa-maria-di-leuca/villa-la-meridiana-caroli-hotels--hotel-1804818"
+  ],
+  [
+   "Caroli Hotels",
+   "https://www.500clubitalia.it/en/caroli-hotels/"
+  ],
+  [
+   "Santa Maria di Leuca, italia.it",
+   "https://www.italia.it/it/puglia/lecce/santa-maria-di-leuca"
+  ]
+ ]
+}

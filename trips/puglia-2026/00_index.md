@@ -9,23 +9,23 @@ This folder is organized around the two bases rather than every possible town. T
 
 ## Weather
 
-- `Santa_Maria_di_Leuca_Hourly_Weather_2026-06-11_to_2026-06-16.md`: every hour, all six calendar days.
-- `Palo_del_Colle_Hourly_Weather_2026-06-16_to_2026-06-18.md`: every hour, all three calendar days.
+- `santa_maria_di_leuca_hourly_weather_2026-06-11_to_2026-06-16.md`: every hour, all six calendar days.
+- `palo_del_colle_hourly_weather_2026-06-16_to_2026-06-18.md`: every hour, all three calendar days.
 
 ## Leuca and Salento
 
-- `Leuca_Local_Sightseeing_and_Experiences.md`: the local essentials, caves, walks, nearby villages, and tourist-trap filter.
-- `Salento_Road_Trips_Beaches_and_Towns.md`: east coast, west coast, Lecce, and transfer-day routes.
-- `Leuca_and_Salento_Local_Food.md`: what to eat and researched restaurants with a local feel.
+- `leuca_local_sightseeing_and_experiences.md`: the local essentials, caves, walks, nearby villages, and tourist-trap filter.
+- `salento_road_trips_beaches_and_towns.md`: east coast, west coast, Lecce, and transfer-day routes.
+- `leuca_and_salento_local_food.md`: what to eat and researched restaurants with a local feel.
 
 ## Palo del Colle and Bari
 
-- `Palo_del_Colle_Bari_and_Nearby.md`: Palo's historic core, Bari, Bitonto, Giovinazzo, parking logic, and final-day choices.
-- `Bari_and_Palo_Local_Food.md`: focaccia, panzerotti, orecchiette, seafood, bakeries, and traditional restaurants.
+- `palo_del_colle_bari_and_nearby.md`: Palo's historic core, Bari, Bitonto, Giovinazzo, parking logic, and final-day choices.
+- `bari_and_palo_local_food.md`: focaccia, panzerotti, orecchiette, seafood, bakeries, and traditional restaurants.
 
 ## Practical
 
-- `Puglia_Car_Hacks_and_Trip_Warnings.md`: ZTLs, parking colors, fuel, coastal-road judgment, rental-car checks, and the early-checkout conflict.
+- `puglia_car_hacks_and_trip_warnings.md`: ZTLs, parking colors, fuel, coastal-road judgment, rental-car checks, and the early-checkout conflict.
 
 ## Suggested weather-led shape
 

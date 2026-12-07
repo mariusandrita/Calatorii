@@ -1,0 +1,30 @@
+{
+  "DJI_0075": {
+    "file": "DJI_20261204235122_0075_D.MP4",
+    "duration_s": 3.937267,
+    "fps": "30000/1001 (29.97)",
+    "frames": 118,
+    "resolution": "1920x1080",
+    "rotation": 0,
+    "codec": "hevc (H.265) Main 10",
+    "bit_depth": 10,
+    "pix_fmt": "yuv420p10le",
+    "color": "bt709 primaries/transfer/matrix; not D-Log (normal profile)",
+    "bitrate_bps": 70588765,
+    "size_bytes": 34740852
+  },
+  "DJI_0077": {
+    "file": "DJI_20261204235544_0077_D.MP4",
+    "duration_s": 94.1941,
+    "fps": "30000/1001 (29.97)",
+    "frames": 2823,
+    "resolution": "3840x2160",
+    "rotation": 0,
+    "codec": "hevc (H.265) Main 10",
+    "bit_depth": 10,
+    "pix_fmt": "yuv420p10le",
+    "color": "bt709 primaries/transfer/matrix; not D-Log (normal profile)",
+    "bitrate_bps": 88786692,
+    "size_bytes": 1045397824
+  }
+}

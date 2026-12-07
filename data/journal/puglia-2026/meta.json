@@ -1,0 +1,576 @@
+{
+ "slug": "puglia-journal",
+ "assets": "puglia/journal",
+ "title": {
+  "en": "Puglia 2026 · The Journal",
+  "ro": "Puglia 2026 · Jurnalul"
+ },
+ "meta": {
+  "en": "How our June 2026 Puglia week actually went: the drives, the places, the food and the photos.",
+  "ro": "Cum a fost de fapt săptămâna noastră din Puglia, iunie 2026: drumurile, locurile, mâncarea și pozele."
+ },
+ "guide": {
+  "href": "puglia.html",
+  "label": {
+   "en": "Read the road book we planned",
+   "ro": "Road book-ul pe care îl plănuisem"
+  }
+ },
+ "kicker": {
+  "en": "Puglia · 11–18 June 2026",
+  "ro": "Puglia · 11–18 iunie 2026"
+ },
+ "h1": [
+  {
+   "en": "Puglia,",
+   "ro": "Puglia,"
+  },
+  {
+   "en": "as it happened.",
+   "ro": "cum a fost."
+  }
+ ],
+ "hero": "d3-natural-pool",
+ "hero_copy": {
+  "en": "Seven nights, 934 km by road, 42 on foot, 783 photos and a 55-minute video. The Timeline knows where we went; the photos remember what we looked at; the video remembers what we said.",
+  "ro": "Șapte nopți, 934 km cu mașina, 42 pe jos, 783 de poze și un video de 55 de minute. Timeline-ul știe unde am fost; pozele țin minte la ce ne-am uitat; videoul ține minte ce am spus."
+ },
+ "nav": [
+  [
+   "route",
+   {
+    "en": "Route",
+    "ro": "Traseu"
+   }
+  ],
+  [
+   "day-01",
+   {
+    "en": "The days",
+    "ro": "Zilele"
+   }
+  ],
+  [
+   "plan",
+   {
+    "en": "Plan vs real",
+    "ro": "Plan vs realitate"
+   }
+  ],
+  [
+   "table",
+   {
+    "en": "On the table",
+    "ro": "Pe masă"
+   }
+  ],
+  [
+   "landmarks",
+   {
+    "en": "Landmarks",
+    "ro": "Locuri"
+   }
+  ]
+ ],
+ "stamp": {
+  "route": [
+   {
+    "en": "Bucharest",
+    "ro": "București"
+   },
+   "Leuca"
+  ],
+  "meta": [
+   [
+    {
+     "en": "Dates",
+     "ro": "Date"
+    },
+    {
+     "en": "11–18 June 2026",
+     "ro": "11–18 iunie 2026"
+    }
+   ],
+   [
+    {
+     "en": "Bases",
+     "ro": "Baze"
+    },
+    "Santa Maria di Leuca · Palo del Colle"
+   ],
+   [
+    {
+     "en": "By road",
+     "ro": "Cu mașina"
+    },
+    "934 km"
+   ],
+   [
+    {
+     "en": "By air",
+     "ro": "Cu avionul"
+    },
+    {
+     "en": "2 flights · 1,756 km",
+     "ro": "2 zboruri · 1.756 km"
+    }
+   ]
+  ]
+ },
+ "intro": {
+  "en": [
+   "We planned this trip as a sea-first week at the very bottom of Salento, with a slow turn north through the white towns of the Valle d'Itria and on to Matera. The road book was the plan. This is what actually happened, rebuilt from our Google Timeline, our photos and the research we did before and after.",
+   "Some days went exactly to plan. Two swapped coasts, and the beaches of one of them said no. Two grew an extra town. And a lot of it is smaller than any itinerary: a stone slipway, Bella the hotel cat on a green table, a pizza with chips on it. We also filmed it, a 55-minute video narrated in the car, on beaches and over pasta, and the stories here come from that."
+  ],
+  "ro": [
+   "Ne plănuiserăm călătoria ca pe o săptămână la mare, în vârful Salento-ului, cu o întoarcere lentă spre nord prin orașele albe din Valle d'Itria și mai departe spre Matera. Road book-ul era planul. Aici e ce s-a întâmplat de fapt, reconstituit din Google Timeline, din poze și din cercetarea pe care am făcut-o înainte și după.",
+   "Unele zile au mers exact după plan. Două și-au schimbat litoralul între ele, iar plajele uneia dintre ele au spus nu. Două au primit câte un oraș în plus. Iar o mare parte e mai mică decât orice itinerar: o rampă de piatră în mare, Bella, pisica hotelului, pe o masă verde, o pizza cu cartofi prăjiți deasupra. Am filmat-o și noi, un video de 55 de minute povestit în mașină, pe plajă și deasupra farfuriei de paste, iar poveștile de aici vin de acolo."
+  ]
+ },
+ "stats": [
+  [
+   "7",
+   {
+    "en": "nights",
+    "ro": "nopți"
+   }
+  ],
+  [
+   "934",
+   {
+    "en": "km by road",
+    "ro": "km cu mașina"
+   }
+  ],
+  [
+   "42",
+   {
+    "en": "km on foot",
+    "ro": "km pe jos"
+   }
+  ],
+  [
+   "783",
+   {
+    "en": "photos & clips",
+    "ro": "poze și clipuri"
+   }
+  ]
+ ],
+ "route_h": {
+  "en": "Where the car went",
+  "ro": "Unde a mers mașina"
+ },
+ "route_note": {
+  "en": "Our real route from Google Timeline. The two flights are left off the map.",
+  "ro": "Traseul nostru real din Google Timeline. Cele două zboruri nu apar pe hartă."
+ },
+ "map": {
+  "trip": "2026-06-11",
+  "stops": [
+   {
+    "n": "Bari airport",
+    "lat": 41.136,
+    "lng": 16.762,
+    "d": "11, 18 Jun"
+   },
+   {
+    "n": "Santa Maria di Leuca",
+    "lat": 39.797,
+    "lng": 18.357,
+    "d": "11–16 Jun"
+   },
+   {
+    "n": "Pescoluse",
+    "lat": 39.836,
+    "lng": 18.266,
+    "d": "12, 14 Jun"
+   },
+   {
+    "n": "Marina Serra",
+    "lat": 39.912,
+    "lng": 18.394,
+    "d": "13 Jun"
+   },
+   {
+    "n": "Castro Marina",
+    "lat": 40.002,
+    "lng": 18.425,
+    "d": "13 Jun"
+   },
+   {
+    "n": "Baia delle Orte",
+    "lat": 40.131,
+    "lng": 18.509,
+    "d": "13 Jun"
+   },
+   {
+    "n": "Gallipoli",
+    "lat": 40.056,
+    "lng": 17.988,
+    "d": "14 Jun"
+   },
+   {
+    "n": "Torre Vado",
+    "lat": 39.833,
+    "lng": 18.272,
+    "d": "14, 15 Jun"
+   },
+   {
+    "n": "Ostuni",
+    "lat": 40.733,
+    "lng": 17.578,
+    "d": "16 Jun"
+   },
+   {
+    "n": "Locorotondo",
+    "lat": 40.753,
+    "lng": 17.33,
+    "d": "16 Jun"
+   },
+   {
+    "n": "Alberobello",
+    "lat": 40.785,
+    "lng": 17.238,
+    "d": "16 Jun"
+   },
+   {
+    "n": "Palo del Colle",
+    "lat": 41.058,
+    "lng": 16.701,
+    "d": "16–18 Jun"
+   },
+   {
+    "n": "Matera",
+    "lat": 40.666,
+    "lng": 16.604,
+    "d": "17 Jun"
+   },
+   {
+    "n": "Altamura",
+    "lat": 40.827,
+    "lng": 16.553,
+    "d": "17 Jun"
+   }
+  ]
+ },
+ "plan_vs": {
+  "h": {
+   "en": "What we planned, what we did",
+   "ro": "Ce am plănuit, ce am făcut"
+  },
+  "note": {
+   "en": "The plan is the day-by-day shape from our road book.",
+   "ro": "Planul e structura zi cu zi din road book-ul nostru."
+  },
+  "score": {
+   "en": "Four days went to plan, two swapped coasts, and two grew an extra town.",
+   "ro": "Patru zile au mers după plan, două și-au schimbat litoralul între ele, iar două au primit câte un oraș în plus."
+  },
+  "rows": [
+   {
+    "v": "planned",
+    "day": {
+     "en": "Thu 11",
+     "ro": "Joi 11"
+    },
+    "plan": {
+     "en": "Bari airport to Leuca; an easy waterfront evening.",
+     "ro": "Aeroportul Bari – Leuca; o seară liniștită pe faleză."
+    },
+    "real": {
+     "en": "Landed 14:53, an extra €200 at the rental desk, Leuca at 20:14, spritzes that evening.",
+     "ro": "Aterizare la 14:53, 200 € în plus la ghișeul de închirieri, în Leuca la 20:14, spritzuri seara."
+    }
+   },
+   {
+    "v": "planned",
+    "day": {
+     "en": "Fri 12",
+     "ro": "Vineri 12"
+    },
+    "plan": {
+     "en": "A full Ionian beach day around Pescoluse, Torre Vado or Felloniche.",
+     "ro": "O zi întreagă de plajă pe țărmul ionic, în jurul Pescoluse, Torre Vado sau Felloniche."
+    },
+    "real": {
+     "en": "Pescoluse from 11:57 to 15:46, then the harbour at sunset.",
+     "ro": "Pescoluse între 11:57 și 15:46, apoi portul la apus."
+    }
+   },
+   {
+    "v": "swapped",
+    "day": {
+     "en": "Sat 13",
+     "ro": "Sâmbătă 13"
+    },
+    "plan": {
+     "en": "Torre San Giovanni and Punta Pizzo; Gallipoli only as an optional evening.",
+     "ro": "Torre San Giovanni și Punta Pizzo; Gallipoli doar ca seară opțională."
+    },
+    "real": {
+     "en": "Marina Serra, Castro and Baia delle Orte on the Adriatic side: the plan for Sunday.",
+     "ro": "Marina Serra, Castro și Baia delle Orte, pe țărmul adriatic: planul de duminică."
+    }
+   },
+   {
+    "v": "swapped",
+    "day": {
+     "en": "Sun 14",
+     "ro": "Duminică 14"
+    },
+    "plan": {
+     "en": "A full Adriatic water day: Marina Serra, Porto Miggiano, Castro; Otranto optional.",
+     "ro": "O zi întreagă pe apă, pe țărmul adriatic: Marina Serra, Porto Miggiano, Castro; Otranto opțional."
+    },
+    "real": {
+     "en": "Gallipoli, then Punta Pizzo and Torre San Giovanni (both full), then Pescoluse and Torre Vado: Saturday's plan, on the third try.",
+     "ro": "Gallipoli, apoi Punta Pizzo și Torre San Giovanni (ambele pline), apoi Pescoluse și Torre Vado: planul de sâmbătă, din a treia încercare."
+    }
+   },
+   {
+    "v": "planned",
+    "day": {
+     "en": "Mon 15",
+     "ro": "Luni 15"
+    },
+    "plan": {
+     "en": "The Leuca cave boat if the sea is calm, then the lighthouse and the basilica.",
+     "ro": "Barca prin peșterile din Leuca dacă marea e calmă, apoi farul și bazilica."
+    },
+    "real": {
+     "en": "A private boat for 2 h 44, then the monumental staircase and the basilica at sunset.",
+     "ro": "O barcă privată timp de 2 h 44, apoi scara monumentală și bazilica la apus."
+    }
+   },
+   {
+    "v": "extended",
+    "day": {
+     "en": "Tue 16",
+     "ro": "Marți 16"
+    },
+    "plan": {
+     "en": "A relaxed transfer through Alberobello only, then Palo del Colle.",
+     "ro": "Un transfer relaxat doar prin Alberobello, apoi Palo del Colle."
+    },
+    "real": {
+     "en": "Ostuni and Locorotondo added, then 59 minutes on foot in Alberobello.",
+     "ro": "Ostuni și Locorotondo adăugate, apoi 59 de minute pe jos prin Alberobello."
+    }
+   },
+   {
+    "v": "extended",
+    "day": {
+     "en": "Wed 17",
+     "ro": "Miercuri 17"
+    },
+    "plan": {
+     "en": "A full, unhurried Matera day with no second city.",
+     "ro": "O zi întreagă, fără grabă, la Matera, fără al doilea oraș."
+    },
+    "real": {
+     "en": "2 h 42 on foot in Matera (5.7 km, 38°), then Altamura, the post office and a pizza in Palo.",
+     "ro": "2 h 42 pe jos prin Matera (5,7 km, 38°), apoi Altamura, oficiul poștal și o pizza în Palo."
+    }
+   },
+   {
+    "v": "planned",
+    "day": {
+     "en": "Thu 18",
+     "ro": "Joi 18"
+    },
+    "plan": {
+     "en": "Early car return and a 09:05 flight.",
+     "ro": "Predarea mașinii dimineața devreme și zbor la 09:05."
+    },
+    "real": {
+     "en": "At the airport by 07:48, rolling at 08:43, landed in Bucharest at 11:55 local time.",
+     "ro": "La aeroport la 07:48, pe pistă la 08:43, aterizare la București la 11:55, ora locală."
+    }
+   }
+  ]
+ },
+ "table_note": {
+  "en": "Everything we photographed before eating it.",
+  "ro": "Tot ce am fotografiat înainte să mâncăm."
+ },
+ "land_h": {
+  "en": "Places worth the detour",
+  "ro": "Locuri care merită ocolul"
+ },
+ "land_note": {
+  "en": "Facts checked against sources. Legends are labelled as legends.",
+  "ro": "Fapte verificate în surse. Legendele sunt marcate ca legende."
+ },
+ "landmarks": [
+  {
+   "name": {
+    "en": "Punta Meliso, the lighthouse and the basilica",
+    "ro": "Punta Meliso, farul și bazilica"
+   },
+   "where": "Santa Maria di Leuca",
+   "photo": "d5-pope",
+   "text": {
+    "en": [
+     "The sanctuary of Santa Maria de Finibus Terrae stands on Punta Meliso. Tradition says St Peter landed here and that a temple of Minerva stood on the site; both are tradition, not excavated fact. Benedict XVI said Mass on its esplanade on 14 June 2008, and the map lists a memorial to him on the esplanade. The lighthouse beside it is about 47 m tall, on 102 m of rock, and dates from the 1860s."
+    ],
+    "ro": [
+     "Sanctuarul Santa Maria de Finibus Terrae stă pe Punta Meliso. Tradiția spune că aici ar fi debarcat Sfântul Petru și că pe loc ar fi fost un templu al Minervei; ambele sunt tradiție, nu fapt dovedit prin săpături. Benedict al XVI-lea a oficiat o liturghie pe esplanada lui la 14 iunie 2008, iar harta menționează pe esplanadă un memorial în cinstea lui. Farul de alături are circa 47 m înălțime, pe 102 m de stâncă, și datează din anii 1860."
+    ]
+   }
+  },
+  {
+   "name": {
+    "en": "The sea caves of Leuca",
+    "ro": "Peșterile marine din Leuca"
+   },
+   "where": {
+    "en": "Capo di Leuca",
+    "ro": "Capo di Leuca"
+   },
+   "photo": "d5-cave",
+   "text": {
+    "en": [
+     "Boats from the harbour cover both coasts of the cape: Cazzafri, Terradico and Vora on the Adriatic side; Porcinara, Diavolo, Fiume, Tre Porte and Drago on the Ionian side. Porcinara is a cult cave, worked in antiquity for pagan worship. Which ones you enter depends on the sea and the skipper."
+    ],
+    "ro": [
+     "Bărcile din port acoperă ambele laturi ale capului: Cazzafri, Terradico și Vora pe partea adriatică; Porcinara, Diavolo, Fiume, Tre Porte și Drago pe partea ionică. Porcinara e o peșteră de cult, amenajată în antichitate pentru ritualuri păgâne. În care intri depinde de mare și de căpitan."
+    ]
+   }
+  },
+  {
+   "name": {
+    "en": "Marina Serra natural pool",
+    "ro": "Piscina naturală de la Marina Serra"
+   },
+   "where": "Tricase",
+   "photo": "d3-natural-pool",
+   "text": {
+    "en": [
+     "The ‘natural’ pool is only semi-natural: abandoned tufa quarries that the sea has joined to its own grottoes. Torre Palane, a 16th-century sandstone lookout built against Saracen raids, watches over it. Legend says the devil carved the inlet in a single night after quarrelling with a prince."
+    ],
+    "ro": [
+     "Piscina „naturală” e doar pe jumătate naturală: cariere părăsite de tuf pe care marea le-a unit cu propriile ei grote. Torre Palane, un turn de pază din gresie din secolul al XVI-lea, ridicat împotriva raidurilor sarazine, o veghează. Legenda spune că diavolul a săpat golful într-o singură noapte, după o ceartă cu un prinț."
+    ]
+   }
+  },
+  {
+   "name": {
+    "en": "Castro",
+    "ro": "Castro"
+   },
+   "where": {
+    "en": "Adriatic coast",
+    "ro": "Coasta adriatică"
+   },
+   "photo": "d3-castro-hill",
+   "text": {
+    "en": [
+     "Castro is the heir of the Roman Castrum Minervae. A 4th-century BC temple of Minerva has been excavated there, and tradition says Aeneas saw it from the sea and landed. Just up the coast, the Zinzulusa cave (about 160 m long, named for ‘zinzuli’, rags, after its stalactites) was first documented in an 1793 letter to King Ferdinand IV."
+    ],
+    "ro": [
+     "Castro e urmașul orașului roman Castrum Minervae. Acolo a fost dezgropat un templu al Minervei din secolul al IV-lea î.Hr., iar tradiția spune că Enea l-a văzut dinspre mare și a debarcat. Puțin mai la nord, peștera Zinzulusa (lungă de circa 160 m, numită după „zinzuli”, zdrențe, din pricina stalactitelor) apare pentru prima oară într-o scrisoare din 1793 către regele Ferdinand al IV-lea."
+    ]
+   }
+  },
+  {
+   "name": {
+    "en": "Gallipoli",
+    "ro": "Gallipoli"
+   },
+   "where": {
+    "en": "Ionian coast",
+    "ro": "Coasta ionică"
+   },
+   "photo": "d4-alley",
+   "text": {
+    "en": [
+     "The old town is a limestone island about 1.5 km around, joined to the new town by a 17th-century bridge. The Fontana Greca, long believed to be Greek and 3rd-century BC, is now widely dated to the Renaissance; it was moved in 1548 and 1560. The castle carries an inscription dated 1132."
+    ],
+    "ro": [
+     "Orașul vechi e o insulă de calcar cu un perimetru de circa 1,5 km, legată de orașul nou printr-un pod din secolul al XVII-lea. Fontana Greca, considerată multă vreme grecească, din secolul al III-lea î.Hr., e datată azi de mulți specialiști în Renaștere; a fost mutată în 1548 și 1560. Castelul are o inscripție datată 1132."
+    ]
+   }
+  },
+  {
+   "name": {
+    "en": "Pescoluse and Torre Vado",
+    "ro": "Pescoluse și Torre Vado"
+   },
+   "where": {
+    "en": "Ionian coast",
+    "ro": "Coasta ionică"
+   },
+   "photo": "d2-beach-water",
+   "text": {
+    "en": [
+     "The ‘Maldives of Salento’ began as a beach club opened in 2000 just north of Pescoluse, with a giant deckchair sign on the road; the name now covers about 7 km of coast from Torre Pali to Torre Vado. Torre Vado is named for a 16th-century watchtower, a ‘torre cavallara’ whose mounted messenger rode inland to warn Salve."
+    ],
+    "ro": [
+     "„Maldivele Salento-ului” au început ca un club de plajă deschis în anul 2000, la nord de Pescoluse, cu un șezlong uriaș pe post de panou la drum; numele acoperă acum circa 7 km de coastă, de la Torre Pali la Torre Vado. Torre Vado își datorează numele unui turn de pază din secolul al XVI-lea, o „torre cavallara” al cărei mesager călare galopa spre interior ca să avertizeze Salve."
+    ]
+   }
+  },
+  {
+   "name": {
+    "en": "Alberobello",
+    "ro": "Alberobello"
+   },
+   "where": {
+    "en": "Valle d'Itria",
+    "ro": "Valle d'Itria"
+   },
+   "photo": "d6-trulli-roofs",
+   "text": {
+    "en": [
+     "UNESCO listed parts of the town on 7 December 1996; sources count between 1,000 and 1,500 trulli across the Monti and Aia Piccola quarters. The popular story says the Counts of Conversano had peasants build without mortar so the houses could be pulled down before royal inspectors arrived. Historians date the decree to 1481 and treat the rest as legend."
+    ],
+    "ro": [
+     "UNESCO a înscris părți ale orașului la 7 decembrie 1996; sursele numără între 1.000 și 1.500 de trulli în cartierele Monti și Aia Piccola. Povestea populară spune că conții de Conversano i-au pus pe țărani să zidească fără mortar, ca să poată dărâma casele înainte să vină inspectorii regelui. Istoricii datează decretul în 1481 și socotesc restul legendă."
+    ]
+   }
+  },
+  {
+   "name": {
+    "en": "Matera and the Sassi",
+    "ro": "Matera și Sassi"
+   },
+   "where": "Basilicata",
+   "photo": "d7-sassi-view",
+   "text": {
+    "en": [
+     "UNESCO listed the Sassi in 1993. A law of 17 May 1952 emptied them, after Carlo Levi's ‘Cristo si è fermato a Eboli’ had made Italy look at how people lived there. Sources disagree on who first called it ‘the shame of Italy’, so we don't credit anyone."
+    ],
+    "ro": [
+     "UNESCO a înscris Sassi în 1993. O lege din 17 mai 1952 i-a golit de locuitori, după ce „Cristo si è fermato a Eboli” a făcut Italia să se uite la cum trăiau oamenii acolo. Sursele nu se pun de acord cine a numit-o prima oară „rușinea Italiei”, așa că nu atribuim fraza nimănui."
+    ]
+   }
+  },
+  {
+   "name": {
+    "en": "Altamura Cathedral and the Altamura Man",
+    "ro": "Catedrala din Altamura și Omul de Altamura"
+   },
+   "where": "Murgia",
+   "photo": "d7-cathedral",
+   "text": {
+    "en": [
+     "Tradition credits Frederick II with founding the cathedral in 1232, but the twin towers are later: the second was built around 1560 and both were raised in 1587. The bronze group in the square honours the martyrs of 1799. Outside town, the Lamalunga cave still holds the Altamura Man, a Neanderthal about 150,000 years old, found on 3 October 1993. The town's bread received PDO status in 2003, described as the first bread in Europe to do so."
+    ],
+    "ro": [
+     "Tradiția i-l atribuie pe Frederic al II-lea ca ctitor al catedralei, în 1232, dar turnurile gemene sunt mai târzii: al doilea a fost ridicat în jurul lui 1560, iar ambele au fost înălțate în 1587. Grupul de bronz din piață cinstește martirii din 1799. În afara orașului, peștera Lamalunga păstrează și azi Omul de Altamura, un neanderthalian vechi de circa 150.000 de ani, descoperit la 3 octombrie 1993. Pâinea orașului a primit statut DOP în 2003, fiind descrisă drept prima pâine din Europa care l-a obținut."
+    ]
+   }
+  }
+ ],
+ "footnote": {
+  "en": [
+   "A note on the clock: the Timeline export writes every time in Romanian time (+03:00), but Italy was one hour behind. Every time on this page has been converted to local time.",
+   "Facts come from the sources listed under each day. Where sources disagree, or where we could not confirm a name, we say so or leave it out."
+  ],
+  "ro": [
+   "O notă despre ceas: exportul din Timeline scrie toate orele pe ora României (+03:00), dar în Italia era o oră mai devreme. Toate orele de pe această pagină au fost convertite în ora locală.",
+   "Faptele vin din sursele listate la fiecare zi. Acolo unde sursele se contrazic sau nu am putut confirma un nume, spunem asta sau îl lăsăm deoparte."
+  ]
+ }
+}

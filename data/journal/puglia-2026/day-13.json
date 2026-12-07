@@ -1,0 +1,174 @@
+{
+ "day": 13,
+ "kind": "beach",
+ "date": {
+  "en": "Sat 13 June",
+  "ro": "Sâmbătă, 13 iunie"
+ },
+ "title": {
+  "en": "Three beaches in one day, one of them a quarry",
+  "ro": "Trei plaje într-o zi, una dintre ele o carieră"
+ },
+ "badge": {
+  "en": "Adriatic coast · 113 km",
+  "ro": "Coasta adriatică · 113 km"
+ },
+ "story": {
+  "en": [
+   "We left Leuca at 09:50 for Marina Serra, 14 km in 36 minutes along a narrow, walled coast road, and spent 2 hours 17 minutes at the first of the day's three beaches. The ‘natural’ pool there is only semi-natural: abandoned tufa quarries that the sea has joined to its own grottoes, watched over by Torre Palane, a 16th-century lookout built against Saracen raids. Legend says the devil dug the inlet in a single night after quarrelling with a prince. One of us swam into a sea cave and called it brave; the rocks charged a small fee, one scraped shin.",
+   "Beach number two was Castro, from 13:16 to 15:28. Its upper town is the heir of the Roman Castrum Minervae, where a 4th-century BC temple of Minerva has been excavated and where, tradition says, Aeneas landed. Down at the marina there is a Martinucci café and two boat-rental offices; our photos have a small boat with a bimini and water that shades from clear to green over the rocks.",
+   "Beach number three was the one we didn't find. We drove 29 km up the coast and walked 22 minutes through fields, past a snake's shed skin, to Baia delle Orte, a rocky bay between Torre del Serpe and Punta Palascia, the easternmost point of mainland Italy. The swimming there exists, but you need experience and a high tolerance for the inconvenience of life, so we did what travellers do and stopped at a bar. Orte, the local bar on the bay: a lawn, a tamarisk, a dark bottle carrying the bar's own name, and an orange drink that turned out to be an alcohol-free imitation of Aperol, colourants included. 74 minutes. The road home took 84. At 20:28 we were on the terrace at Lido Azzurro, 800 m from the hotel, under a sky that had gone pink a minute earlier: fried calamari, lemon, a stew of vegetables and white wine."
+  ],
+  "ro": [
+   "Am plecat din Leuca la 09:50 spre Marina Serra, 14 km în 36 de minute pe un drum de coastă îngust, între ziduri de piatră, și am petrecut 2 ore și 17 minute la prima dintre cele trei plaje ale zilei. Piscina „naturală” de acolo e doar pe jumătate naturală: cariere părăsite de tuf pe care marea le-a unit cu propriile ei grote, păzite de Torre Palane, un turn de observație din secolul al XVI-lea, ridicat împotriva raidurilor sarazine. Legenda spune că diavolul a săpat golful într-o singură noapte, după o ceartă cu un prinț. Unul dintre noi a înotat într-o peșteră marină și a numit-o curaj; stâncile au luat o mică taxă, o gambă julită.",
+   "Plaja numărul doi a fost Castro, între 13:16 și 15:28. Orașul de sus e urmașul romanului Castrum Minervae, unde a fost dezgropat un templu al Minervei din secolul al IV-lea î.Hr. și unde, spune tradiția, a debarcat Enea. Jos, la port, e o cafenea Martinucci și două oficii de închiriere de bărci; pozele noastre au o barcă mică cu un tent de soare și o apă care trece de la limpede la verde peste stânci.",
+   "Plaja numărul trei a fost cea pe care nu am găsit-o. Am condus 29 km mai la nord și am mers 22 de minute prin câmp, pe lângă o piele de șarpe lepădată, până la Baia delle Orte, un golf stâncos între Torre del Serpe și Punta Palascia, cel mai estic punct al Italiei continentale. Se poate înota acolo, dar îți trebuie experiență și o toleranță mare la neajunsurile vieții, așa că am făcut ce fac călătorii și ne-am oprit la un bar. Orte, barul local din golf: o pajiște, un tamarix, o sticlă neagră cu numele barului pe ea și o băutură portocalie care s-a dovedit a fi o imitație de Aperol fără alcool, cu tot cu coloranți. 74 de minute. Drumul înapoi a durat 84. La 20:28 eram pe terasa de la Lido Azzurro, la 800 m de hotel, sub un cer care se făcuse roz cu un minut înainte: calamari prăjiți, lămâie, o tocană de legume și vin alb."
+  ]
+ },
+ "stops": [
+  [
+   "09:50",
+   "Leuca → Marina Serra",
+   "14 km · 36 min"
+  ],
+  [
+   "10:26",
+   {
+    "en": "Natural pool, Marina Serra",
+    "ro": "Piscina naturală, Marina Serra"
+   },
+   "2 h 17"
+  ],
+  [
+   "13:16",
+   "Castro Marina",
+   "2 h 12"
+  ],
+  [
+   "15:34",
+   {
+    "en": "Coast road north",
+    "ro": "Spre nord pe drumul de coastă"
+   },
+   "29 km · 52 min"
+  ],
+  [
+   "16:48",
+   "Orte, Baia delle Orte",
+   "1 h 14"
+  ],
+  [
+   "18:31",
+   {
+    "en": "Drive back to Leuca",
+    "ro": "Înapoi la Leuca"
+   },
+   "56 km · 84 min"
+  ],
+  [
+   "20:28",
+   "Lido Azzurro, Leuca",
+   "1 h 22"
+  ]
+ ],
+ "photos": [
+  [
+   "d3-breakfast-cat",
+   {
+    "en": "Bella again, curled on a wicker chair at 09:51 with her tail hanging off the seat.",
+    "ro": "Din nou Bella, încolăcită pe un scaun de răchită la 09:51, cu coada atârnând peste margine."
+   }
+  ],
+  [
+   "d3-natural-pool",
+   {
+    "en": "Marina Serra: sunbathers on quarried slabs around a green inlet, Torre Palane on the point.",
+    "ro": "Marina Serra: oameni la soare pe plăci de carieră în jurul unui golf verde, cu Torre Palane pe promontoriu."
+   }
+  ],
+  [
+   "d3-cliff",
+   {
+    "en": "On the cliff above the blue, cap in one hand, a green headland behind.",
+    "ro": "Pe stâncă, deasupra apei albastre, cu o mână pe șapcă și un promontoriu verde în spate."
+   }
+  ],
+  [
+   "d3-rocks-couple",
+   {
+    "en": "The two of us on the rocks at the inlet, her cap, his bucket hat, the quarry water turquoise below.",
+    "ro": "Noi doi pe stânci, la golf: șapca ei, pălăria lui, apa din carieră turcoaz dedesubt."
+   }
+  ],
+  [
+   "d3-castro-hill",
+   {
+    "en": "Castro's upper town at 13:13: a castle tower on the skyline, a pink wall in front.",
+    "ro": "Orașul de sus din Castro la 13:13: un turn de castel la orizont și un zid roz în față."
+   }
+  ],
+  [
+   "d3-boat",
+   {
+    "en": "Out of Castro Marina under a blue canopy, a flag on the cliff top and clear green water below.",
+    "ro": "Ieșită din Castro Marina, sub un tent albastru, cu un steag pe creasta stâncii și apă verde, limpede, dedesubt."
+   }
+  ],
+  [
+   "d3-cove",
+   {
+    "en": "On the 22-minute walk down to Baia delle Orte: dry grass, dark rocks, water going clear to green.",
+    "ro": "Pe coborârea de 22 de minute spre Baia delle Orte: iarbă uscată, stânci întunecate și apă care trece de la limpede la verde."
+   }
+  ],
+  [
+   "d3-lawn-drinks",
+   {
+    "en": "Orte, 17:36: the house beer with a heart on its label, a glass of beer, and an alcohol-free Aperol in its own little bottle.",
+    "ro": "Orte, 17:36: berea casei cu o inimă pe etichetă, un pahar de bere și un Aperol fără alcool în sticluța lui."
+   },
+   true
+  ],
+  [
+   "d3-sunset-her",
+   {
+    "en": "20:27 on the Lido Azzurro terrace: the sky just gone pink, chin in hand.",
+    "ro": "20:27 pe terasa de la Lido Azzurro: cerul tocmai se făcuse roz, cu bărbia în palmă."
+   }
+  ],
+  [
+   "d3-calamari",
+   {
+    "en": "Lido Azzurro: fried calamari and prawns on paper with a lemon and a dip, a vegetable stew above.",
+    "ro": "Lido Azzurro: calamari și creveți prăjiți pe hârtie, cu lămâie și un sos, iar deasupra o tocană de legume."
+   },
+   true
+  ]
+ ],
+ "sources": [
+  [
+   "Marina Serra natural pool, thewom",
+   "https://travel.thewom.it/italia/puglia/lecce/la-piscina-naturale-marina-serra-tricase.html"
+  ],
+  [
+   "Marina Serra, siviaggia",
+   "https://siviaggia.it/vacanze-natura/piscina-naturale-sogno-marina-serra/378542/"
+  ],
+  [
+   "Castro, italia.it",
+   "https://www.italia.it/it/puglia/castro"
+  ],
+  [
+   "Temple of Minerva in Castro",
+   "https://www.italia.it/en/puglia/castro/temple-of-minerva-in-castro"
+  ],
+  [
+   "Grotta Zinzulusa",
+   "https://www.touringclub.it/destinazioni/castro-marina/vedere/210559-grotta-zinzulusa"
+  ],
+  [
+   "Baia delle Orte, FAI",
+   "https://fondoambiente.it/luoghi/baia-delle-orte-faro-della-palacia-torre-di-s-emiliano"
+  ]
+ ]
+}

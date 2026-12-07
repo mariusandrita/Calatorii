@@ -1,0 +1,262 @@
+{
+ "day": 15,
+ "kind": "beach",
+ "date": {
+  "en": "Mon 15 June",
+  "ro": "Luni, 15 iunie"
+ },
+ "title": {
+  "en": "The end of the land, twice",
+  "ro": "Capătul pământului, de două ori"
+ },
+ "badge": {
+  "en": "Boat · 15 km on foot",
+  "ro": "Barcă · 15 km pe jos"
+ },
+ "story": {
+  "en": [
+   "At 07:29 we started walking: 2.9 km in 101 minutes, to the harbour and the boat, which was due to leave at 09:00. We had a private boat, just the two of us, and a skipper who explained the caves in Italian that neither of us fully followed. From 09:10 to 11:54 we were at sea, three slow legs at about 8 km/h, with a 14-minute stop at the cape, where the Ionian and the Adriatic meet, and a 30-minute swim stop in a cove 3.4 km west of the harbour, where she jumped overboard and the fish were visible from the boat. The caves of Leuca lie on both coasts: Cazzafri, Terradico and Vora on the Adriatic side; Porcinara, Diavolo, Fiume, Tre Porte and Drago on the Ionian side. Porcinara was a cult cave long before it was a tour stop. Over it all stands the lighthouse, 102 m above the sea. The boat ran fast over a lot of waves, and one of us felt a little ill at the very end.",
+   "For lunch we went hunting for fish and found it at the Pescheria Friggitoria on Corso Venezia in Torre Vado, 13:31 to 14:45: raw tuna tartare, swordfish and oysters, on disposable plates over a tablecloth printed with fish: a fishmonger's counter, not a restaurant. One of us announced he could eat at that man's counter every day and never tire of it. At 15:23, Martinucci in Leuca, the trip's official ice-cream sponsor: a brioche stuffed with gelato, tiramisu and a cream pastry.",
+   "At 19:36 we climbed to Punta Meliso in white, with the monumental staircase first (296 steps by her count, 280-something by his; it was built in 1939 to mark the end of the Apulian Aqueduct), 3.9 km in 49 minutes in all. At the top stands the sanctuary of Santa Maria de Finibus Terrae, where tradition says St Peter landed. Benedict XVI said Mass on its esplanade on 14 June 2008, eighteen years and a day before we stood there, ; under the green-lit arches a bronze pope raises a hand, and the map lists a Benedict XVI memorial there, though we never read the plaque. We stayed 16 minutes and took 21 photos. Then we walked down by the long way round: 7 km, 108 minutes, harbour lights, and a return to Friday's Bar Mazu above the marina for a spritz and a little tray of olives, peanuts and taralli. Monday came to 15.3 km on foot."
+  ],
+  "ro": [
+   "La 07:29 am început să mergem: 2,9 km în 101 minute, până la port și la barcă, care trebuia să plece la 09:00. Aveam o barcă privată, doar noi doi, și un căpitan care ne explica peșterile în italiană, pe care niciunul dintre noi nu o urmărea pe deplin. Între 09:10 și 11:54 am fost pe mare, în trei etape lente, cu aproximativ 8 km/h, cu o oprire de 14 minute la capăt, unde se întâlnesc Ionicul cu Adriaticul, și o oprire de 30 de minute pentru înot într-o cală, la 3,4 km vest de port, unde ea a sărit peste bord, iar peștii se vedeau de pe barcă. Peșterile din Leuca sunt pe ambele coaste: Cazzafri, Terradico și Vora pe partea adriatică; Porcinara, Diavolo, Fiume, Tre Porte și Drago pe partea ionică. Porcinara a fost o peșteră de cult cu mult înainte să fie o oprire turistică. Deasupra tuturor stă farul, la 102 m deasupra mării. Barca a mers repede peste o grămadă de valuri, iar unuia dintre noi i s-a făcut puțin rău chiar la final.",
+   "Pentru prânz am pornit la vânătoare de pește și l-am găsit la Pescheria Friggitoria, pe Corso Venezia din Torre Vado, între 13:31 și 14:45: tartar crud de ton, pește-spadă și stridii, pe farfurii de unică folosință, peste o față de masă imprimată cu pești: tejgheaua unui pescar, nu un restaurant. Unul dintre noi a anunțat că ar putea mânca zilnic la tejgheaua omului acela fără să se sature. La 15:23, la Martinucci din Leuca, sponsorul oficial de înghețată al excursiei: o briosă umplută cu înghețată, tiramisu și o prăjitură cu cremă.",
+   "La 19:36 am urcat la Punta Meliso, îmbrăcați în alb, mai întâi pe scara monumentală (296 de trepte după numărătoarea ei, 280 și ceva după a lui; a fost construită în 1939 ca să marcheze capătul Apeductului Pugliei), 3,9 km în 49 de minute în total. Sus se află sanctuarul Santa Maria de Finibus Terrae, unde, spune tradiția, ar fi debarcat Sfântul Petru. Benedict al XVI-lea a oficiat o liturghie pe esplanada lui la 14 iunie 2008, cu optsprezece ani și o zi înainte să stăm noi acolo, ; sub arcadele luminate în verde, un papă de bronz ridică mâna, iar harta menționează acolo un memorial Benedict al XVI-lea, deși n-am citit placa. Am rămas 16 minute și am făcut 21 de poze. Apoi am coborât pe ocolite: 7 km, 108 minute, luminile portului și o întoarcere la Bar Mazu de vineri, deasupra portului, pentru un spritz și o tăviță cu măsline, alune și taralli. Ziua de luni a ieșit 15,3 km pe jos."
+  ]
+ },
+ "stops": [
+  [
+   "07:29",
+   {
+    "en": "Walk to the harbour",
+    "ro": "Spre port, pe jos"
+   },
+   "2.9 km · 101 min"
+  ],
+  [
+   "09:10",
+   {
+    "en": "Private boat along the cliffs",
+    "ro": "Cu barca privată pe sub faleze"
+   },
+   {
+    "en": "3 legs · 2 h 44 total",
+    "ro": "3 etape · 2 h 44 în total"
+   }
+  ],
+  [
+   "10:11",
+   {
+    "en": "Stop at the cape",
+    "ro": "Oprire la capăt"
+   },
+   "14 min"
+  ],
+  [
+   "11:04",
+   {
+    "en": "Swim stop in a cove west of the harbour",
+    "ro": "Oprire de înot într-o cală la vest de port"
+   },
+   "30 min"
+  ],
+  [
+   "13:31",
+   {
+    "en": "Lunch at the Pescheria Friggitoria, Torre Vado",
+    "ro": "Prânz la Pescheria Friggitoria, Torre Vado"
+   },
+   "1 h 14"
+  ],
+  [
+   "15:23",
+   "Caffetteria Martinucci, Leuca",
+   "39 min"
+  ],
+  [
+   "19:36",
+   {
+    "en": "Up the staircase to Punta Meliso",
+    "ro": "Pe scara monumentală la Punta Meliso"
+   },
+   "3.9 km · 49 min"
+  ],
+  [
+   "20:25",
+   "Basilica Santa Maria de Finibus Terrae",
+   "16 min"
+  ],
+  [
+   "20:41",
+   {
+    "en": "Night walk, with a stop at Bar Mazu",
+    "ro": "Plimbare de seară, cu oprire la Bar Mazu"
+   },
+   "7.0 km · 108 min"
+  ]
+ ],
+ "photos": [
+  [
+   "d5-boat-her",
+   {
+    "en": "10:03, her orange shirt against the wake, one hand in her hair.",
+    "ro": "10:03, cămașa ei portocalie pe fondul valului lăsat de barcă, cu o mână în păr."
+   }
+  ],
+  [
+   "d5-lighthouse",
+   {
+    "en": "The white lighthouse on its green headland, salt spray on the lens.",
+    "ro": "Farul alb pe promontoriul verde, cu stropi de sare pe obiectiv."
+   }
+  ],
+  [
+   "d5-cave",
+   {
+    "en": "The first cave mouth at 10:46: a black arch in the limestone over water the colour of a swimming pool.",
+    "ro": "Prima gură de peșteră la 10:46: un arc negru în calcar, deasupra unei ape de culoarea unei piscine."
+   }
+  ],
+  [
+   "d5-cave-wide",
+   {
+    "en": "A flat overhang of dark rock, the turquoise water running in under it.",
+    "ro": "O surplombă plată de stâncă întunecată, cu apa turcoaz intrând pe sub ea."
+   }
+  ],
+  [
+   "d5-cave-him",
+   {
+    "en": "Beside the cave, a red can in his hand and sunglasses pushed up on his head.",
+    "ro": "Lângă peșteră, cu o doză roșie în mână și ochelarii de soare pe cap."
+   }
+  ],
+  [
+   "d5-tartare",
+   {
+    "en": "Tuna tartare on a compostable plate, a bread roll in cellophane: a fishmonger's counter, not a restaurant.",
+    "ro": "Tartar de ton pe o farfurie biodegradabilă, cu o chiflă în celofan: tejgheaua unui pescar, nu un restaurant."
+   },
+   true
+  ],
+  [
+   "d5-oysters",
+   {
+    "en": "Two oysters and half a lemon on a gold charger plate.",
+    "ro": "Două stridii și jumătate de lămâie pe un platou auriu."
+   },
+   true
+  ],
+  [
+   "d5-brioche",
+   {
+    "en": "Martinucci: a brioche stuffed with gelato, a tiramisu slice, a chocolate muffin and a cup of swirled gelato with a cone.",
+    "ro": "Martinucci: o briosă umplută cu înghețată, o felie de tiramisu, un muffin cu ciocolată și un cupă de înghețată marmorată cu un cornet."
+   },
+   true
+  ],
+  [
+   "d5-spritz-pool",
+   {
+    "en": "16:37: two spritzes, the pool, and a pine tree, before changing into white.",
+    "ro": "16:37: două spritzuri, piscina și un pin, înainte să ne schimbăm în alb."
+   },
+   true
+  ],
+  [
+   "d5-cat-lounge",
+   {
+    "en": "Bella on the turquoise zigzag cushions of the hotel lounge, a blackboard behind her.",
+    "ro": "Bella pe pernele turcoaz în zigzag din salonul hotelului, cu o tablă neagră în spate."
+   }
+  ],
+  [
+   "d5-basilica",
+   {
+    "en": "A church with a rose window and an arcaded porch, a few steps from the Martinucci stop at 15:56.",
+    "ro": "O biserică cu rozetă și un pridvor cu arcade, la câțiva pași de oprirea de la Martinucci, la 15:56."
+   }
+  ],
+  [
+   "d5-viewpoint-couple",
+   {
+    "en": "20:15 at the viewpoint, both in white linen, Leuca's harbour going grey-blue behind.",
+    "ro": "20:15 la belvedere, amândoi în in alb, cu portul Leuca devenind gri-albăstrui în spate."
+   }
+  ],
+  [
+   "d5-marina-sunset",
+   {
+    "en": "Leuca's harbour from above at 20:09, the last orange along the horizon.",
+    "ro": "Portul Leuca de sus, la 20:09, cu ultima dungă portocalie la orizont."
+   }
+  ],
+  [
+   "d5-sculpture",
+   {
+    "en": "DE FINIBUS TERRAE, K.M. 0: the white marker at the end of the land, the sea behind it.",
+    "ro": "DE FINIBUS TERRAE, K.M. 0: bornă albă la capătul pământului, cu marea în spate."
+   }
+  ],
+  [
+   "d5-pope",
+   {
+    "en": "A bronze pope with a raised hand under the green-lit arches, and him waving back with a camera in his other hand.",
+    "ro": "Un papă de bronz cu mâna ridicată, sub arcadele luminate în verde, și el făcându-i semn înapoi, cu o cameră în cealaltă mână."
+   }
+  ],
+  [
+   "d5-chapel",
+   {
+    "en": "A gilded Madonna and child in an arched iron-grilled niche.",
+    "ro": "O Madonă aurită cu pruncul, într-o nișă boltită cu grilaj de fier."
+   }
+  ],
+  [
+   "d5-night-marina",
+   {
+    "en": "20:44, the marina in lights below her, fingers at her collar.",
+    "ro": "20:44, portul luminat sub ea, cu degetele la guler."
+   }
+  ],
+  [
+   "d5-terrace-drinks",
+   {
+    "en": "Bar Mazu again: a gin-tonic with lime, a spritz, olives, peanuts and taralli, the harbour lit below.",
+    "ro": "Din nou Bar Mazu: un gin-tonic cu lime, un spritz, măsline, alune și taralli, cu portul luminat dedesubt."
+   },
+   true
+  ]
+ ],
+ "sources": [
+  [
+   "Boat trips from Leuca, checkyeti",
+   "https://www.checkyeti.com/it/d/3076/24223"
+  ],
+  [
+   "Grotta delle Tre Porte, spiagge.it",
+   "https://www.spiagge.it/magazine/grotta-delle-tre-porte/"
+  ],
+  [
+   "Grotta Porcinara boat tour",
+   "https://www.checkyeti.com/it/boat-tours/italia/grotta-porcinara/gita-barca"
+  ],
+  [
+   "The Leuca lighthouse, MarinaTips",
+   "https://www.marinatips.com/catalog/il-faro-di-santa-maria-di-leuca-leuca-lecce-italy"
+  ],
+  [
+   "Benedict XVI, homily at Leuca, 14 June 2008",
+   "https://www.vatican.va/content/benedict-xvi/en/homilies/2008/documents/hf_ben-xvi_hom_20080614_sm-leuca.html"
+  ],
+  [
+   "Basilica Santa Maria de Finibus Terrae, italia.it",
+   "https://www.italia.it/it/puglia/lecce/basilica-santa-maria-leuca"
+  ],
+  [
+   "Basilica, museionline",
+   "https://www.museionline.info/puglia-musei-monumenti/basilica-santuario-di-santa-maria-de-finibus-terrae"
+  ]
+ ]
+}

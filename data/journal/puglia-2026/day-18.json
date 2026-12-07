@@ -1,0 +1,75 @@
+{
+ "day": 18,
+ "kind": "flight",
+ "date": {
+  "en": "Thu 18 June",
+  "ro": "Joi, 18 iunie"
+ },
+ "title": {
+  "en": "One hour ahead",
+  "ro": "Cu o oră înainte"
+ },
+ "badge": {
+  "en": "1 flight · 853 km",
+  "ro": "1 zbor · 853 km"
+ },
+ "story": {
+  "en": [
+   "The last day started at 07:11 with a 10-minute walk to the car, then 15 km to the airport in 26 minutes, where the same road had taken 41 on the way in. We were at the airport from 07:48. The plane began to roll at 08:43 Italian time and landed in Bucharest at 11:55 local, 853 km and one hour fifty-five minutes later, with Romania an hour ahead. The bus from the airport to Piața Unirii covered 18 km in 61 minutes, and we were home at 13:52.",
+   "Seven nights, 934 km on the road, 16 by boat, 42 on foot, 783 photos and one 55-minute video. The Timeline knows where we went; the photos remember what we looked at; the video remembers what we said."
+  ],
+  "ro": [
+   "Ultima zi a început la 07:11 cu o plimbare de 10 minute până la mașină, apoi 15 km până la aeroport în 26 de minute, acolo unde același drum durase 41 la venire. Am fost la aeroport de la 07:48. Avionul a început să ruleze la 08:43, ora Italiei, și a aterizat la București la 11:55, ora locală, la 853 km și o oră și cincizeci și cinci de minute distanță, cu România cu o oră înainte. Autobuzul de la aeroport până în Piața Unirii a parcurs 18 km în 61 de minute, iar acasă am ajuns la 13:52.",
+   "Șapte nopți, 934 km cu mașina, 16 cu barca, 42 pe jos, 783 de poze și un video de 55 de minute. Timeline-ul știe unde am fost; pozele țin minte la ce ne-am uitat; videoul ține minte ce am spus."
+  ]
+ },
+ "stops": [
+  [
+   "07:21",
+   {
+    "en": "Palo del Colle → Bari airport",
+    "ro": "Palo del Colle → aeroportul Bari"
+   },
+   "15 km · 26 min"
+  ],
+  [
+   "07:48",
+   {
+    "en": "At the airport",
+    "ro": "La aeroport"
+   },
+   "55 min"
+  ],
+  [
+   "08:43",
+   {
+    "en": "Flight Bari → Bucharest",
+    "ro": "Zbor Bari → București"
+   },
+   "853 km · 1 h 55"
+  ],
+  [
+   "12:00",
+   {
+    "en": "Bus into the city",
+    "ro": "Cu autobuzul spre oraș"
+   },
+   "18 km · 61 min"
+  ],
+  [
+   "13:27",
+   {
+    "en": "Second bus home",
+    "ro": "Al doilea autobuz spre casă"
+   },
+   "8 km · 25 min"
+  ]
+ ],
+ "photos": [],
+ "sources": [
+  [
+   "Bucharest airport buses",
+   "https://appsavvytraveller.com/bucharest-airport-transfers/"
+  ]
+ ]
+}

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Every trip since 2012, rebuilt from Google Maps Timeline."/>
+  <title>Calatorii · Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/>
+  <style>
+    :root {
+      --ink: #17221d;
+      --paper: #f2eee4;
+      --cream: #fbf8f0;
+      --forest: #1f4b3a;
+      --rust: #c85d39;
+      --gold: #e6ae51;
+      --muted: #6b746d;
+      --line: rgba(23, 34, 29, .15);
+      --display: "Fraunces", Georgia, serif;
+      --body: "DM Sans", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 8%, rgba(230, 174, 81, .23), transparent 25rem),
+        linear-gradient(rgba(23, 34, 29, .035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(23, 34, 29, .035) 1px, transparent 1px),
+        var(--paper);
+      background-size: auto, 32px 32px, 32px 32px, auto;
+      font-family: var(--body);
+    }
+
+    a { color: inherit; }
+    .shell { width: min(1180px, calc(100% - 40px)); margin: 0 auto; }
+
+    header { display: flex; align-items: center; justify-content: space-between; padding: 24px 0; border-bottom: 1px solid var(--line); }
+    .brand { font-family: var(--display); font-size: 1.35rem; font-weight: 700; text-decoration: none; letter-spacing: -.03em; }
+    .brand span { color: var(--rust); }
+    nav { display: flex; gap: 22px; font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+    nav a { text-decoration: none; color: var(--muted); }
+    nav a[aria-current] { color: var(--ink); }
+
+    .hero { padding: clamp(56px, 9vw, 110px) 0 36px; }
+    .eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; color: var(--rust); font-size: .72rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 34px; height: 2px; background: currentColor; }
+    h1 { margin: 0; font: 700 clamp(3.2rem, 8vw, 6.6rem)/.9 var(--display); letter-spacing: -.065em; }
+    h1 em { color: var(--forest); font-weight: 600; }
+
+    .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 48px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .stat { padding: 20px 0 18px; }
+    .stat + .stat { padding-left: 22px; border-left: 1px solid var(--line); }
+    .stat b { display: block; font: 600 clamp(1.8rem, 4vw, 2.8rem)/1 var(--display); letter-spacing: -.04em; }
+    .stat span { color: var(--muted); font-size: .7rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+
+    #map { height: min(62vh, 560px); margin: 28px 0 0; border-radius: 3px; box-shadow: 0 24px 70px rgba(24, 35, 29, .14); background: var(--cream); z-index: 0; }
+
+    .years { position: sticky; top: 0; z-index: 2; display: flex; gap: 8px; overflow-x: auto; padding: 16px 0; background: var(--paper); border-bottom: 1px solid var(--line); scrollbar-width: none; }
+    .years button { flex: none; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--ink); font: 600 .74rem var(--body); letter-spacing: .06em; cursor: pointer; }
+    .years button[aria-pressed="true"] { background: var(--forest); border-color: var(--forest); color: var(--cream); }
+
+    .year-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-top: 44px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+    .year-head h2 { margin: 0; font: 600 clamp(2rem, 4vw, 3rem)/1 var(--display); letter-spacing: -.04em; }
+    .year-head p { margin: 0 0 4px; color: var(--muted); font-size: .8rem; }
+
+    .trips { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; padding: 20px 0 8px; }
+    .trip { display: flex; flex-direction: column; gap: 12px; padding: 22px; border: 1px solid var(--line); border-radius: 3px; background: rgba(251, 248, 240, .7); cursor: pointer; transition: border-color .2s, transform .2s, box-shadow .2s; }
+    .trip:hover, .trip.active { border-color: var(--forest); transform: translateY(-2px); box-shadow: 0 14px 40px rgba(24, 35, 29, .1); }
+    .trip-top { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font-size: .7rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+    .trip h3 { margin: 0; font: 600 1.55rem/1.05 var(--display); letter-spacing: -.03em; }
+    .trip .flags { font-size: 1.1rem; letter-spacing: .1em; }
+    .trip .via { margin: 0; color: var(--muted); font-size: .84rem; line-height: 1.5; }
+    .trip .meta { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); color: var(--forest); font-size: .74rem; font-weight: 600; }
+    .trip .guide { color: var(--rust); text-decoration: none; }
+    .trip .guide::after { content: " →"; }
+    .stamps { display: flex; gap: 6px; }
+    .stamps img { width: 44px; height: 44px; object-fit: contain; }
+
+    footer { display: flex; justify-content: space-between; gap: 20px; margin-top: 80px; padding: 24px 0 36px; border-top: 1px solid var(--line); color: var(--muted); font-size: .72rem; }
+
+    @media (max-width: 760px) {
+      .shell { width: calc(100% - 32px); }
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .stat:nth-child(3) { padding-left: 0; border-left: 0; }
+      .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+      #map { height: 52vh; }
+      .year-head { flex-direction: column; align-items: start; gap: 6px; }
+      footer { flex-direction: column; }
+    }
+
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="brand" href="index.html">Calatorii<span>.</span></a>
+      <nav><a href="index.html">Guides</a><a href="travels.html" aria-current="page">Travels</a></nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">From Google Maps Timeline</div>
+        <h1>Everywhere<br><em>we've been.</em></h1>
+        <div class="stats" id="stats"></div>
+        <div id="map" role="img" aria-label="Map of every trip route"></div>
+      </section>
+
+      <div class="years" id="years" role="toolbar" aria-label="Filter by year"></div>
+      <section id="list"></section>
+    </main>
+
+    <footer>
+      <span id="generated"></span>
+      <span>Calatorii · Travels</span>
+    </footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="data/trips.js"></script>
+  <script>
+    // Hand-written guides and stamps, attached to whichever trip overlaps their dates.
+    const GUIDES = [
+      { href: "marrakech.html", label: "Marrakech guide", from: "2026-05-18", to: "2026-05-22", stamps: [] },
+      { href: "puglia.html", label: "Puglia road book", journal: "puglia-journal.html", from: "2026-06-11", to: "2026-06-18",
+        stamps: ["sm_leuca", "castro_marina", "Marina_Serra", "Marina_di_Felloniche", "ostuni", "alberobello", "matera"] },
+    ];
+    const MODES = { FLYING: "✈︎ flight", IN_TRAIN: "train", IN_PASSENGER_VEHICLE: "car", IN_VEHICLE: "car", IN_BUS: "bus", IN_FERRY: "ferry", CYCLING: "bike", SKIING: "ski" };
+    const COLORS = ["#c85d39", "#1f4b3a", "#e6ae51", "#4b6f8f", "#8a4f7d", "#5e8a3a"];
+
+    const trips = (window.TRIPS?.trips || []).slice().reverse();
+    const fmt = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short" });
+    const flag = cc => cc.length === 2 ? String.fromCodePoint(...[...cc].map(c => 127397 + c.charCodeAt(0))) : "";
+    const day = s => s.slice(0, 10);
+    const year = t => t.start.slice(0, 4);
+    const range = t => {
+      const a = new Date(day(t.start)), b = new Date(day(t.end));
+      return a.toDateString() === b.toDateString() ? fmt.format(a) : `${fmt.format(a)} – ${fmt.format(b)}`;
+    };
+    const guideFor = t => GUIDES.find(g => day(t.start) <= g.to && day(t.end) >= g.from);
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+    const sum = (arr, f) => arr.reduce((n, x) => n + f(x), 0);
+
+    // stats
+    const countries = new Set(trips.flatMap(t => t.countries));
+    document.getElementById("stats").innerHTML = [
+      [trips.length, "Trips"], [countries.size, "Countries"],
+      [sum(trips, t => t.nights).toLocaleString("en"), "Nights away"],
+      [Math.round(sum(trips, t => t.km) / 1000).toLocaleString("en") + "k", "Km travelled"],
+    ].map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
+    if (window.TRIPS) document.getElementById("generated").textContent =
+      `Rebuilt ${new Date(TRIPS.generated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })} from Timeline`;
+
+    // map
+    const map = L.map("map", { scrollWheelZoom: false, worldCopyJump: true });
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+      maxZoom: 18,
+    }).addTo(map);
+    const layers = new Map();
+    trips.forEach((t, i) => {
+      const color = COLORS[i % COLORS.length];
+      const line = L.polyline(t.path, { color, weight: 2.5, opacity: .75 });
+      const dots = t.places.map(p => L.circleMarker([p.lat, p.lng], { radius: 4, color, fillColor: "#fbf8f0", fillOpacity: 1, weight: 2 })
+        .bindTooltip(`${esc(p.name)}, ${esc(p.country)}`));
+      const group = L.featureGroup([line, ...dots]).on("click", () => select(t.id, true));
+      layers.set(t.id, group);
+    });
+
+    // years + list
+    const years = [...new Set(trips.map(year))];
+    let current = "all";
+    const yearsEl = document.getElementById("years");
+    yearsEl.innerHTML = ["all", ...years].map(y => `<button type="button" data-y="${y}" aria-pressed="${y === current}">${y === "all" ? "All years" : y}</button>`).join("");
+    yearsEl.addEventListener("click", e => { const y = e.target.dataset?.y; if (y) show(y); });
+
+    function card(t) {
+      const g = guideFor(t);
+      const [first, ...rest] = t.places;
+      const modes = Object.keys(t.modes).map(m => MODES[m]).filter((m, i, a) => m && a.indexOf(m) === i).slice(0, 3);
+      return `<article class="trip" data-id="${t.id}" tabindex="0">
+        <div class="trip-top"><span>${range(t)}</span><span>${t.nights ? `${t.nights} night${t.nights > 1 ? "s" : ""}` : "day"}</span></div>
+        <div class="flags" aria-label="${esc(t.countries.join(", "))}">${t.cc.map(flag).join(" ")}</div>
+        <h3>${esc(first?.name || "Somewhere")}</h3>
+        ${rest.length ? `<p class="via">${rest.slice(0, 5).map(p => esc(p.name)).join(" · ")}${rest.length > 5 ? ` +${rest.length - 5}` : ""}</p>` : ""}
+        ${g?.stamps.length ? `<div class="stamps">${g.stamps.slice(0, 5).map(s => `<img src="stamps/${s}.svg" alt="" loading="lazy"/>`).join("")}</div>` : ""}
+        <div class="meta">
+          ${t.km ? `<span>${t.km.toLocaleString("en")} km</span>` : ""}
+          ${modes.map(m => `<span>${m}</span>`).join("")}
+          ${g?.journal ? `<a class="guide" href="${g.journal}" onclick="event.stopPropagation()">Trip journal</a>` : ""}
+          ${g ? `<a class="guide" href="${g.href}" onclick="event.stopPropagation()">${g.label}</a>` : ""}
+        </div>
+      </article>`;
+    }
+
+    function show(y) {
+      current = y;
+      yearsEl.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.y === y));
+      const shown = trips.filter(t => y === "all" || year(t) === y);
+      layers.forEach((g, id) => shown.some(t => t.id === id) ? g.addTo(map) : g.remove());
+      const ys = y === "all" ? years : [y];
+      document.getElementById("list").innerHTML = ys.map(yy => {
+        const ts = shown.filter(t => year(t) === yy);
+        const cs = new Set(ts.flatMap(t => t.countries));
+        return `<div class="year-head"><h2>${yy}</h2><p>${ts.length} trip${ts.length > 1 ? "s" : ""} · ${cs.size} countr${cs.size > 1 ? "ies" : "y"} · ${sum(ts, t => t.nights)} nights</p></div>
+          <div class="trips">${ts.map(card).join("")}</div>`;
+      }).join("");
+      fit(shown.map(t => layers.get(t.id)));
+    }
+
+    function fit(groups) {
+      if (!groups.length) return map.setView([45, 15], 4);
+      map.fitBounds(L.featureGroup(groups).getBounds(), { padding: [30, 30], maxZoom: 11 });
+    }
+
+    function select(id, scroll) {
+      document.querySelectorAll(".trip").forEach(el => el.classList.toggle("active", el.dataset.id === id));
+      layers.forEach((g, gid) => g.setStyle({ opacity: gid === id ? 1 : .2, weight: gid === id ? 4 : 2 }));
+      fit([layers.get(id)]);
+      if (scroll) document.querySelector(`.trip[data-id="${id}"]`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+      else document.getElementById("map").scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    document.getElementById("list").addEventListener("click", e => { const c = e.target.closest(".trip"); if (c) select(c.dataset.id); });
+    document.getElementById("list").addEventListener("keydown", e => { const c = e.target.closest(".trip"); if (c && e.key === "Enter") select(c.dataset.id); });
+    show("all");
+  </script>
+</body>
+</html>

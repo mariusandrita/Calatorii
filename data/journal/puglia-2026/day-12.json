@@ -1,0 +1,174 @@
+{
+ "day": 12,
+ "kind": "beach",
+ "date": {
+  "en": "Fri 12 June",
+  "ro": "Vineri, 12 iunie"
+ },
+ "title": {
+  "en": "The wind, the sandwiches and a very shallow sea",
+  "ro": "Vântul, sandvișurile și o mare cu apă foarte mică"
+ },
+ "badge": {
+  "en": "Ionian coast · beach day",
+  "ro": "Coasta ionică · zi de plajă"
+ },
+ "story": {
+  "en": [
+   "The morning started with wind, enough of it that we decided it would help keep us cool, which is exactly how we forgot the sunscreen again: we carry it everywhere and never put it on. We left the hotel at 10:54 for a brisk 28-minute walk, 2.6 km along Lungomare Cristoforo Colombo. Leuca's seafront is lined with villas in Moorish, Pompeian, neo-Gothic and Liberty styles, built as summer houses by landowners and Lecce's bourgeoisie, and guides say they were meant to astonish. One has a blue pagoda roof, one has a blue-capped gate, one a striped red-and-yellow dome. Far down the coast the lighthouse stands 47 m tall on 102 m of rock; it was first lit in 1866.",
+   "Then the car: 28 minutes to Pescoluse and 230 minutes at the beach club Les Maldives du Salento, from 11:57 to 15:46. She asks, in Italian, whether we're allowed to park, in every video we make, a habit we were glad of: waking up without the car would have been a different holiday. The coast between Torre Pali and Torre Vado is called the Maldives of Salento, a name that began as a beach club opened in 2000 just north of the village, whose giant deckchair sign on the road made it famous. The sand is pale, the water stays shallow far from the shore, and lunch was supermarket sandwiches and pizza bianca, one sandwich with tuna. We took well over a hundred photos, most of them near-identical burst selfies under a blue umbrella.",
+   "After 21 minutes at a Conad we were back at the hotel by 17:06 and stayed three hours and twenty minutes: the pool, Bella the hotel cat in charge of a green table, the striped yellow-and-red building beside the water. At 20:26 we set out for the harbour, 1.9 km that took 85 minutes, most of them at Bar Mazu by the tourist port, under a straw roof hung with woven lamps: two spritzes and a wooden board of mini sandwiches, rolls and fried bites, the sky going deep blue behind. The forecast had promised gusts up to 57 km/h and our own research said to look for the sheltered side of the peninsula. We chose the Ionian one."
+  ],
+  "ro": [
+   "Dimineața a început cu vânt, atât de mult încât am hotărât că ne va ține de răcoare, exact așa am uitat iar crema de soare: o luăm peste tot după noi și nu ne dăm niciodată cu ea. Am plecat de la hotel la 10:54, într-o plimbare vioaie de 28 de minute, 2,6 km pe Lungomare Cristoforo Colombo. Faleza din Leuca e plină de vile în stil maur, pompeian, neogotic și Liberty, construite ca reședințe de vară de moșieri și de burghezia din Lecce; ghidurile spun că erau făcute să uimească. Una are acoperiș de pagodă albastră, una are poartă cu capac albastru, una o cupolă în dungi roșii și galbene. Departe, pe coastă, farul stă înalt de 47 m pe 102 m de stâncă; a fost aprins prima oară în 1866.",
+   "Apoi mașina: 28 de minute până la Pescoluse și 230 de minute la clubul de plajă Les Maldives du Salento, între 11:57 și 15:46. Ea întreabă, în italiană, dacă avem voie să parcăm, în fiecare video pe care îl facem, un obicei de care ne-am bucurat: să ne trezim fără mașină ar fi fost o cu totul altă vacanță. Coasta dintre Torre Pali și Torre Vado se numește Maldivele Salento-ului, un nume care a început ca un club de plajă deschis în 2000 puțin la nord de sat, al cărui șezlong uriaș de lângă drum l-a făcut celebru. Nisipul e deschis la culoare, apa rămâne mică în adâncime departe de mal, iar prânzul au fost sandvișuri de la supermarket și pizza bianca, un sandviș cu ton. Am făcut mult peste o sută de poze, cele mai multe selfie-uri în rafală aproape identice, sub o umbrelă albastră.",
+   "După 21 de minute la un Conad eram înapoi la hotel la 17:06 și am rămas trei ore și douăzeci de minute: piscina, Bella, pisica hotelului, stăpână peste o masă verde, clădirea în dungi galbene și roșii de lângă apă. La 20:26 am pornit spre port, 1,9 km care au durat 85 de minute, cele mai multe dintre ele la Bar Mazu, lângă portul turistic, sub un acoperiș de paie cu lămpi împletite: două spritzuri și un platou de lemn cu mini-sandvișuri, rulouri și bucățele prăjite, cu cerul albastru-închis în spate. Prognoza anunța rafale de până la 57 km/h, iar cercetarea noastră spunea să căutăm latura adăpostită a peninsulei. Am ales-o pe cea ionică."
+  ]
+ },
+ "stops": [
+  [
+   "10:54",
+   {
+    "en": "Walk along the seafront",
+    "ro": "Plimbare pe faleză"
+   },
+   "2.6 km · 28 min"
+  ],
+  [
+   "11:29",
+   {
+    "en": "Drive to Pescoluse",
+    "ro": "Cu mașina la Pescoluse"
+   },
+   "11.5 km · 28 min"
+  ],
+  [
+   "11:57",
+   "Les Maldives du Salento, Pescoluse",
+   "3 h 49"
+  ],
+  [
+   "16:11",
+   "Conad, Presicce-Acquarica",
+   "21 min"
+  ],
+  [
+   "17:06",
+   {
+    "en": "Hotel: pool and cat",
+    "ro": "Hotel: piscină și pisică"
+   },
+   "3 h 20"
+  ],
+  [
+   "20:26",
+   {
+    "en": "Stroll to the harbour, aperitivo at Bar Mazu",
+    "ro": "Plimbare spre port, aperitiv la Bar Mazu"
+   },
+   "1.9 km · 85 min"
+  ]
+ ],
+ "photos": [
+  [
+   "d2-breakfast",
+   {
+    "en": "Breakfast through a window: green-and-cream awning, string lights, and a windsock standing straight out over the breakwater.",
+    "ro": "Micul dejun printr-o fereastră: parasolar în dungi verzi și crem, ghirlande de lumini și un con de vânt întins drept deasupra digului."
+   }
+  ],
+  [
+   "d2-promenade",
+   {
+    "en": "Lungomare at 11:02 on the windy day: palms leaning, a sign for a lido, and almost nobody on it.",
+    "ro": "Lungomare la 11:02, în ziua cu vânt: palmieri aplecați, un indicator de lido și aproape nimeni pe faleză."
+   }
+  ],
+  [
+   "d2-ramp",
+   {
+    "en": "A red pedalo hauled up the slipway, the harbour mouth beyond and the lighthouse a pale mark on the headland.",
+    "ro": "O hidrobicicletă roșie trasă pe rampă, gura portului în spate și farul ca o urmă palidă pe promontoriu."
+   }
+  ],
+  [
+   "d2-villa",
+   {
+    "en": "A blue-tiled octagonal tower behind a gate with blue-capped posts, one of Leuca's seafront villas.",
+    "ro": "Un turn octogonal cu plăci albastre în spatele unei porți cu stâlpi cu capac albastru, una dintre vilele de pe faleza din Leuca."
+   }
+  ],
+  [
+   "d2-beach-water",
+   {
+    "en": "Pescoluse at 12:11: bathers a long way out and the water barely above their knees.",
+    "ro": "Pescoluse la 12:11: înotători departe de mal, iar apa abia peste genunchi."
+   }
+  ],
+  [
+   "d2-umbrella",
+   {
+    "en": "Under the blue umbrella at 13:09, towels, slippers and a bottle of orange drink in the sand.",
+    "ro": "Sub umbrela albastră la 13:09, cu prosoape, papuci și o sticlă de suc portocaliu în nisip."
+   }
+  ],
+  [
+   "d2-pool",
+   {
+    "en": "Hotel pool at 17:49, one foot on a lounger in the corner of the frame.",
+    "ro": "Piscina hotelului la 17:49, cu un picior pe un șezlong în colțul cadrului."
+   }
+  ],
+  [
+   "d2-cat",
+   {
+    "en": "Bella, asleep on a green billiard-style table, a bicycle and a woven wall disc behind her.",
+    "ro": "Bella, adormită pe o masă verde ca de biliard, cu o bicicletă și un disc împletit pe perete în spatele ei."
+   }
+  ],
+  [
+   "d2-mirror",
+   {
+    "en": "The hotel-room mirror at 20:22: his striped shirt, her brown tee, the sand finally rinsed off.",
+    "ro": "Oglinda camerei de hotel la 20:22: cămașa lui în dungi, tricoul ei maro, nisipul în sfârșit spălat."
+   }
+  ],
+  [
+   "d2-marina",
+   {
+    "en": "Leuca marina at 20:45: yellow-hulled boats, lamps coming on, the last pink in the sky.",
+    "ro": "Portul Leuca la 20:45: bărci cu corpul galben, lămpi care se aprind și ultima urmă de roz pe cer."
+   }
+  ],
+  [
+   "d2-aperitivo",
+   {
+    "en": "Bar Mazu, 20:57: two spritzes and a board of mini sandwiches, wraps and fried bites under a straw roof.",
+    "ro": "Bar Mazu, 20:57: două spritzuri și un platou cu mini-sandvișuri, rulouri și bucățele prăjite, sub un acoperiș de paie."
+   },
+   true
+  ]
+ ],
+ "sources": [
+  [
+   "Santa Maria di Leuca, Touring Club",
+   "https://www.touringclub.it/destinazioni/santa-maria-di-leuca"
+  ],
+  [
+   "Santa Maria di Leuca, italia.it",
+   "https://www.italia.it/en/puglia/lecce/santa-maria-di-leuca"
+  ],
+  [
+   "Capo Santa Maria di Leuca Lighthouse",
+   "https://en.wikipedia.org/wiki/Capo_Santa_Maria_di_Leuca_Lighthouse"
+  ],
+  [
+   "Maldive del Salento",
+   "https://travel.thewom.it/italia/puglia/maldive-del-salento.html"
+  ],
+  [
+   "Pescoluse beaches, spiagge.it",
+   "https://www.spiagge.it/magazine/migliori-spiagge-pescoluse/"
+  ]
+ ]
+}

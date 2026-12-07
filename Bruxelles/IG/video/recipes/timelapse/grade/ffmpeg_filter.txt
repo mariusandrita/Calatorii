@@ -1,0 +1,1 @@
+scale=in_color_matrix=bt709:in_range=tv,format=gbrp16le,lut3d=look.cube:interp=tetrahedral,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p10le

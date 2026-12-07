@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1920, height=1080"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+:root{--ink:#f6efe4;--font-display:'Playfair Display',serif;--font-small:'Oswald',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+#root{position:relative;width:1920px;height:1080px;font-family:var(--font-display);color:var(--ink)}
+.blk{position:absolute;left:0;width:1920px;text-align:center;text-shadow:0 2px 24px rgba(0,0,0,.55)}
+#t1{top:470px;font-size:64px;font-weight:500;letter-spacing:.22em}
+#d1{top:575px;font-family:var(--font-small);font-size:26px;font-weight:300;letter-spacing:.5em}
+#t2{top:470px;font-size:80px;font-weight:500;font-style:italic;letter-spacing:.3em}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="8.48" data-width="1920" data-height="1080" data-fps="30000/1001">
+<div id="t1" class="blk clip" data-start="0.2" data-duration="1.4" data-track-index="0">BRUXELLES · SABLON</div>
+<div id="d1" class="blk clip" data-start="0.4" data-duration="1.2" data-track-index="1">04 DEC 2026</div>
+<div id="t2" class="blk clip" data-start="6.48" data-duration="2.00" data-track-index="2">SANTÉ</div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#t1",{opacity:0,y:10},{opacity:1,y:0,duration:0.7,ease:"power2.out"},0.2)
+  .to("#t1",{opacity:0,duration:0.5,ease:"power1.in"},1.1)
+  .fromTo("#d1",{opacity:0},{opacity:.9,duration:0.7,ease:"power2.out"},0.4)
+  .to("#d1",{opacity:0,duration:0.5,ease:"power1.in"},1.1)
+  .fromTo("#t2",{opacity:0,y:10},{opacity:1,y:0,duration:0.7,ease:"power2.out"},6.48)
+  .to("#t2",{opacity:0,duration:0.5,ease:"power1.in"},7.88);
+window.__timelines["main"]=tl;tl.seek(0);
+</script></body></html>

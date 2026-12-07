@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">Matera round stamp illustration</title>
+  <desc id="desc">A vintage round travel stamp with stylized city art inspired by the Sassi cave dwellings of Matera, Italy.</desc>
+  <defs>
+    <style>
+      .ink { fill: #19312c; }
+      .paper { fill: #fffaf0; }
+      .stroke { fill: none; stroke: #19312c; stroke-linecap: round; stroke-linejoin: round; }
+      .heavy { stroke-width: 16; }
+      .medium { stroke-width: 8; }
+      .thin { stroke-width: 5; }
+      .label {
+        fill: #19312c;
+        font-family: "Georgia", "Times New Roman", serif;
+        font-weight: 700;
+        letter-spacing: 8px;
+      }
+      .small-label {
+        fill: #19312c;
+        font-family: "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+        font-weight: 800;
+        letter-spacing: 5px;
+      }
+    </style>
+
+    <path id="topTextArc" d="M 182 399 A 218 218 0 0 1 618 399" />
+    <path id="bottomTextArc" d="M 618 438 A 218 218 0 0 1 182 438" />
+
+    <clipPath id="stampClip">
+      <circle cx="400" cy="400" r="342" />
+    </clipPath>
+
+    <mask id="wornInkMask">
+      <rect width="800" height="800" fill="white" />
+      <g fill="black" opacity="0.9">
+        <circle cx="133" cy="165" r="7" />
+        <circle cx="175" cy="562" r="5" />
+        <circle cx="218" cy="204" r="4" />
+        <circle cx="244" cy="610" r="9" />
+        <circle cx="298" cy="142" r="6" />
+        <circle cx="318" cy="464" r="4" />
+        <circle cx="355" cy="704" r="7" />
+        <circle cx="389" cy="112" r="5" />
+        <circle cx="426" cy="651" r="6" />
+        <circle cx="462" cy="334" r="4" />
+        <circle cx="506" cy="132" r="8" />
+        <circle cx="531" cy="584" r="5" />
+        <circle cx="586" cy="231" r="7" />
+        <circle cx="631" cy="493" r="4" />
+        <circle cx="669" cy="617" r="8" />
+        <circle cx="690" cy="322" r="5" />
+        <path d="M116 391c38-13 77-12 117 3" stroke="black" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.55" />
+        <path d="M549 711c38-14 76-15 114-2" stroke="black" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.5" />
+        <path d="M191 693c18-8 38-10 58-6" stroke="black" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.5" />
+        <path d="M573 88c24 7 45 18 63 34" stroke="black" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.45" />
+      </g>
+    </mask>
+  </defs>
+
+  <rect class="paper" width="800" height="800" />
+
+  <g mask="url(#wornInkMask)" clip-path="url(#stampClip)">
+    <circle class="stroke heavy" cx="400" cy="400" r="337" />
+    <circle class="stroke thin" cx="400" cy="400" r="309" />
+    <circle class="stroke medium" cx="400" cy="400" r="249" stroke-dasharray="2 22" />
+
+    <text class="label" font-size="58">
+      <textPath href="#topTextArc" startOffset="50%" text-anchor="middle">MATERA</textPath>
+    </text>
+    <text class="small-label" font-size="28">
+      <textPath href="#bottomTextArc" startOffset="50%" text-anchor="middle">SASSI DI MATERA</textPath>
+    </text>
+
+    <g transform="translate(0 8)">
+      <path class="stroke medium" d="M159 526c72-24 143-25 214-2 83 27 169 28 260 3" />
+      <path class="stroke thin" d="M188 568c48-14 100-13 155 3 65 19 129 19 192 1 31-9 61-12 91-8" />
+
+      <path class="ink" d="M203 487h394v35H203z" opacity="0.14" />
+
+      <path class="ink" d="M224 456h78v62h-78z" />
+      <path class="paper" d="M247 483c0-15 11-27 25-27s25 12 25 27v35h-50z" />
+      <path class="stroke thin" d="M224 456h78v62h-78z" />
+      <path class="stroke thin" d="M233 442l30-36 50 50" />
+
+      <path class="ink" d="M300 408h75v110h-75z" />
+      <path class="paper" d="M321 456c0-16 12-29 27-29s27 13 27 29v62h-54z" />
+      <path class="stroke thin" d="M300 408h75v110h-75z" />
+      <path class="stroke thin" d="M292 409l46-55 46 55" />
+
+      <path class="ink" d="M373 377h86v141h-86z" />
+      <path class="paper" d="M397 431c0-18 14-33 31-33s31 15 31 33v87h-62z" />
+      <path class="stroke thin" d="M373 377h86v141h-86z" />
+      <path class="stroke thin" d="M363 378l53-62 53 62" />
+
+      <path class="ink" d="M457 430h83v88h-83z" />
+      <path class="paper" d="M481 468c0-15 12-28 27-28s27 13 27 28v50h-54z" />
+      <path class="stroke thin" d="M457 430h83v88h-83z" />
+      <path class="stroke thin" d="M447 430l41-47 62 47" />
+
+      <path class="ink" d="M532 462h55v56h-55z" />
+      <path class="paper" d="M548 489c0-12 9-22 21-22s21 10 21 22v29h-42z" />
+      <path class="stroke thin" d="M532 462h55v56h-55z" />
+      <path class="stroke thin" d="M524 462l34-38 39 38" />
+
+      <path class="stroke medium" d="M260 519v-38M338 519v-63M416 519v-88M498 519v-52M562 519v-31" opacity="0.9" />
+
+      <g class="stroke thin">
+        <path d="M237 544h326" />
+        <path d="M263 584h274" />
+        <path d="M298 624h205" />
+      </g>
+
+      <g class="ink">
+        <path d="M322 331h31v47h-31z" />
+        <path d="M407 281h34v70h-34z" />
+        <path d="M414 252h20l11 29h-42z" />
+        <path d="M530 389h25v42h-25z" />
+      </g>
+      <g class="stroke thin">
+        <path d="M315 331l22-24 24 24" />
+        <path d="M401 351h48" />
+        <path d="M424 252v-32" />
+        <path d="M414 229h20" />
+        <path d="M524 389l18-23 19 23" />
+      </g>
+
+      <path class="stroke medium" d="M205 520c19-20 37-31 56-32 27-1 42 14 72 10 35-5 45-33 83-31 26 2 35 16 62 14 26-2 36-18 58-18 21 0 36 12 53 31" opacity="0.55" />
+
+      <g class="paper" opacity="0.92">
+        <circle cx="275" cy="452" r="6" />
+        <circle cx="418" cy="369" r="5" />
+        <circle cx="512" cy="434" r="5" />
+        <circle cx="568" cy="473" r="4" />
+      </g>
+    </g>
+
+    <g class="ink">
+      <circle cx="171" cy="400" r="10" />
+      <circle cx="629" cy="400" r="10" />
+      <path d="M119 396h72v8h-72z" />
+      <path d="M609 396h72v8h-72z" />
+    </g>
+
+    <text x="400" y="703" class="small-label" text-anchor="middle" font-size="25">BASILICATA - ITALIA</text>
+  </g>
+</svg>

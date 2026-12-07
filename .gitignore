@@ -1,0 +1,17 @@
+.DS_Store
+
+# Personal / heavy media stays local (repo is public)
+data/timeline/
+IG/
+_archive/
+Bruxelles/*
+!Bruxelles/IG/
+Bruxelles/IG/*
+!Bruxelles/IG/video/
+Bruxelles/IG/video/*
+!Bruxelles/IG/video/recipes/
+*.MP4
+*.mp4
+*.MOV
+*.mov
+*.LRF

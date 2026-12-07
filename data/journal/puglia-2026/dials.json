@@ -1,0 +1,58 @@
+{
+ "11": {
+  "road": 260,
+  "walk": 0,
+  "fly": 903,
+  "sea": 0,
+  "photos": 9
+ },
+ "12": {
+  "road": 36,
+  "walk": 5.1,
+  "fly": 0,
+  "sea": 0,
+  "photos": 203
+ },
+ "13": {
+  "road": 113,
+  "walk": 3.4,
+  "fly": 0,
+  "sea": 0,
+  "photos": 106
+ },
+ "14": {
+  "road": 95,
+  "walk": 5.1,
+  "fly": 0,
+  "sea": 0,
+  "photos": 56
+ },
+ "15": {
+  "road": 22,
+  "walk": 15.3,
+  "fly": 0,
+  "sea": 15.9,
+  "photos": 163
+ },
+ "16": {
+  "road": 265,
+  "walk": 4.7,
+  "fly": 0,
+  "sea": 0,
+  "photos": 132
+ },
+ "17": {
+  "road": 97,
+  "walk": 8.1,
+  "fly": 0,
+  "sea": 0,
+  "photos": 114
+ },
+ "18": {
+  "road": 46,
+  "walk": 0.4,
+  "fly": 853,
+  "sea": 0,
+  "photos": 0
+ }
+}

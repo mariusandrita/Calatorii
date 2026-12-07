@@ -1,0 +1,192 @@
+{
+ "day": 17,
+ "kind": "road",
+ "date": {
+  "en": "Wed 17 June",
+  "ro": "Miercuri, 17 iunie"
+ },
+ "title": {
+  "en": "38 degrees in the Sassi",
+  "ro": "38 de grade în Sassi"
+ },
+ "badge": {
+  "en": "97 km · Matera + Altamura",
+  "ro": "97 km · Matera + Altamura"
+ },
+ "story": {
+  "en": [
+   "We drove 48 km from Palo del Colle to Matera, arriving at 11:40. The plan was a basilica first, then something cold, a San Pellegrino. The Garmin knows the rest: we walked from 11:51 to 14:33, 5.7 km with about 154 m of climbing, between 351 and 408 m above the sea. The car's dashboard said 38°, and the stone reflected it straight back into our faces. It was beautiful and it was hard; we missed the wind from Leuca. UNESCO listed the Sassi in 1993. People still lived in them until a law of 17 May 1952 emptied them; Carlo Levi's book ‘Cristo si è fermato a Eboli’ had made Italy look. Who first called the Sassi the shame of Italy is disputed, so we don't credit anyone.",
+   "At 14:42 we drove 19 km to Altamura, saying out loud that the Italian dream was ending. The cathedral stands at the end of a long, narrow lane, its rose window and twin towers a little younger than they look: tradition credits Frederick II with founding it in 1232, but the second tower went up around 1560. In the square, the bronze group honours the martyrs of 1799 and was put up for the centenary. Not far away, in the Lamalunga cave, lies the Altamura Man, a Neanderthal about 150,000 years old, found on 3 October 1993. We posted our postcards after five minutes in a queue of about twenty people (the Italian post, we decided, works like the Romanian one), and at 17:16 stopped nine minutes at the bakery Panificio del Lago, in a town whose bread has had PDO status since 2003.",
+   "Back in Palo del Colle: an Aperol at a corner table from 19:56, then the last pizza of the trip at a neighbourhood pizzeria she had found (she does very well at research): a pizza americana, which in Italy means sausage slices and fries on top. It is not traditional, and a few pizzaioli have campaigned against it. It was the last dinner and we ate it anyway."
+  ],
+  "ro": [
+   "Am condus 48 km de la Palo del Colle la Matera, ajungând la 11:40. Planul era mai întâi o bazilică, apoi ceva rece, un San Pellegrino. Garmin-ul știe restul: am mers între 11:51 și 14:33, 5,7 km, cu circa 154 m de urcat, între 351 și 408 m deasupra mării. Bordul mașinii arăta 38°, iar piatra ni-i trimitea înapoi direct în față. Era frumos și era greu; ne era dor de vântul din Leuca. UNESCO a înscris Sassi în 1993. Oamenii au locuit în ele până când o lege din 17 mai 1952 le-a golit; cartea lui Carlo Levi, „Cristo si è fermato a Eboli”, făcuse Italia să se uite. Cine a numit prima oară Sassi „rușinea Italiei” e disputat, așa că nu atribuim fraza nimănui.",
+   "La 14:42 am condus 19 km până la Altamura, spunând cu voce tare că visul italian se termină. Catedrala stă la capătul unei străzi lungi și înguste, cu rozeta și turnurile gemene ceva mai tinere decât par: tradiția îl face pe Frederic al II-lea ctitorul din 1232, dar al doilea turn a fost ridicat în jurul lui 1560. În piață, grupul de bronz cinstește martirii din 1799 și a fost ridicat la centenar. Nu departe, în peștera Lamalunga, se află Omul de Altamura, un neanderthalian vechi de circa 150.000 de ani, descoperit la 3 octombrie 1993. Ne-am trimis vederile după cinci minute de coadă, într-o coadă de vreo douăzeci de oameni (poșta italiană, am hotărât, funcționează ca Poșta Română), iar la 17:16 ne-am oprit nouă minute la brutăria Panificio del Lago, într-un oraș a cărui pâine are statut DOP din 2003.",
+   "Înapoi în Palo del Colle: un Aperol la o masă de colț de la 19:56, apoi ultima pizza a călătoriei la o pizzerie din cartier pe care o găsise ea (se pricepe foarte bine la research): o pizza americana, care în Italia înseamnă felii de cârnat și cartofi prăjiți deasupra. Nu e tradițională, iar câțiva pizzaioli au făcut campanie împotriva ei. Era ultima cină și am mâncat-o oricum."
+  ]
+ },
+ "stops": [
+  [
+   "10:51",
+   "Palo del Colle → Matera",
+   "48 km · 49 min"
+  ],
+  [
+   "11:51",
+   {
+    "en": "Matera, the Sassi on foot",
+    "ro": "Matera, Sassi pe jos"
+   },
+   {
+    "en": "5.7 km · 2 h 42 · 38°",
+    "ro": "5,7 km · 2 h 42 · 38°"
+   }
+  ],
+  [
+   "14:42",
+   "Matera → Altamura",
+   "19 km · 23 min"
+  ],
+  [
+   "15:25",
+   "Altamura",
+   {
+    "en": "1 h 18 by the cathedral",
+    "ro": "1 h 18 lângă catedrală"
+   }
+  ],
+  [
+   "17:16",
+   "Panificio del Lago",
+   "9 min"
+  ],
+  [
+   "17:24",
+   {
+    "en": "Back to Palo del Colle",
+    "ro": "Înapoi la Palo del Colle"
+   },
+   "29 km · 20 min"
+  ],
+  [
+   "19:56",
+   {
+    "en": "Aperol, Palo del Colle",
+    "ro": "Aperol, Palo del Colle"
+   },
+   "46 min"
+  ],
+  [
+   "20:48",
+   {
+    "en": "Pizza americana, Palo del Colle",
+    "ro": "Pizza americana, Palo del Colle"
+   },
+   "1 h 09"
+  ]
+ ],
+ "photos": [
+  [
+   "d7-sassi-view",
+   {
+    "en": "Matera at 12:33: a cypress, prickly pears and the cathedral's bell tower above the stacked stone.",
+    "ro": "Matera la 12:33: un chiparos, smochini de cactus și clopotnița catedralei deasupra pietrei suprapuse."
+   }
+  ],
+  [
+   "d7-her-sassi",
+   {
+    "en": "12:36 at a wall: her orange dress, the Sassi and the bell tower behind, 38 degrees on the dashboard.",
+    "ro": "12:36, la un zid: rochia ei portocalie, Sassi și clopotnița în spate, 38 de grade pe bord."
+   }
+  ],
+  [
+   "d7-stairs",
+   {
+    "en": "Down a wide stone stairway between two ochre walls, a potted olive at the bottom.",
+    "ro": "La vale pe o scară largă de piatră, între doi pereți ocru, cu un măslin în ghiveci jos."
+   }
+  ],
+  [
+   "d7-couple",
+   {
+    "en": "Selfie at 12:56 with the stacked Sassi behind, both squinting through sunglasses.",
+    "ro": "Selfie la 12:56, cu Sassi suprapuse în spate, amândoi mijind ochii prin ochelari de soare."
+   }
+  ],
+  [
+   "d7-him-sitting",
+   {
+    "en": "12:59: him against a shaded wall, sneakers up on a step, looking out at the Sassi.",
+    "ro": "12:59: el, rezemat de un zid la umbră, cu pantofii sport pe o treaptă, privind spre Sassi."
+   }
+  ],
+  [
+   "d7-panorama",
+   {
+    "en": "13:06: a cobbled lane and a low wall, the gravina ravine and the Murgia plateau beyond.",
+    "ro": "13:06: o alee pavată, un zid jos, rezervația gravina și platoul Murgia în depărtare."
+   }
+  ],
+  [
+   "d7-altamura-street",
+   {
+    "en": "Altamura at 15:20: her orange dress, a camera in her hand, the cathedral's twin towers at the end of the street.",
+    "ro": "Altamura la 15:20: rochia ei portocalie, o cameră în mână și turnurile gemene ale catedralei la capătul străzii."
+   }
+  ],
+  [
+   "d7-cathedral",
+   {
+    "en": "Altamura Cathedral from the square: the rose window, the carved portal, the two towers.",
+    "ro": "Catedrala din Altamura, din piață: rozeta, portalul sculptat, cele două turnuri."
+   }
+  ],
+  [
+   "d7-spritz",
+   {
+    "en": "Two Aperol spritzes, an ashtray and a postcard half-written in the foreground, 20:15.",
+    "ro": "Două spritzuri cu Aperol, un scrumieră și o vedere pe jumătate scrisă în prim-plan, 20:15."
+   },
+   true
+  ],
+  [
+   "d7-pizza",
+   {
+    "en": "Pizza americana: sausage slices and fries over tomato and cheese, a plain pizza and two beers beside it.",
+    "ro": "Pizza americana: felii de cârnat și cartofi prăjiți peste roșii și brânză, cu o pizza simplă și două beri alături."
+   },
+   true
+  ]
+ ],
+ "sources": [
+  [
+   "Piazza del Duomo, Altamura",
+   "https://en.wikipedia.org/wiki/Piazza_del_Duomo,_Altamura"
+  ],
+  [
+   "Altamura Cathedral, museionline",
+   "https://www.museionline.info/puglia-musei-monumenti/duomo-di-altamura"
+  ],
+  [
+   "Pane di Altamura, Wikipedia",
+   "https://en.wikipedia.org/wiki/Pane_di_Altamura"
+  ],
+  [
+   "Altamura Man, Italian Ministry of Culture",
+   "https://cultura.gov.it/comunicato/dall-uomo-di-altamura-il-dna-piu-antico-per-un-neanderthal"
+  ],
+  [
+   "Law 619 of 17 May 1952",
+   "https://www.certifico.com/news/new-generali/legge-17-maggio-1952-n-619"
+  ],
+  [
+   "The Sassi of Matera, greenme",
+   "https://www.greenme.it/viaggi/italia/sassi-matera/"
+  ],
+  [
+   "Pizza wurstel e patatine, Scatti di Gusto",
+   "https://www.scattidigusto.it/migliore-pizza-wurstel-patatine"
+  ]
+ ]
+}

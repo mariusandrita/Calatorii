@@ -1,0 +1,221 @@
+{
+ "day": 16,
+ "kind": "road",
+ "date": {
+  "en": "Tue 16 June",
+  "ro": "Marți, 16 iunie"
+ },
+ "title": {
+  "en": "Thirty kilometres an hour through the white towns",
+  "ro": "Treizeci de kilometri pe oră prin orașele albe"
+ },
+ "badge": {
+  "en": "265 km · Ostuni · Locorotondo · Alberobello",
+  "ro": "265 km · Ostuni · Locorotondo · Alberobello"
+ },
+ "story": {
+  "en": [
+   "We left Leuca at 09:39 and drove 151 km to Ostuni in two hours and four minutes. We had seen a documentary about the town; the real thing was very cute and, unlike the coast, not humid. Ostuni calls itself the White City. The usual story is that its walls were limed as a plague disinfectant, which is repeated everywhere and sourced almost nowhere, and today only part of the centre is white. We stayed 44 minutes (olive trees, a very sad horse), then took the car toward Locorotondo: 24 km that took 47 minutes, because a red vintage convertible and a dark classic saloon set the pace at 30 km/h. We found no rally that day, so they were simply two old cars out for a Tuesday.",
+   "Locorotondo means ‘round place’, and its old centre is laid out in rings. We were there from 13:48 to 15:04: lunch at U'Curdunn on Via Dura, where we weren't entirely sure what we'd each ordered (two tomato-sauce pastas, one with chunks of meat and one with a meatball and a basil leaf, then tiramisu in a glass), the pitched roofs the locals call cummerse, and a domed church tower above it all. The town gives its name to a white wine, the Locorotondo DOC, recognised in 1969. Somewhere here someone tried to open a beer with the car key. The key lost.",
+   "In Alberobello we walked 0.5 km in 59 minutes, most likely down the Monti slope judging by the rooftop viewpoint in our photos, and took 66 photos, one every 54 seconds. We had filled up on trulli by then. UNESCO listed parts of the town in 1996, and the legend says the Counts of Conversano had peasants stack the stones without mortar so the houses could be torn down before royal inspectors came; historians date the decree to 1481 and treat the rest as legend. The 79 km to Palo del Colle took 94 minutes, which is how long it takes to buy cherries from the roadside. We reached Palo at 18:19, a town that seemed to hold only us and the old folks, and where, we discovered, breakfast was included. At Nook Cafè we had an Aperol each (20:09–20:49). At Fishè, from 20:55 to 22:16, he took the spaghetti all'assassina, spicy, despite his own rule about spicy food the night before a flight, and she took small gnocchi in an orange sauce with pistachio, which the video calls pasta with shrimp."
+  ],
+  "ro": [
+   "Am plecat din Leuca la 09:39 și am condus 151 km până la Ostuni, în două ore și patru minute. Văzuserăm un documentar despre oraș; în realitate era foarte drăguț și, spre deosebire de coastă, fără umezeală. Ostuni se numește Orașul Alb. Povestea obișnuită e că zidurile lui au fost văruite cu var ca dezinfectant împotriva ciumei, o poveste repetată peste tot și susținută aproape nicăieri, iar astăzi doar o parte din centru e albă. Am stat 44 de minute (măslini, un cal foarte trist), apoi am luat mașina spre Locorotondo: 24 km care au durat 47 de minute, pentru că un decapotabil roșu de epocă și un sedan clasic negru ne-au dictat ritmul, cu 30 km/h. Nu am găsit nicio întrecere în ziua aceea, așa că au fost pur și simplu două mașini vechi scoase la plimbare într-o zi de marți.",
+   "Locorotondo înseamnă „loc rotund”, iar centrul vechi e așezat în inele. Am fost acolo între 13:48 și 15:04: prânz la U'Curdunn, pe Via Dura, unde nu eram chiar siguri ce comandase fiecare (două paste în sos de roșii, una cu bucăți de carne și una cu o chiftea și o frunză de busuioc, apoi tiramisu în pahar), acoperișurile în pantă pe care localnicii le numesc cummerse și o clopotniță cu cupolă peste toate. Orașul își dă numele unui vin alb, Locorotondo DOC, recunoscut în 1969. Pe undeva pe aici cineva a încercat să deschidă o bere cu cheia mașinii. Cheia a pierdut.",
+   "La Alberobello am mers 0,5 km în 59 de minute, cel mai probabil pe panta Monti, judecând după belvederele peste acoperișuri din poze, și am făcut 66 de poze, una la 54 de secunde. Până atunci ne săturaserăm de trulli. UNESCO a înscris părți ale orașului în 1996, iar legenda spune că grofii de Conversano i-au pus pe țărani să așeze pietrele fără mortar, ca să poată dărâma casele înainte să vină inspectorii regali; istoricii datează decretul în 1481 și socotesc restul legendă. Cei 79 km până la Palo del Colle au durat 94 de minute, cât durează să cumperi cireșe de pe marginea drumului. Am ajuns în Palo la 18:19, un oraș care părea să cuprindă doar pe noi și pe bătrâni și în care, am aflat, micul dejun era inclus. La Nook Cafè am băut câte un Aperol (20:09–20:49). La Fishè, între 20:55 și 22:16, el a luat spaghetele all'assassina, picante, în ciuda propriei reguli despre mâncarea iute în seara dinaintea unui zbor, iar ea a luat gnocchi mici în sos portocaliu cu fistic, pe care videoul îi numește paste cu creveți."
+  ]
+ },
+ "stops": [
+  [
+   "09:39",
+   "Leuca → Ostuni",
+   "151 km · 2 h 04"
+  ],
+  [
+   "11:51",
+   "Ostuni",
+   "44 min"
+  ],
+  [
+   "12:55",
+   {
+    "en": "Slow road to Locorotondo",
+    "ro": "Drum lent spre Locorotondo"
+   },
+   "24 km · 47 min"
+  ],
+  [
+   "13:48",
+   "Locorotondo",
+   "1 h 16"
+  ],
+  [
+   "15:12",
+   "Locorotondo → Alberobello",
+   "11 km"
+  ],
+  [
+   "15:47",
+   {
+    "en": "Alberobello, on foot",
+    "ro": "Alberobello, pe jos"
+   },
+   "0.5 km · 59 min"
+  ],
+  [
+   "16:46",
+   {
+    "en": "Drive to Palo del Colle",
+    "ro": "Cu mașina la Palo del Colle"
+   },
+   "79 km · 94 min"
+  ],
+  [
+   "20:09",
+   {
+    "en": "Nook Cafè: an Aperol each",
+    "ro": "Nook Cafè: câte un Aperol"
+   },
+   "41 min"
+  ],
+  [
+   "20:55",
+   "Fishè, Palo del Colle",
+   "1 h 21"
+  ]
+ ],
+ "photos": [
+  [
+   "d6-ostuni",
+   {
+    "en": "Ostuni at 11:52: a bell gable and a round white tower above the roofs.",
+    "ro": "Ostuni la 11:52: un clopot de zid și un turn alb rotund deasupra acoperișurilor."
+   }
+  ],
+  [
+   "d6-vintage-car",
+   {
+    "en": "An Alfa Romeo Spider 1300 with Venice plates, two passengers' arms out, and a classic saloon behind it: our 47-minute pace car.",
+    "ro": "Un Alfa Romeo Spider 1300 cu numere de Veneția, cu brațele celor doi pasageri scoase afară și un sedan clasic în spate: pacemakerul nostru de 47 de minute."
+   }
+  ],
+  [
+   "d6-loco-alley",
+   {
+    "en": "Locorotondo: her white dress, hydrangeas, and a domed church tower at the end of the lane.",
+    "ro": "Locorotondo: rochia ei albă, hortensii și o clopotniță cu cupolă la capătul străduței."
+   }
+  ],
+  [
+   "d6-loco-steps",
+   {
+    "en": "15:04 on a warm stone staircase under an arch, a door with a lace curtain at the top.",
+    "ro": "15:04 pe o scară de piatră caldă, sub un arc, cu o ușă cu perdea de dantelă în capăt."
+   }
+  ],
+  [
+   "d6-loco-church",
+   {
+    "en": "15:07: red mandevilla against a white wall, the second photo shoot in three minutes.",
+    "ro": "15:07: mandevilla roșie pe un zid alb, a doua ședință foto în trei minute."
+   }
+  ],
+  [
+   "d6-pasta",
+   {
+    "en": "Two tomato-sauce pastas: ribbons with chunks of meat on the big plate, and a bowl of orecchiette with a meatball and a basil leaf.",
+    "ro": "Două paste în sos de roșii: panglici cu bucăți de carne în farfuria mare și un bol de orecchiette cu o chiftea și o frunză de busuioc."
+   },
+   true
+  ],
+  [
+   "d6-tiramisu",
+   {
+    "en": "Tiramisu in a glass, cocoa dusted over the plate itself, his watch at the table's edge.",
+    "ro": "Tiramisu în pahar, cu cacao presărată pe farfuria însăși și ceasul lui la marginea mesei."
+   },
+   true
+  ],
+  [
+   "d6-trulli-roofs",
+   {
+    "en": "Alberobello from a rooftop at 15:50: grey cones, and a row of terracotta jars on the terrace below.",
+    "ro": "Alberobello de pe un acoperiș, la 15:50: conuri gri și un șir de ulcioare de teracotă pe terasa de dedesubt."
+   }
+  ],
+  [
+   "d6-trullo-door",
+   {
+    "en": "In front of a trullo, a black glass door in the white wall, its number half hidden.",
+    "ro": "În fața unui trullo, cu o ușă neagră de sticlă în zidul alb și numărul pe jumătate ascuns."
+   }
+  ],
+  [
+   "d6-trulli-couple",
+   {
+    "en": "Both in white at the end of a curving trulli lane, chimney pots and a palm in the sun.",
+    "ro": "Amândoi în alb la capătul unei alei curbe cu trulli, cu coșuri de fum și un palmier la soare."
+   }
+  ],
+  [
+   "d6-trulli-alley",
+   {
+    "en": "A potted olive and a cone roof closing the lane, 16:21, other walkers right behind her.",
+    "ro": "Un măslin în ghiveci și un acoperiș conic închizând aleea, 16:21, cu alți trecători chiar în spatele ei."
+   }
+  ],
+  [
+   "d6-trulli-bench",
+   {
+    "en": "On a wrought-iron bench in front of a trullo with a double door, a huge-leafed plant and pink flowers beside it.",
+    "ro": "Pe o bancă de fier forjat în fața unui trullo cu ușă dublă, cu o plantă cu frunze uriașe și flori roz alături."
+   }
+  ],
+  [
+   "d6-dinner-fried",
+   {
+    "en": "Fishè: tempura-style fried strips on arugula, a purple dip dotted with sesame, bread in a black bowl.",
+    "ro": "Fishè: fâșii prăjite tempura pe rucola, un sos mov presărat cu susan și pâine într-un bol negru."
+   },
+   true
+  ],
+  [
+   "d6-gnocchi",
+   {
+    "en": "Fishè: small gnocchi in an orange sauce with white cream and pistachio; his dark spaghetti with a cream topping behind.",
+    "ro": "Fishè: gnocchi mici în sos portocaliu cu cremă albă și fistic; în spate, spaghetele lui întunecate, cu cremă deasupra."
+   },
+   true
+  ]
+ ],
+ "sources": [
+  [
+   "Ostuni, the White City, siviaggia",
+   "https://siviaggia.it/idee-di-viaggio/ostuni-puglia-salento-citta-bianca/3646/"
+  ],
+  [
+   "Locorotondo, quotidiano.net",
+   "https://www.quotidiano.net/itinerari/puglia/case-bianche-locorotondo-borgo-lpozvwfh"
+  ],
+  [
+   "Locorotondo DOC",
+   "https://www.winewithseth.com/winewiki/locorotondo-doc/"
+  ],
+  [
+   "Alberobello, UNESCO",
+   "https://alberobello.com/en/culture-and-traditions/alberobello-unesco"
+  ],
+  [
+   "Alberobello, Wikipedia",
+   "https://en.wikipedia.com/wiki/Alberobello"
+  ],
+  [
+   "Fishè, Palo del Colle",
+   "https://restaurantguru.it/Fishe-Palo-del-Colle/menu"
+  ],
+  [
+   "U'Curdunn, Locorotondo",
+   "https://foodle.pro/restaurants/locorotondo/restaurant-u-curdunn"
+  ]
+ ]
+}

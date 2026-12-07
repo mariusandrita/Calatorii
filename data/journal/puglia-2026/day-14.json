@@ -1,0 +1,166 @@
+{
+ "day": 14,
+ "kind": "road",
+ "date": {
+  "en": "Sun 14 June",
+  "ro": "Duminică, 14 iunie"
+ },
+ "title": {
+  "en": "Plan B, Plan C and a €10 lounger",
+  "ro": "Planul B, planul C și un șezlong de 10 €"
+ },
+ "badge": {
+  "en": "Ionian coast · 95 km · three beaches said no",
+  "ro": "Coasta ionică · 95 km · trei plaje au spus nu"
+ },
+ "story": {
+  "en": [
+   "Day four began with a confession in the lobby: we think we took a guest's parking spot the night before, ‘Italian style’. He forgave us at once. He walked over and asked whether we had seen Bella, the hotel cat, who is gorgeous, and then sat down at a table with the other guests. Then 43 km to Gallipoli. We parked beside an MD supermarket at 11:23 and took 91 minutes to walk 1.9 km. The old town is a limestone island about 1.5 km around, tied to the new town by a 17th-century bridge, and the Fontana Greca by the castle bridge, long said to be the oldest in Italy, is now placed by most scholars in the Renaissance.",
+   "Lunch at Da Olga, a home-style trattoria in the old town, ran 72 minutes: spaghetti with anchovy fillets for the one who loves anchovies, a short pasta with small pieces of seafood under a golden dusting for the other, two espressos, a tiramisu, a beer and a tall white drink.",
+   "Then came the beaches that said no. Punta Pizzo was parking lots and fields with no room, so we walked 23 minutes through them and left. Torre San Giovanni had no luck either. In the end we went back to the place we knew best, Pescoluse, where on the first day there had been nothing but a field and a question about whether we could park. It was Sunday and it was full. She negotiated the loungers down from €17–20 to €10, and we didn't set foot in the water: too many people already in it.",
+   "By 19:16 we'd had enough of beaches. At Torre Vado, named for a 16th-century watchtower whose mounted messenger would ride inland to warn Salve, she had found food vans. We ate puccia salentina from Salento Food By Santo on the sea wall while the sun went down (the oil found the beard), with fried calamari, and finished with a brioche stuffed with gelato at Martinucci."
+  ],
+  "ro": [
+   "Ziua a patra a început cu o mărturisire în lobby: credem că am luat locul de parcare al unui oaspete în seara dinainte, „în stil italian”. Ne-a iertat pe loc. A venit la noi și ne-a întrebat dacă am văzut-o pe Bella, pisica hotelului, care e superbă, apoi s-a așezat la o masă cu ceilalți oaspeți. Apoi 43 km până la Gallipoli. Am parcat lângă un supermarket MD la 11:23 și am mers 91 de minute pentru 1,9 km. Orașul vechi e o insulă de calcar cu un perimetru de circa 1,5 km, legată de orașul nou printr-un pod din secolul al XVII-lea, iar Fontana Greca de lângă podul castelului, considerată multă vreme cea mai veche din Italia, e plasată azi de majoritatea specialiștilor în Renaștere.",
+   "Prânzul la Da Olga, o trattorie casnică din orașul vechi, a durat 72 de minute: spaghete cu fileuri de anșoa pentru cel căruia îi plac anșoavele, o pastă scurtă cu bucățele de fructe de mare, sub o pulbere aurie, pentru celălalt, două espresso, un tiramisu, o bere și un pahar înalt cu o băutură albă.",
+   "Apoi au venit plajele care au spus nu. Punta Pizzo era numai parcări și câmpuri, fără loc, așa că am mers 23 de minute prin ele și am plecat. Nici la Torre San Giovanni nu am avut noroc. Până la urmă ne-am întors în locul pe care îl știam cel mai bine, Pescoluse, unde în prima zi nu fusese decât un câmp și întrebarea dacă avem voie să parcăm. Era duminică și era plin. Ea a negociat șezlongurile de la 17–20 € la 10 €, iar noi n-am pus piciorul în apă: erau deja prea mulți oameni în ea.",
+   "Pe la 19:16 ne săturaserăm de plaje. La Torre Vado, numit după un turn de pază din secolul al XVI-lea al cărui mesager călare galopa spre interior ca să avertizeze Salve, ea găsise furgonete cu mâncare. Am mâncat puccia salentina de la Salento Food By Santo pe zidul de la mare, în timp ce soarele apunea (uleiul a ajuns în barbă), cu calamari prăjiți, și am încheiat cu o briosă umplută cu înghețată la Martinucci."
+  ]
+ },
+ "stops": [
+  [
+   "10:37",
+   {
+    "en": "Drive to Gallipoli",
+    "ro": "Cu mașina la Gallipoli"
+   },
+   "43 km · 46 min"
+  ],
+  [
+   "11:31",
+   {
+    "en": "On foot through the old town",
+    "ro": "Pe jos prin orașul vechi"
+   },
+   "1.9 km · 91 min"
+  ],
+  [
+   "13:02",
+   {
+    "en": "Lunch at Da Olga, Gallipoli",
+    "ro": "Prânz la Da Olga, Gallipoli"
+   },
+   "1 h 12"
+  ],
+  [
+   "14:44",
+   {
+    "en": "Punta Pizzo: full, a walk through the fields",
+    "ro": "Punta Pizzo: ocupat, o plimbare prin câmp"
+   },
+   "0.7 km · 23 min"
+  ],
+  [
+   "15:07",
+   {
+    "en": "Torre San Giovanni, then back to Pescoluse",
+    "ro": "Torre San Giovanni, apoi înapoi la Pescoluse"
+   },
+   "30 km · 63 min"
+  ],
+  [
+   "16:19",
+   "Les Maldives du Salento, Pescoluse",
+   "2 h 44"
+  ],
+  [
+   "19:45",
+   {
+    "en": "Torre Vado: Salento Food By Santo",
+    "ro": "Torre Vado: Salento Food By Santo"
+   },
+   "1 h 11"
+  ]
+ ],
+ "photos": [
+  [
+   "d4-spaghetti",
+   {
+    "en": "Da Olga: spaghetti with two anchovy fillets and a golden dusting, her plate in the background.",
+    "ro": "Da Olga: spaghete cu două fileuri de anșoa și o pulbere aurie, cu farfuria ei în fundal."
+   },
+   true
+  ],
+  [
+   "d4-fusilli",
+   {
+    "en": "Her short pasta in a dark, rimmed bowl, small pieces of seafood under a golden dusting.",
+    "ro": "Pasta ei scurtă într-un bol întunecat, cu bucățele de fructe de mare sub o pulbere aurie."
+   },
+   true
+  ],
+  [
+   "d4-coffee",
+   {
+    "en": "Two espressos, a tiramisu in a glass dish and a tall pale drink in a flute, her phone in the corner.",
+    "ro": "Două espresso, un tiramisu într-un pahar și o băutură înaltă, palidă, într-un pahar flaut, cu telefonul ei în colț."
+   },
+   true
+  ],
+  [
+   "d4-alley",
+   {
+    "en": "12:34 in a Gallipoli lane, his bucket hat tilted, her patterned dress, the whitewash blinding.",
+    "ro": "12:34 pe o ulicioară din Gallipoli: pălăria lui ușor pe-o parte, rochia ei cu model, varul orbitor."
+   }
+  ],
+  [
+   "d4-sunset-square",
+   {
+    "en": "19:57 at Torre Vado: the sun low over a paved square, a few silhouettes walking through it.",
+    "ro": "19:57 la Torre Vado: soarele jos peste o piațetă pavată, cu câteva siluete care trec prin ea."
+   }
+  ],
+  [
+   "d4-sandwiches",
+   {
+    "en": "Two puccias open in their paper: greens and grilled meat in one, meat and a red pepper in the other.",
+    "ro": "Două puccia deschise în hârtia lor: verdeață și carne la grătar într-una, carne și ardei roșu în cealaltă."
+   },
+   true
+  ],
+  [
+   "d4-sandwich-sunset",
+   {
+    "en": "On the sea wall at 20:09, mid-bite, the sun a flare behind her glasses.",
+    "ro": "Pe zidul de la mare, la 20:09, în plină mușcătură, cu soarele ca o flacără în spatele ochelarilor ei."
+   }
+  ]
+ ],
+ "sources": [
+  [
+   "Da Olga, Gallipoli",
+   "https://wanderlog.com/place/details/2689516/da-olga"
+  ],
+  [
+   "Gallipoli, it.wikipedia",
+   "https://it.wikipedia.org/wiki/Gallipoli_(Italia)"
+  ],
+  [
+   "Fontana Greca",
+   "https://en.wikipedia.org/wiki/Fontana_Greca"
+  ],
+  [
+   "Torre Vado, museionline",
+   "https://www.museionline.info/puglia-musei-monumenti/torre-vado"
+  ],
+  [
+   "Salento coastal towers, Wikivoyage",
+   "https://it.wikivoyage.org/wiki/Torri_costiere_del_Salento"
+  ],
+  [
+   "Punta Pizzo beaches, thewom",
+   "https://travel.thewom.it/italia/puglia/spiagge-gallipoli.html"
+  ]
+ ]
+}
